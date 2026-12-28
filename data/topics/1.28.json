@@ -28,6 +28,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire of original length 2.00 m and cross-sectional area 1.00 × 10⁻⁶ m² is on the straight region. A force of 50 N extends it by 1.0 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress and the strain.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = 5.0 \\times 10^{7}\\,\\mathrm{Pa}",
+                "note": "5.0 × 10⁷ Pa. Stress is force over area."
+              },
+              {
+                "tex": "\\text{strain} = 5.0 \\times 10^{-4}\\,\\mathrm{}",
+                "note": "5.0 × 10⁻⁴. The extension 1.0 mm is 1.0 × 10⁻³ m. Strain has no unit."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{\\text{stress}}{\\text{strain}}",
+                "note": "Use the straight region."
+              },
+              {
+                "tex": "E = 1.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire has diameter 0.40 mm. A force of 20 N is applied on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the cross-sectional area.",
+            "steps": [
+              {
+                "tex": "r = 0.20 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "The radius is half the diameter, in metres."
+              },
+              {
+                "tex": "A = 1.26 \\times 10^{-7}\\,\\mathrm{m^{2}}",
+                "note": "A = πr² = 1.26 × 10⁻⁷ m²."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the stress.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{F}{A} = \\dfrac{20}{1.26 \\times 10^{-7}}",
+                "note": "Use the area from part (a)."
+              },
+              {
+                "tex": "\\text{stress} = 1.59 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "1.59 × 10⁸ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The Young modulus of a metal is 1.2 × 10¹¹ Pa. A wire of this metal has original length 1.50 m and area 2.0 × 10⁻⁷ m². The tension is 30 N and the wire is on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{30}{2.0 \\times 10^{-7}}",
+                "note": "Force over area."
+              },
+              {
+                "tex": "\\text{stress} = 1.5 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "1.5 × 10⁸ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the extension.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = \\dfrac{\\text{stress}}{E}",
+                "note": "Then extension is strain times the original length."
+              },
+              {
+                "tex": "\\Delta x = 1.88 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "1.88 × 10⁻³ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire of original length 1.80 m extends by 0.90 mm on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the strain.",
+            "steps": [
+              {
+                "tex": "\\Delta x = 0.90 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "Convert the extension to metres before dividing by the original length."
+              },
+              {
+                "tex": "\\text{strain} = 5.0 \\times 10^{-4}\\,\\mathrm{}",
+                "note": "5.0 × 10⁻⁴. Strain has no unit."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why dividing 0.90 by 1.80 is wrong.",
+            "steps": [
+              {
+                "tex": "\\dfrac{0.90}{1.80} = 0.50",
+                "note": "That mixes millimetres with metres and gives an impossible elastic strain."
+              },
+              {
+                "tex": "\\text{both lengths must be in the same unit}",
+                "note": "0.90 mm is 9.0 × 10⁻⁴ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire has cross-sectional area 2.5 × 10⁻⁷ m² and original length 2.0 m. It is on the straight region and extends by 0.80 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that a stress of 8.0 × 10⁷ Pa is produced by a force of 20 N.",
+            "steps": [
+              {
+                "tex": "F = \\text{stress} \\times A = (8.0 \\times 10^{7})(2.5 \\times 10^{-7})",
+                "note": "Stress is force divided by area, so force is stress times area."
+              },
+              {
+                "tex": "F = 20\\,\\mathrm{N}",
+                "note": "20 N, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = \\dfrac{0.80 \\times 10^{-3}}{2.0} = 4.0 \\times 10^{-4}",
+                "note": "Extension and original length are both in metres."
+              },
+              {
+                "tex": "E = 2.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "2.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two wires are made of the same material, so they have the same Young modulus. Wire A is twice as long as wire B. They have the same cross-sectional area and the same tension, and both are on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State how their stresses compare.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{F}{A}",
+                "note": "F and A are the same for both wires."
+              },
+              {
+                "tex": "\\text{the stresses are equal}",
+                "note": "Length does not appear in the stress."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain how their extensions compare.",
+            "steps": [
+              {
+                "tex": "\\text{the strains are equal}",
+                "note": "Stress and Young modulus are equal, so strain is equal."
+              },
+              {
+                "tex": "\\Delta x_{\\mathrm{A}} = 2\\Delta x_{\\mathrm{B}}",
+                "note": "Extension is strain times original length, and A is twice as long."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student calculates the area of a wire as πd² instead of πd²/4. The diameter is 0.50 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct area.",
+            "steps": [
+              {
+                "tex": "A = \\dfrac{\\pi d^{2}}{4}",
+                "note": "d = 5.0 × 10⁻⁴ m. The factor 1/4 comes from r = d/2."
+              },
+              {
+                "tex": "A = 1.96 \\times 10^{-7}\\,\\mathrm{m^{2}}",
+                "note": "1.96 × 10⁻⁷ m²."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State how the student's area compares with the correct area.",
+            "steps": [
+              {
+                "tex": "\\pi d^{2} = 4 \\times \\dfrac{\\pi d^{2}}{4}",
+                "note": "Leaving out the 4 makes the area four times too large."
+              },
+              {
+                "tex": "\\text{the stress calculated from that area is four times too small}",
+                "note": "Stress is F/A, so an area that is too large makes the stress too small."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire returns to its original length when the load is removed. At the load used, the stress was 6.0 × 10⁷ Pa and the strain was 4.0 × 10⁻⁴."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{6.0 \\times 10^{7}}{4.0 \\times 10^{-4}}",
+                "note": "Young modulus is stress divided by strain on the straight region."
+              },
+              {
+                "tex": "E = 1.5 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.5 × 10¹¹ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what the unloading shows.",
+            "steps": [
+              {
+                "tex": "\\text{the deformation was elastic}",
+                "note": "The wire returned to its original length, so there is no permanent strain."
+              },
+              {
+                "tex": "\\text{it had not passed into plastic extension}",
+                "note": "A plastic extension would leave the wire longer after unloading."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -81,6 +387,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire of original length 2.00 m and area 1.00 × 10⁻⁶ m² is on the straight line. A force of 50 N stretches it by 1.0 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress and the strain.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = 5.0 \\times 10^{7}\\,\\mathrm{Pa}",
+                "note": "5.0 × 10⁷ Pa."
+              },
+              {
+                "tex": "\\text{strain} = 5.0 \\times 10^{-4}\\,\\mathrm{}",
+                "note": "5.0 × 10⁻⁴. Strain has no unit."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{\\text{stress}}{\\text{strain}}",
+                "note": "Use the straight part of the graph."
+              },
+              {
+                "tex": "E = 1.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire has diameter 0.40 mm. A force of 20 N is applied on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the cross-sectional area.",
+            "steps": [
+              {
+                "tex": "r = 0.20 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "The radius is half the diameter, in metres."
+              },
+              {
+                "tex": "A = 1.26 \\times 10^{-7}\\,\\mathrm{m^{2}}",
+                "note": "1.26 × 10⁻⁷ m²."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the stress.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{F}{A} = \\dfrac{20}{1.26 \\times 10^{-7}}",
+                "note": "Use the area from part (a)."
+              },
+              {
+                "tex": "\\text{stress} = 1.59 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "1.59 × 10⁸ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The Young modulus of a metal is 1.2 × 10¹¹ Pa. A wire of this metal has original length 1.50 m and area 2.0 × 10⁻⁷ m². The tension is 30 N and the wire is on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{30}{2.0 \\times 10^{-7}}",
+                "note": "Force divided by area."
+              },
+              {
+                "tex": "\\text{stress} = 1.5 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "1.5 × 10⁸ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the extra length.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = \\dfrac{\\text{stress}}{E}",
+                "note": "Then extra length is strain times the original length."
+              },
+              {
+                "tex": "\\Delta x = 1.88 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "1.88 × 10⁻³ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire of original length 1.80 m stretches by 0.90 mm on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the strain.",
+            "steps": [
+              {
+                "tex": "\\Delta x = 0.90 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "Change 0.90 mm into metres before you divide."
+              },
+              {
+                "tex": "\\text{strain} = 5.0 \\times 10^{-4}\\,\\mathrm{}",
+                "note": "5.0 × 10⁻⁴. Strain has no unit."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why dividing 0.90 by 1.80 is wrong.",
+            "steps": [
+              {
+                "tex": "\\dfrac{0.90}{1.80} = 0.50",
+                "note": "That mixes millimetres with metres and gives a strain of 0.50, which this elastic stretch does not have."
+              },
+              {
+                "tex": "\\text{both lengths must be in the same unit}",
+                "note": "0.90 mm is 9.0 × 10⁻⁴ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire has area 2.5 × 10⁻⁷ m² and original length 2.0 m. It is on the straight line and stretches by 0.80 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that a stress of 8.0 × 10⁷ Pa is produced by a force of 20 N.",
+            "steps": [
+              {
+                "tex": "F = \\text{stress} \\times A = (8.0 \\times 10^{7})(2.5 \\times 10^{-7})",
+                "note": "Force is stress times area."
+              },
+              {
+                "tex": "F = 20\\,\\mathrm{N}",
+                "note": "20 N, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = \\dfrac{0.80 \\times 10^{-3}}{2.0} = 4.0 \\times 10^{-4}",
+                "note": "Both lengths are in metres."
+              },
+              {
+                "tex": "E = 2.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "2.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two wires are made of the same material, so they have the same Young modulus. Wire A is twice as long as wire B. They have the same area and the same tension, and both are on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State how their stresses compare.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{F}{A}",
+                "note": "The force and the area are the same."
+              },
+              {
+                "tex": "\\text{the stresses are equal}",
+                "note": "Length is not in the stress."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain how their extra lengths compare.",
+            "steps": [
+              {
+                "tex": "\\text{the strains are equal}",
+                "note": "Same stress and same Young modulus means the same strain."
+              },
+              {
+                "tex": "\\Delta x_{\\mathrm{A}} = 2\\Delta x_{\\mathrm{B}}",
+                "note": "Extra length is strain times original length, and A is twice as long."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student works out the area of a wire as πd² instead of πd²/4. The diameter is 0.50 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct area.",
+            "steps": [
+              {
+                "tex": "A = \\dfrac{\\pi d^{2}}{4}",
+                "note": "The diameter is 5.0 × 10⁻⁴ m. Halving it twice gives the 1/4."
+              },
+              {
+                "tex": "A = 1.96 \\times 10^{-7}\\,\\mathrm{m^{2}}",
+                "note": "1.96 × 10⁻⁷ m²."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State how the student's area compares with the correct area.",
+            "steps": [
+              {
+                "tex": "\\pi d^{2} = 4 \\times \\dfrac{\\pi d^{2}}{4}",
+                "note": "Leaving out the 4 makes the area four times too big."
+              },
+              {
+                "tex": "\\text{the stress calculated from that area is four times too small}",
+                "note": "Stress is force divided by area, so a bigger area makes a smaller stress."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire goes back to its original length when the load is taken off. At the load used, the stress was 6.0 × 10⁷ Pa and the strain was 4.0 × 10⁻⁴."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{6.0 \\times 10^{7}}{4.0 \\times 10^{-4}}",
+                "note": "Young modulus is stress divided by strain on the straight line."
+              },
+              {
+                "tex": "E = 1.5 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.5 × 10¹¹ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what taking the load off shows.",
+            "steps": [
+              {
+                "tex": "\\text{the deformation was elastic}",
+                "note": "The wire went back to its old length, so the stretch was not permanent."
+              },
+              {
+                "tex": "\\text{it had not passed into plastic extension}",
+                "note": "A plastic stretch would leave the wire longer afterwards."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

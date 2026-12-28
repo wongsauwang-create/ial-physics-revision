@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A fully submerged block displaces 1.5 × 10⁻³ m³ of water. The density of the water is 1.00 × 10³ kg m⁻³. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass of water displaced.",
+            "steps": [
+              {
+                "tex": "m = \\rho V = (1.00 \\times 10^{3})(1.5 \\times 10^{-3})",
+                "note": "The displaced volume is the volume of the block, because it is fully submerged."
+              },
+              {
+                "tex": "m = 1.5\\,\\mathrm{kg}",
+                "note": "1.5 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg = mg",
+                "note": "Upthrust is the weight of the fluid displaced."
+              },
+              {
+                "tex": "U = 14.7\\,\\mathrm{N}",
+                "note": "14.7 N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wooden block of weight 6.0 N floats in water of density 1.00 × 10³ kg m⁻³. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the upthrust.",
+            "steps": [
+              {
+                "tex": "\\text{floating, so resultant vertical force} = 0",
+                "note": "The upthrust balances the weight."
+              },
+              {
+                "tex": "U = 6.0\\,\\mathrm{N}",
+                "note": "6.0 N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the volume of water displaced.",
+            "steps": [
+              {
+                "tex": "V = \\dfrac{U}{\\rho g} = \\dfrac{6.0}{(1.00 \\times 10^{3})(9.81)}",
+                "note": "The block is not necessarily fully submerged. Only the displaced volume is asked."
+              },
+              {
+                "tex": "V = 6.12 \\times 10^{-4}\\,\\mathrm{m^{3}}",
+                "note": "6.12 × 10⁻⁴ m³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A stone of mass 0.40 kg and volume 1.5 × 10⁻⁴ m³ is held fully under water and then released. The density of the water is 1.00 × 10³ kg m⁻³. Take g = 9.81 N kg⁻¹, take downwards as positive, and ignore drag at the instant of release."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg = (1.00 \\times 10^{3})(1.5 \\times 10^{-4})(9.81)",
+                "note": "The whole volume is under water."
+              },
+              {
+                "tex": "U = 1.47\\,\\mathrm{N}",
+                "note": "1.47 N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the resultant force at the instant of release.",
+            "steps": [
+              {
+                "tex": "W = (0.40)(9.81) = 3.92\\,\\mathrm{N}",
+                "note": "Weight is downwards. Upthrust is upwards."
+              },
+              {
+                "tex": "F = 2.45\\,\\mathrm{N}",
+                "note": "2.45 N downwards. The stone accelerates downwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A boat weighs 2.00 × 10⁴ N and floats in sea water of density 1.03 × 10³ kg m⁻³. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the upthrust.",
+            "steps": [
+              {
+                "tex": "U = W",
+                "note": "A floating object has zero resultant vertical force."
+              },
+              {
+                "tex": "U = 2.00 \\times 10^{4}\\,\\mathrm{N}",
+                "note": "2.00 × 10⁴ N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the volume of sea water displaced.",
+            "steps": [
+              {
+                "tex": "V = \\dfrac{W}{\\rho g}",
+                "note": "Upthrust equals the weight of the sea water displaced."
+              },
+              {
+                "tex": "V = 1.98\\,\\mathrm{m^{3}}",
+                "note": "1.98 m³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A balloon displaces 0.020 m³ of air of density 1.2 kg m⁻³. The total weight of the balloon, including the gas inside, is 0.20 N. Drag is still negligible. Take g = 9.81 N kg⁻¹ and take upwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg = (1.2)(0.020)(9.81)",
+                "note": "Upthrust is the weight of the air displaced."
+              },
+              {
+                "tex": "U = 0.24\\,\\mathrm{N}",
+                "note": "0.24 N upwards, to 2 significant figures."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the resultant force.",
+            "steps": [
+              {
+                "tex": "F = U - W = 0.24 - 0.20",
+                "note": "Upwards is positive. Use the rounded upthrust from part (a)."
+              },
+              {
+                "tex": "F = 0.040\\,\\mathrm{N}",
+                "note": "Upwards. Drag is still negligible, so the balloon starts to accelerate upwards until drag grows."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An object sinks through a liquid at constant velocity. Its weight is 5.0 N and the upthrust is 3.0 N. The drag is vertical."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "Constant velocity means zero acceleration."
+              },
+              {
+                "tex": "F = 0\\,\\mathrm{N}",
+                "note": "The forces balance."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Deduce the viscous drag.",
+            "steps": [
+              {
+                "tex": "W = U + F_{\\mathrm{drag}}",
+                "note": "At terminal velocity the upward forces balance the weight."
+              },
+              {
+                "tex": "F_{\\mathrm{drag}} = 2.0\\,\\mathrm{N}",
+                "note": "2.0 N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A cube of side 0.10 m is pushed just under water of density 1.00 × 10³ kg m⁻³. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the volume of the cube.",
+            "steps": [
+              {
+                "tex": "V = (0.10)^{3}",
+                "note": "The cube is just fully submerged, so this is the displaced volume."
+              },
+              {
+                "tex": "V = 1.0 \\times 10^{-3}\\,\\mathrm{m^{3}}",
+                "note": "1.0 × 10⁻³ m³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg",
+                "note": "Upthrust is the weight of that volume of water."
+              },
+              {
+                "tex": "U = 9.81\\,\\mathrm{N}",
+                "note": "9.81 N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student says a heavier object always feels a larger upthrust. Two fully submerged objects each displace 4.0 × 10⁻⁴ m³ of water of density 1.00 × 10³ kg m⁻³. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the student's statement is wrong.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg",
+                "note": "Upthrust depends on the fluid displaced, not on the weight of the object."
+              },
+              {
+                "tex": "\\text{a heavier object can displace the same volume}",
+                "note": "If both are fully submerged and the same size, the upthrusts are equal."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the upthrust on each object.",
+            "steps": [
+              {
+                "tex": "U = (1.00 \\times 10^{3})(4.0 \\times 10^{-4})(9.81)",
+                "note": "The displaced volumes are equal, so the upthrusts are equal."
+              },
+              {
+                "tex": "U = 3.92\\,\\mathrm{N}",
+                "note": "3.92 N upwards on each object."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A fully submerged block pushes aside 1.5 × 10⁻³ m³ of water. The density of the water is 1.00 × 10³ kg m⁻³. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass of water pushed aside.",
+            "steps": [
+              {
+                "tex": "m = \\rho V = (1.00 \\times 10^{3})(1.5 \\times 10^{-3})",
+                "note": "The volume pushed aside is the volume of the block."
+              },
+              {
+                "tex": "m = 1.5\\,\\mathrm{kg}",
+                "note": "1.5 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg = mg",
+                "note": "Upthrust is the weight of the water pushed aside."
+              },
+              {
+                "tex": "U = 14.7\\,\\mathrm{N}",
+                "note": "14.7 N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wooden block of weight 6.0 N floats in water of density 1.00 × 10³ kg m⁻³. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the upthrust.",
+            "steps": [
+              {
+                "tex": "\\text{floating, so resultant vertical force} = 0",
+                "note": "The upthrust matches the weight."
+              },
+              {
+                "tex": "U = 6.0\\,\\mathrm{N}",
+                "note": "6.0 N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the volume of water pushed aside.",
+            "steps": [
+              {
+                "tex": "V = \\dfrac{U}{\\rho g} = \\dfrac{6.0}{(1.00 \\times 10^{3})(9.81)}",
+                "note": "Only the volume pushed aside is asked. The block need not be fully under the water."
+              },
+              {
+                "tex": "V = 6.12 \\times 10^{-4}\\,\\mathrm{m^{3}}",
+                "note": "6.12 × 10⁻⁴ m³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A stone of mass 0.40 kg and volume 1.5 × 10⁻⁴ m³ is held fully under water and then let go. The density of the water is 1.00 × 10³ kg m⁻³. Use g = 9.81 N kg⁻¹. Downwards is positive. Ignore drag at the instant it is let go."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg = (1.00 \\times 10^{3})(1.5 \\times 10^{-4})(9.81)",
+                "note": "The whole volume is under water."
+              },
+              {
+                "tex": "U = 1.47\\,\\mathrm{N}",
+                "note": "1.47 N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the leftover force at the instant it is let go.",
+            "steps": [
+              {
+                "tex": "W = (0.40)(9.81) = 3.92\\,\\mathrm{N}",
+                "note": "Weight is downwards. Upthrust is upwards."
+              },
+              {
+                "tex": "F = 2.45\\,\\mathrm{N}",
+                "note": "2.45 N downwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A boat weighs 2.00 × 10⁴ N and floats in sea water of density 1.03 × 10³ kg m⁻³. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the upthrust.",
+            "steps": [
+              {
+                "tex": "U = W",
+                "note": "A floating object has no leftover vertical force."
+              },
+              {
+                "tex": "U = 2.00 \\times 10^{4}\\,\\mathrm{N}",
+                "note": "2.00 × 10⁴ N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the volume of sea water pushed aside.",
+            "steps": [
+              {
+                "tex": "V = \\dfrac{W}{\\rho g}",
+                "note": "Upthrust equals the weight of the sea water pushed aside."
+              },
+              {
+                "tex": "V = 1.98\\,\\mathrm{m^{3}}",
+                "note": "1.98 m³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A balloon pushes aside 0.020 m³ of air of density 1.2 kg m⁻³. The total weight of the balloon, including the gas inside, is 0.20 N. Drag is still small enough to ignore. Use g = 9.81 N kg⁻¹. Upwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg = (1.2)(0.020)(9.81)",
+                "note": "Upthrust is the weight of the air pushed aside."
+              },
+              {
+                "tex": "U = 0.24\\,\\mathrm{N}",
+                "note": "0.24 N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the leftover force.",
+            "steps": [
+              {
+                "tex": "F = U - W = 0.24 - 0.20",
+                "note": "Upwards is positive. Use the rounded upthrust from part (a)."
+              },
+              {
+                "tex": "F = 0.040\\,\\mathrm{N}",
+                "note": "Upwards. Drag is still tiny, so the balloon starts to speed upwards until drag grows."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An object sinks through a liquid at a steady velocity. Its weight is 5.0 N and the upthrust is 3.0 N. The drag is vertical."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the leftover force.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "A steady velocity means no acceleration."
+              },
+              {
+                "tex": "F = 0\\,\\mathrm{N}",
+                "note": "The forces balance."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Deduce the viscous drag.",
+            "steps": [
+              {
+                "tex": "W = U + F_{\\mathrm{drag}}",
+                "note": "At a steady speed the upward forces match the weight."
+              },
+              {
+                "tex": "F_{\\mathrm{drag}} = 2.0\\,\\mathrm{N}",
+                "note": "2.0 N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A cube of side 0.10 m is pushed just under water of density 1.00 × 10³ kg m⁻³. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the volume of the cube.",
+            "steps": [
+              {
+                "tex": "V = (0.10)^{3}",
+                "note": "The cube is just fully under water, so this is the volume pushed aside."
+              },
+              {
+                "tex": "V = 1.0 \\times 10^{-3}\\,\\mathrm{m^{3}}",
+                "note": "1.0 × 10⁻³ m³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the upthrust.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg",
+                "note": "Upthrust is the weight of that volume of water."
+              },
+              {
+                "tex": "U = 9.81\\,\\mathrm{N}",
+                "note": "9.81 N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student says a heavier object always feels a larger upthrust. Two fully submerged objects each push aside 4.0 × 10⁻⁴ m³ of water of density 1.00 × 10³ kg m⁻³. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the student's statement is wrong.",
+            "steps": [
+              {
+                "tex": "U = \\rho Vg",
+                "note": "Upthrust depends on the fluid pushed aside, not on how heavy the object is."
+              },
+              {
+                "tex": "\\text{a heavier object can displace the same volume}",
+                "note": "If both are fully under water and the same size, the upthrusts are equal."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the upthrust on each object.",
+            "steps": [
+              {
+                "tex": "U = (1.00 \\times 10^{3})(4.0 \\times 10^{-4})(9.81)",
+                "note": "The volumes pushed aside are equal, so the upthrusts are equal."
+              },
+              {
+                "tex": "U = 3.92\\,\\mathrm{N}",
+                "note": "3.92 N upwards on each object."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

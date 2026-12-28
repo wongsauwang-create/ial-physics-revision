@@ -33,6 +33,344 @@
     ],
     "examples": [
       {
+        "marks": 6,
+        "stemBlocks": [
+          "A student walks 40 m north, then 15 m south, in 50 s. Take north as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the displacement.",
+            "steps": [
+              {
+                "tex": "s = 40 + (-15)",
+                "note": "Opposite directions subtract. South is negative if north is positive."
+              },
+              {
+                "tex": "s = 25\\,\\mathrm{m}",
+                "note": "North. The walk does not end 55 m from the start."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 4,
+            "ask": "Calculate the average velocity and the average speed.",
+            "steps": [
+              {
+                "tex": "\\text{average velocity} = \\dfrac{\\text{displacement}}{\\text{time}}",
+                "note": "Velocity uses the displacement, so the direction remains."
+              },
+              {
+                "tex": "v = 0.50\\,\\mathrm{m\\,s^{-1}}",
+                "note": "North."
+              },
+              {
+                "tex": "\\text{average speed} = \\dfrac{40 + 15}{50}",
+                "note": "Speed uses distance. Both legs count as positive lengths."
+              },
+              {
+                "tex": "\\text{speed} = 1.1\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Speed has no direction. It is larger than the average velocity because the southward leg adds to the distance but subtracts from the displacement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two ropes pull a box along a straight horizontal line. One pull is 12 N east and the other is 12 N west."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "R = 12 + (-12)",
+                "note": "East and west are opposite vectors. Take east as positive."
+              },
+              {
+                "tex": "R = 0\\,\\mathrm{N}",
+                "note": "The resultant is zero. There is no leftover direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why this is different from a single 24 N force east.",
+            "steps": [
+              {
+                "tex": "\\text{opposite vectors subtract}",
+                "note": "Adding the sizes is valid only when the vectors point the same way."
+              },
+              {
+                "tex": "24\\,\\mathrm{N\\ east} \\neq 0",
+                "note": "Each rope still pulls at 12 N, but the resultant is not the size of either force, and it is not their sum."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A map uses 1.0 cm to represent 5.0 m. A displacement of 35 m due east is drawn as an arrow."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the length of the arrow.",
+            "steps": [
+              {
+                "tex": "\\text{length} = \\dfrac{35}{5.0}",
+                "note": "Divide the real displacement by the scale. The scale is 5.0 m for each 1.0 cm."
+              },
+              {
+                "tex": "\\text{length} = 7.0\\,\\mathrm{cm}",
+                "note": "The arrow points east. The length is the size on the paper, not a new displacement."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State whether the 35 m quantity, as described, is a scalar or a vector.",
+            "steps": [
+              {
+                "tex": "\\text{it is a displacement}",
+                "note": "The description gives a size and the direction due east."
+              },
+              {
+                "tex": "\\text{displacement is a vector}",
+                "note": "Distance would be the scalar. Calling this 35 m a distance would drop the direction."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A swimmer's velocity relative to the water is 1.5 m s⁻¹ south. The current is 0.50 m s⁻¹ north. Take north as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity of the swimmer relative to the bank.",
+            "steps": [
+              {
+                "tex": "v_{\\text{bank}} = v_{\\text{water}} + v_{\\text{current}}",
+                "note": "Both velocities are along the same straight line, so they add with signs."
+              },
+              {
+                "tex": "v_{\\text{bank}} = -1.5 + 0.50",
+                "note": "South is negative if north is positive."
+              },
+              {
+                "tex": "v_{\\text{bank}} = -1.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "South. The negative sign means south, at 1.0 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what kind of mistake it is to add 1.5 and 0.50 with no directions.",
+            "steps": [
+              {
+                "tex": "1.5 + 0.50 = 2.0",
+                "note": "The arithmetic is possible, but the two numbers are components of vectors that point opposite ways."
+              },
+              {
+                "tex": "\\text{the result is not a velocity}",
+                "note": "Direction is part of a vector. Without it, the sum is not the velocity relative to the bank."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object has mass 4.00 kg. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "Weight is the gravitational force. g is 9.81 N kg⁻¹, not an extra mass."
+              },
+              {
+                "tex": "W = (4.00)(9.81)",
+                "note": "Mass is in kilograms, so the force is in newtons."
+              },
+              {
+                "tex": "W = 39.2\\,\\mathrm{N}",
+                "note": "Downwards. Three significant figures match 4.00 and 9.81."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain which of mass and weight is the vector.",
+            "steps": [
+              {
+                "tex": "\\text{weight is a force, downwards}",
+                "note": "A force has a direction, so weight is a vector."
+              },
+              {
+                "tex": "\\text{mass has no direction}",
+                "note": "Mass is a scalar. Moving the object does not give the mass a direction."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 7,
+        "stemBlocks": [
+          "A drone flies 9.0 m east then 12 m north. The two straight legs take 6.0 s in total."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the magnitude of the displacement.",
+            "steps": [
+              {
+                "tex": "R = \\sqrt{9.0^{2} + 12^{2}}",
+                "note": "The legs are perpendicular, so the displacement is the hypotenuse."
+              },
+              {
+                "tex": "R = \\sqrt{81 + 144}",
+                "note": "Do not add 9.0 and 12. That sum is the distance along the path."
+              },
+              {
+                "tex": "R = 15\\,\\mathrm{m}",
+                "note": "The direction is north of east, found from the same two components."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 4,
+            "ask": "Calculate the average speed and the magnitude of the average velocity.",
+            "steps": [
+              {
+                "tex": "\\text{speed} = \\dfrac{9.0 + 12}{6.0}",
+                "note": "Average speed uses the 21 m path."
+              },
+              {
+                "tex": "\\text{speed} = 3.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "No direction. Speed is a scalar."
+              },
+              {
+                "tex": "v = \\dfrac{R}{t},\\ \\theta = \\tan^{-1}\\left(\\dfrac{12}{9.0}\\right) = 53^\\circ",
+                "note": "Average velocity uses the displacement, so both the size and the direction belong in the answer."
+              },
+              {
+                "tex": "v = 2.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "53° north of east. The magnitude alone is not the whole velocity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Three horizontal forces act on a ring: 5.0 N east, 5.0 N east, and 5.0 N west."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the resultant.",
+            "steps": [
+              {
+                "tex": "R = 5.0 + 5.0 + (-5.0)",
+                "note": "Take east as positive. The westward force is negative."
+              },
+              {
+                "tex": "R = 5.0\\,\\mathrm{N}",
+                "note": "East."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Describe how an arrow diagram shows this.",
+            "steps": [
+              {
+                "tex": "\\text{two equal arrows east, one equal arrow west}",
+                "note": "Draw the arrows to the same scale, in the directions of the forces."
+              },
+              {
+                "tex": "\\text{one east arrow remains}",
+                "note": "One east arrow cancels the west arrow. The other east arrow is the resultant."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The velocity of a trolley changes by 1.5 m s⁻¹ to the left in 0.30 s. Take left as positive for the velocity change."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the average acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t}",
+                "note": "Average acceleration is the change of velocity divided by the time."
+              },
+              {
+                "tex": "a = \\dfrac{1.5}{0.30}",
+                "note": "The change is already given to the left, so the acceleration is to the left."
+              },
+              {
+                "tex": "a = 5.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "To the left."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State whether time is a scalar or a vector in this calculation.",
+            "steps": [
+              {
+                "tex": "t = 0.30\\,\\mathrm{s}",
+                "note": "The time has a size and a unit, but no direction in space."
+              },
+              {
+                "tex": "\\text{time is a scalar}",
+                "note": "Dividing by a scalar does not remove the direction already carried by Δv."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Calls speed a vector because the car was going north.",
         "fix": "Speed has no direction in its definition. The quantity that is 30 m s⁻¹ north is a velocity."
       },
@@ -86,6 +424,344 @@
       }
     ],
     "examples": [
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A student walks 40 m north, then 15 m south. The whole walk takes 50 s. North is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the displacement.",
+            "steps": [
+              {
+                "tex": "s = 40 + (-15)",
+                "note": "South is the opposite of north, so take 15 m away from 40 m."
+              },
+              {
+                "tex": "s = 25\\,\\mathrm{m}",
+                "note": "North. 55 m would be the distance, not the displacement."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 4,
+            "ask": "Calculate the average velocity and the average speed.",
+            "steps": [
+              {
+                "tex": "\\text{average velocity} = \\dfrac{\\text{displacement}}{\\text{time}}",
+                "note": "Average velocity uses the change of position, not the path length."
+              },
+              {
+                "tex": "v = 0.50\\,\\mathrm{m\\,s^{-1}}",
+                "note": "North."
+              },
+              {
+                "tex": "\\text{average speed} = \\dfrac{40 + 15}{50}",
+                "note": "Add the lengths of the two legs, then divide by 50 s."
+              },
+              {
+                "tex": "\\text{speed} = 1.1\\,\\mathrm{m\\,s^{-1}}",
+                "note": "No direction. The speed is bigger because the southward leg still counts as distance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two ropes pull a box along a straight horizontal line. One pull is 12 N east and the other is 12 N west."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "R = 12 + (-12)",
+                "note": "The pulls point opposite ways, so they subtract."
+              },
+              {
+                "tex": "R = 0\\,\\mathrm{N}",
+                "note": "The resultant is zero. The two pulls cancel."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why this is not the same as one 24 N force east.",
+            "steps": [
+              {
+                "tex": "\\text{opposite vectors subtract}",
+                "note": "You add the sizes only when the forces point the same way."
+              },
+              {
+                "tex": "24\\,\\mathrm{N\\ east} \\neq 0",
+                "note": "A single 24 N force east would accelerate the box east. These two ropes do not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A map uses 1.0 cm to stand for 5.0 m. A displacement of 35 m due east is drawn as an arrow."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the length of the arrow.",
+            "steps": [
+              {
+                "tex": "\\text{length} = \\dfrac{35}{5.0}",
+                "note": "Each centimetre stands for 5.0 m, so divide 35 by 5.0."
+              },
+              {
+                "tex": "\\text{length} = 7.0\\,\\mathrm{cm}",
+                "note": "The arrow points east. 7.0 cm is the length on the paper."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State whether the 35 m quantity, as described, is a scalar or a vector.",
+            "steps": [
+              {
+                "tex": "\\text{it is a displacement}",
+                "note": "It has a size and a direction, east."
+              },
+              {
+                "tex": "\\text{displacement is a vector}",
+                "note": "Distance would be the scalar. This 35 m is a vector because the direction was stated."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A swimmer's velocity through the water is 1.5 m s⁻¹ south. The current is 0.50 m s⁻¹ north. North is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity of the swimmer relative to the bank.",
+            "steps": [
+              {
+                "tex": "v_{\\text{bank}} = v_{\\text{water}} + v_{\\text{current}}",
+                "note": "The current and the swimming are along the same line, so use signs."
+              },
+              {
+                "tex": "v_{\\text{bank}} = -1.5 + 0.50",
+                "note": "South is negative. The current is positive."
+              },
+              {
+                "tex": "v_{\\text{bank}} = -1.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "South, at 1.0 m s⁻¹. The current only partly cancels the swimming."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what kind of mistake it is to add 1.5 and 0.50 with no directions.",
+            "steps": [
+              {
+                "tex": "1.5 + 0.50 = 2.0",
+                "note": "Adding 1.5 and 0.50 gives 2.0, but the two velocities point opposite ways."
+              },
+              {
+                "tex": "\\text{the result is not a velocity}",
+                "note": "A velocity needs a direction. 2.0 on its own is not the velocity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object has mass 4.00 kg. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "Weight is mass times g. g is 9.81."
+              },
+              {
+                "tex": "W = (4.00)(9.81)",
+                "note": "4.00 times 9.81."
+              },
+              {
+                "tex": "W = 39.2\\,\\mathrm{N}",
+                "note": "Downwards. The weight is a force, so it has a direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain which of mass and weight is the vector.",
+            "steps": [
+              {
+                "tex": "\\text{weight is a force, downwards}",
+                "note": "Weight pulls downwards. Direction is part of it."
+              },
+              {
+                "tex": "\\text{mass has no direction}",
+                "note": "Mass is only a size. It is not a vector."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 7,
+        "stemBlocks": [
+          "A drone flies 9.0 m east, then 12 m north. The two straight legs take 6.0 s altogether."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the size of the displacement.",
+            "steps": [
+              {
+                "tex": "R = \\sqrt{9.0^{2} + 12^{2}}",
+                "note": "The two legs are at right angles. Use Pythagoras."
+              },
+              {
+                "tex": "R = \\sqrt{81 + 144}",
+                "note": "9 squared plus 12 squared. Do not add 9 and 12 for the displacement."
+              },
+              {
+                "tex": "R = 15\\,\\mathrm{m}",
+                "note": "This is the straight-line distance from the start, not the 21 m path."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 4,
+            "ask": "Calculate the average speed and the size of the average velocity. Give the direction of the average velocity.",
+            "steps": [
+              {
+                "tex": "\\text{speed} = \\dfrac{9.0 + 12}{6.0}",
+                "note": "The path is 21 m. Divide by 6.0 s."
+              },
+              {
+                "tex": "\\text{speed} = 3.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "No direction."
+              },
+              {
+                "tex": "v = \\dfrac{R}{t},\\ \\theta = \\tan^{-1}\\left(\\dfrac{12}{9.0}\\right) = 53^\\circ",
+                "note": "Average velocity uses the 15 m displacement. The direction comes from tan inverse of 12 over 9.0."
+              },
+              {
+                "tex": "v = 2.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "53° north of east. The size is smaller than the average speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Three horizontal forces act on a ring: 5.0 N east, another 5.0 N east, and 5.0 N west."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the resultant.",
+            "steps": [
+              {
+                "tex": "R = 5.0 + 5.0 + (-5.0)",
+                "note": "East is positive. West is negative."
+              },
+              {
+                "tex": "R = 5.0\\,\\mathrm{N}",
+                "note": "East."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Describe how an arrow diagram shows this.",
+            "steps": [
+              {
+                "tex": "\\text{two equal arrows east, one equal arrow west}",
+                "note": "Draw two arrows of equal length east and one arrow of that length west."
+              },
+              {
+                "tex": "\\text{one east arrow remains}",
+                "note": "One east arrow cancels the west arrow. One east arrow is left."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The velocity of a trolley changes by 1.5 m s⁻¹ to the left in 0.30 s. Left is the positive direction for this change."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the average acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t}",
+                "note": "Change of velocity divided by time."
+              },
+              {
+                "tex": "a = \\dfrac{1.5}{0.30}",
+                "note": "1.5 divided by 0.30. The change points left."
+              },
+              {
+                "tex": "a = 5.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "To the left."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State whether time is a scalar or a vector in this calculation.",
+            "steps": [
+              {
+                "tex": "t = 0.30\\,\\mathrm{s}",
+                "note": "0.30 s has a size only."
+              },
+              {
+                "tex": "\\text{time is a scalar}",
+                "note": "Time is a scalar. The direction of the acceleration comes from the change of velocity."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They say speed is a vector because the car went north.",
         "fix": "Speed is only how fast. Velocity is how fast and which way."

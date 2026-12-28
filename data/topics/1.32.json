@@ -23,6 +23,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring is extended by 0.12 m by a force of 6.0 N. The force-extension graph is a straight line through the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the elastic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx = \\tfrac{1}{2}(6.0)(0.12)",
+                "note": "The area is a triangle."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.36\\,\\mathrm{J}",
+                "note": "0.36 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Show that ½kx² gives the same energy.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{6.0}{0.12} = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "Find k from Hooke's law first."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.36\\,\\mathrm{J}",
+                "note": "½ × 50 × (0.12)² = 0.36 J, the same energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring of stiffness 40 N m⁻¹ is extended by 0.050 m on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy from ½kx².",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(40)(0.050)^{2}",
+                "note": "The extension is on the straight region, so this form is valid."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.050\\,\\mathrm{J}",
+                "note": "0.050 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the force and check the energy with ½Fx.",
+            "steps": [
+              {
+                "tex": "F = (40)(0.050) = 2.0\\,\\mathrm{N}",
+                "note": "Hooke's law."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.050\\,\\mathrm{J}",
+                "note": "½ × 2.0 × 0.050 = 0.050 J, the same store."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A catapult stores 0.80 J. The extension is 0.20 m and the force-extension graph is straight through the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force at that extension.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{2E_{\\mathrm{el}}}{x} = \\dfrac{2 \\times 0.80}{0.20}",
+                "note": "From ½Fx = 0.80 J."
+              },
+              {
+                "tex": "F = 8.0\\,\\mathrm{N}",
+                "note": "8.0 N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{F}{x} = \\dfrac{8.0}{0.20}",
+                "note": "Still on the straight line."
+              },
+              {
+                "tex": "k = 40\\,\\mathrm{N\\,m^{-1}}",
+                "note": "40 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force-extension graph is a curve. Counting squares gives an area of 1.4 J up to the final point, where the force is 10 N and the extension is 0.20 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the elastic energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\text{area under the curve}",
+                "note": "For a curve, the energy is the counted area."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 1.4\\,\\mathrm{J}",
+                "note": "1.4 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why ½ × 10 × 0.20 is not the energy.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}(10)(0.20) = 1.0\\,\\mathrm{J}",
+                "note": "That is a triangle. The graph is not a triangle."
+              },
+              {
+                "tex": "1.4\\,\\mathrm{J} \\neq 1.0\\,\\mathrm{J}",
+                "note": "The counted area is the energy stored."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A spring storing 0.20 J launches a 0.050 kg trolley on a smooth level track. All of the elastic energy becomes kinetic energy."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the kinetic energy of the trolley as it leaves the spring.",
+            "steps": [
+              {
+                "tex": "\\text{the elastic store is emptied into the kinetic store}",
+                "note": "The track is smooth and level, so no energy is transferred elsewhere."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 0.20\\,\\mathrm{J}",
+                "note": "0.20 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 0.20}{0.050}}",
+                "note": "From ½mv² = 0.20 J."
+              },
+              {
+                "tex": "v = 2.8\\,\\mathrm{m\\,s^{-1}}",
+                "note": "2.8 m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two springs, of stiffness 30 N m⁻¹ and 60 N m⁻¹, are each extended by 0.040 m on their straight regions."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy in each spring.",
+            "steps": [
+              {
+                "tex": "E_1 = 0.024\\,\\mathrm{J}",
+                "note": "½ × 30 × (0.040)² = 0.024 J."
+              },
+              {
+                "tex": "E_2 = 0.048\\,\\mathrm{J}",
+                "note": "½ × 60 × (0.040)² = 0.048 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the stiffer spring stores more energy at the same extension.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^{2}",
+                "note": "At the same extension, the energy is proportional to k."
+              },
+              {
+                "tex": "60 = 2 \\times 30 \\Rightarrow E_2 = 2E_1",
+                "note": "The stiffer spring also needs a larger force for the same extension, so the triangle is taller."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses ½kx² with the total length 0.25 m. The extension is 0.050 m and k = 20 N m⁻¹. The spring is on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(20)(0.050)^{2}",
+                "note": "x is the extension, not the total length."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.025\\,\\mathrm{J}",
+                "note": "0.025 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the incorrect value from using 0.25 m.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wrong}} = \\tfrac{1}{2}(20)(0.25)^{2}",
+                "note": "Squaring the whole length makes a much larger, wrong energy."
+              },
+              {
+                "tex": "E_{\\text{wrong}} = 0.63\\,\\mathrm{J}",
+                "note": "0.63 J. The unstretched length must not be included in x."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A force-extension graph is a straight line from the origin to 4.0 N at 0.10 m, then a different straight line to 6.0 N at 0.20 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy stored in the first section.",
+            "steps": [
+              {
+                "tex": "E_1 = \\tfrac{1}{2}(4.0)(0.10)",
+                "note": "The first section is a triangle."
+              },
+              {
+                "tex": "E_1 = 0.20\\,\\mathrm{J}",
+                "note": "0.20 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the total energy stored at 0.20 m.",
+            "steps": [
+              {
+                "tex": "E_2 = \\dfrac{4.0 + 6.0}{2} \\times 0.10 = 0.50\\,\\mathrm{J}",
+                "note": "The second section is a trapezium, not a triangle from the origin."
+              },
+              {
+                "tex": "E = 0.70\\,\\mathrm{J}",
+                "note": "0.70 J altogether. Do not use ½ × 6.0 × 0.20 for the whole graph."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -76,6 +382,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring is stretched by 0.12 m by a force of 6.0 N. The force-extension graph is a straight line through the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the elastic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx = \\tfrac{1}{2}(6.0)(0.12)",
+                "note": "The area is a triangle."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.36\\,\\mathrm{J}",
+                "note": "0.36 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Show that ½kx² gives the same energy.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{6.0}{0.12} = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "Find k from the straight-line law first."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.36\\,\\mathrm{J}",
+                "note": "Half times 50 times (0.12) squared is 0.36 J, the same energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring of stiffness 40 N m⁻¹ is stretched by 0.050 m on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy from ½kx².",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(40)(0.050)^{2}",
+                "note": "The extra length is on the straight line, so this form is valid."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.050\\,\\mathrm{J}",
+                "note": "0.050 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the force and check the energy with ½Fx.",
+            "steps": [
+              {
+                "tex": "F = (40)(0.050) = 2.0\\,\\mathrm{N}",
+                "note": "Force equals stiffness times extra length."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.050\\,\\mathrm{J}",
+                "note": "Half times 2.0 times 0.050 is 0.050 J, the same energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A catapult stores 0.80 J. The extra length is 0.20 m and the force-extension graph is straight through the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force at that extra length.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{2E_{\\mathrm{el}}}{x} = \\dfrac{2 \\times 0.80}{0.20}",
+                "note": "From half times force times extra length = 0.80 J."
+              },
+              {
+                "tex": "F = 8.0\\,\\mathrm{N}",
+                "note": "8.0 N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{F}{x} = \\dfrac{8.0}{0.20}",
+                "note": "Still on the straight line."
+              },
+              {
+                "tex": "k = 40\\,\\mathrm{N\\,m^{-1}}",
+                "note": "40 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force-extension graph is a curve. Counting squares gives an area of 1.4 J up to the final point, where the force is 10 N and the extra length is 0.20 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the elastic energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\text{area under the curve}",
+                "note": "For a curve, the energy is the counted area."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 1.4\\,\\mathrm{J}",
+                "note": "1.4 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why ½ × 10 × 0.20 is not the energy.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}(10)(0.20) = 1.0\\,\\mathrm{J}",
+                "note": "That is a triangle. The graph is not a triangle."
+              },
+              {
+                "tex": "1.4\\,\\mathrm{J} \\neq 1.0\\,\\mathrm{J}",
+                "note": "The counted area is the energy stored."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A spring storing 0.20 J launches a 0.050 kg trolley on a smooth flat track. All of the spring energy becomes kinetic energy."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the kinetic energy of the trolley as it leaves the spring.",
+            "steps": [
+              {
+                "tex": "\\text{the elastic store is emptied into the kinetic store}",
+                "note": "The track is smooth and flat, so no energy goes elsewhere."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 0.20\\,\\mathrm{J}",
+                "note": "0.20 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 0.20}{0.050}}",
+                "note": "From half times mass times speed squared = 0.20 J."
+              },
+              {
+                "tex": "v = 2.8\\,\\mathrm{m\\,s^{-1}}",
+                "note": "2.8 m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two springs, of stiffness 30 N m⁻¹ and 60 N m⁻¹, are each stretched by 0.040 m on their straight lines."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy in each spring.",
+            "steps": [
+              {
+                "tex": "E_1 = 0.024\\,\\mathrm{J}",
+                "note": "0.024 J in the 30 N m⁻¹ spring."
+              },
+              {
+                "tex": "E_2 = 0.048\\,\\mathrm{J}",
+                "note": "0.048 J in the 60 N m⁻¹ spring."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the stiffer spring stores more energy at the same extra length.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^{2}",
+                "note": "At the same extra length, the energy is proportional to the stiffness."
+              },
+              {
+                "tex": "60 = 2 \\times 30 \\Rightarrow E_2 = 2E_1",
+                "note": "The stiffer spring needs a bigger force for the same stretch, so its triangle is taller."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses ½kx² with the total length 0.25 m. The extra length is 0.050 m and k = 20 N m⁻¹. The spring is on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(20)(0.050)^{2}",
+                "note": "Use the extra length, not the whole length."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.025\\,\\mathrm{J}",
+                "note": "0.025 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the incorrect value from using 0.25 m.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wrong}} = \\tfrac{1}{2}(20)(0.25)^{2}",
+                "note": "Squaring the whole length makes a much larger, wrong energy."
+              },
+              {
+                "tex": "E_{\\text{wrong}} = 0.63\\,\\mathrm{J}",
+                "note": "0.63 J. The original length must not be included."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A force-extension graph is a straight line from the origin to 4.0 N at 0.10 m, then a different straight line to 6.0 N at 0.20 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy stored in the first section.",
+            "steps": [
+              {
+                "tex": "E_1 = \\tfrac{1}{2}(4.0)(0.10)",
+                "note": "The first section is a triangle."
+              },
+              {
+                "tex": "E_1 = 0.20\\,\\mathrm{J}",
+                "note": "0.20 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the total energy stored at 0.20 m.",
+            "steps": [
+              {
+                "tex": "E_2 = \\dfrac{4.0 + 6.0}{2} \\times 0.10 = 0.50\\,\\mathrm{J}",
+                "note": "The second section is a trapezium, not a triangle from the start."
+              },
+              {
+                "tex": "E = 0.70\\,\\mathrm{J}",
+                "note": "0.70 J altogether."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

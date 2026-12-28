@@ -23,6 +23,332 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A football is kicked at 16 m s⁻¹ at 30° above the horizontal, from level ground. Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal component of the initial velocity.",
+            "steps": [
+              {
+                "tex": "u_x = u\\cos 30^{\\circ}",
+                "note": "The angle is above the horizontal, so the horizontal component is adjacent. It stays constant because no horizontal force acts."
+              },
+              {
+                "tex": "u_x = 16\\cos 30^{\\circ}",
+                "note": "Keep the unrounded value for the later displacement."
+              },
+              {
+                "tex": "u_x = 13.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Horizontal. 3 s.f. It stays constant during the flight."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal displacement after 0.80 s.",
+            "steps": [
+              {
+                "tex": "s_x = u_x t",
+                "note": "Horizontal acceleration is zero, so this is not ½at²."
+              },
+              {
+                "tex": "s_x = (16\\cos 30^{\\circ})(0.80)",
+                "note": "Use the unrounded component, not a rounded 14."
+              },
+              {
+                "tex": "s_x = 11.1\\,\\mathrm{m}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball is thrown horizontally at 9.0 m s⁻¹ from a cliff. Take upwards as positive, use g = 9.81 m s⁻², and ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the horizontal component 0.50 s later.",
+            "steps": [
+              {
+                "tex": "u_x = 9.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "The throw is horizontal, so the whole initial velocity is horizontal."
+              },
+              {
+                "tex": "v_x = 9.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "No horizontal force, so the horizontal acceleration is zero and this component does not change."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical velocity after 0.50 s.",
+            "steps": [
+              {
+                "tex": "v_y = u_y + at",
+                "note": "The initial vertical component is zero. Upwards is positive, so a = −9.81 m s⁻²."
+              },
+              {
+                "tex": "v_y = 0 + (-9.81)(0.50)",
+                "note": "Do not mix the 9.0 m s⁻¹ into this vertical equation."
+              },
+              {
+                "tex": "v_y = -4.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards. Two significant figures match 0.50 s."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A stone is launched at 20 m s⁻¹ at 40° above the horizontal. Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the initial vertical component is 13 m s⁻¹.",
+            "steps": [
+              {
+                "tex": "u_y = 20\\sin 40^{\\circ}",
+                "note": "Opposite the angle above the horizontal."
+              },
+              {
+                "tex": "u_y = 13\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Upwards. The unrounded value is 12.9 m s⁻¹, which is 13 m s⁻¹ to 2 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the initial horizontal component.",
+            "steps": [
+              {
+                "tex": "u_x = 20\\cos 40^{\\circ}",
+                "note": "Adjacent to the angle. This component stays constant if air resistance is ignored."
+              },
+              {
+                "tex": "u_x = 15.3\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Horizontal. 3 s.f., one more figure than the 2 s.f. data, so the sine and cosine are not the limiting step in the working."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Rain falls at 8.0 m s⁻¹ at 30° to the vertical."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the vertical component of the velocity.",
+            "steps": [
+              {
+                "tex": "v_y = 8.0\\cos 30^{\\circ}",
+                "note": "The angle is with the vertical, so the vertical component is adjacent."
+              },
+              {
+                "tex": "v_y = 6.93\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "v_x = 8.0\\sin 30^{\\circ}",
+                "note": "The horizontal side is opposite the angle with the vertical. sin 30° is exactly 0.50."
+              },
+              {
+                "tex": "v_x = 4.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Horizontal, along the direction the rain is slanting."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "An aircraft velocity is 100 m s⁻¹ at 15° above the horizontal just after it leaves a deck. For the next 2.0 s treat the vertical motion as a projectile. Take upwards as positive, use g = 9.81 m s⁻², and ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the initial vertical component.",
+            "steps": [
+              {
+                "tex": "u_y = 100\\sin 15^{\\circ}",
+                "note": "Opposite the angle above the horizontal."
+              },
+              {
+                "tex": "u_y = 25.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Upwards. 3 s.f. Keep the unrounded value for (b)."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the vertical velocity 2.0 s later.",
+            "steps": [
+              {
+                "tex": "v_y = u_y - gt",
+                "note": "Upwards is positive, so the acceleration is −g. This equation is only for the vertical component."
+              },
+              {
+                "tex": "v_y = 100\\sin 15^{\\circ} - (9.81)(2.0)",
+                "note": "Do not replace the sine with the rounded 25.9 before subtracting."
+              },
+              {
+                "tex": "v_y = 6.3\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Upwards. Two significant figures. The velocity is still upwards, but smaller."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A golf ball leaves the club at 24 m s⁻¹ at 25° above the horizontal, over level ground. Take upwards as positive, use g = 9.81 m s⁻², and ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the initial vertical component.",
+            "steps": [
+              {
+                "tex": "u_y = 24\\sin 25^{\\circ}",
+                "note": "Opposite the angle above the horizontal."
+              },
+              {
+                "tex": "u_y = 10\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Upwards. Both 24 and 25 are given to 2 s.f., so the component is quoted to 2 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Determine the time to reach the highest point.",
+            "steps": [
+              {
+                "tex": "0 = u_y - gt",
+                "note": "At the highest point the vertical velocity is zero. Upwards is positive."
+              },
+              {
+                "tex": "t = \\dfrac{24\\sin 25^{\\circ}}{9.81}",
+                "note": "Use the unrounded sine, not the 2 s.f. component from (a)."
+              },
+              {
+                "tex": "t = 1.0\\,\\mathrm{s}",
+                "note": "Two significant figures. Using 10 / 9.81 would be a different rounding path."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The components of a velocity are 12 m s⁻¹ horizontal and 5.0 m s⁻¹ vertical upwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{12^{2} + 5.0^{2}}",
+                "note": "The components are perpendicular. Speed is the size of the velocity."
+              },
+              {
+                "tex": "v = 13\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Speed has no direction. The direction is in (b)."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the angle above the horizontal.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{5.0}{12}\\right)",
+                "note": "Vertical component over horizontal component."
+              },
+              {
+                "tex": "\\theta = 22.6^\\circ\\ \\text{above the horizontal}",
+                "note": "3 s.f. Together with the speed, this is the velocity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball is thrown horizontally at 7.0 m s⁻¹. Air resistance is ignored."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the horizontal component stays constant if air resistance is ignored.",
+            "steps": [
+              {
+                "tex": "F_x = 0",
+                "note": "Weight is vertical. With no air resistance there is no horizontal force."
+              },
+              {
+                "tex": "a_x = 0",
+                "note": "No horizontal resultant force means no horizontal acceleration, so the horizontal component does not change."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal distance travelled in 0.60 s.",
+            "steps": [
+              {
+                "tex": "s_x = u_x t = (7.0)(0.60)",
+                "note": "The horizontal component stays 7.0 m s⁻¹."
+              },
+              {
+                "tex": "s_x = 4.2\\,\\mathrm{m}",
+                "note": "Horizontal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -76,6 +402,332 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A football is kicked at 16 m s⁻¹ at 30° above the horizontal, from level ground. Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal component of the initial velocity.",
+            "steps": [
+              {
+                "tex": "u_x = u\\cos 30^{\\circ}",
+                "note": "Use cosine. With air resistance ignored, this component does not change."
+              },
+              {
+                "tex": "u_x = 16\\cos 30^{\\circ}",
+                "note": "16 times cos 30°."
+              },
+              {
+                "tex": "u_x = 13.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Horizontal. 3 s.f. It stays constant."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal displacement after 0.80 s.",
+            "steps": [
+              {
+                "tex": "s_x = u_x t",
+                "note": "No horizontal acceleration, so distance is horizontal velocity times time."
+              },
+              {
+                "tex": "s_x = (16\\cos 30^{\\circ})(0.80)",
+                "note": "Use the full cosine value, then round the answer."
+              },
+              {
+                "tex": "s_x = 11.1\\,\\mathrm{m}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball is thrown horizontally at 9.0 m s⁻¹ from a cliff. Up is positive. Use g = 9.81 m s⁻². Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the horizontal component 0.50 s later.",
+            "steps": [
+              {
+                "tex": "u_x = 9.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "The throw is sideways, so the horizontal component starts at 9.0 m s⁻¹."
+              },
+              {
+                "tex": "v_x = 9.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Nothing pulls the ball sideways, so the horizontal component is still 9.0 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical velocity after 0.50 s.",
+            "steps": [
+              {
+                "tex": "v_y = u_y + at",
+                "note": "It was not thrown up or down, so the vertical start speed is 0. Up is positive, so acceleration is negative."
+              },
+              {
+                "tex": "v_y = 0 + (-9.81)(0.50)",
+                "note": "The 9.0 m s⁻¹ is horizontal. Leave it out of this line."
+              },
+              {
+                "tex": "v_y = -4.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards. The minus sign means down."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A stone is launched at 20 m s⁻¹ at 40° above the horizontal. Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the initial vertical component is 13 m s⁻¹.",
+            "steps": [
+              {
+                "tex": "u_y = 20\\sin 40^{\\circ}",
+                "note": "The upward part uses sine."
+              },
+              {
+                "tex": "u_y = 13\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Upwards. To 3 s.f. it is 12.9, which rounds to 13 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the initial horizontal component.",
+            "steps": [
+              {
+                "tex": "u_x = 20\\cos 40^{\\circ}",
+                "note": "Use cosine. This sideways component stays constant."
+              },
+              {
+                "tex": "u_x = 15.3\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Horizontal. Given to 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Rain falls at 8.0 m s⁻¹ at 30° to the vertical."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the vertical component of the velocity.",
+            "steps": [
+              {
+                "tex": "v_y = 8.0\\cos 30^{\\circ}",
+                "note": "The angle is next to the vertical, so use cosine."
+              },
+              {
+                "tex": "v_y = 6.93\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "v_x = 8.0\\sin 30^{\\circ}",
+                "note": "Use sine. sin 30° is 0.50."
+              },
+              {
+                "tex": "v_x = 4.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Horizontal, the way the rain is slanting."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "Just after leaving a deck, an aircraft velocity is 100 m s⁻¹ at 15° above the horizontal. For the next 2.0 s treat the vertical motion like a projectile. Up is positive. Use g = 9.81 m s⁻². Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the initial vertical component.",
+            "steps": [
+              {
+                "tex": "u_y = 100\\sin 15^{\\circ}",
+                "note": "The upward part is 100 times sin 15°."
+              },
+              {
+                "tex": "u_y = 25.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Upwards. 3 s.f. Keep the fuller value for the next part."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the vertical velocity 2.0 s later.",
+            "steps": [
+              {
+                "tex": "v_y = u_y - gt",
+                "note": "Up is positive, so gravity is taken away. Use only the vertical component."
+              },
+              {
+                "tex": "v_y = 100\\sin 15^{\\circ} - (9.81)(2.0)",
+                "note": "Subtract after using the full sine, not after rounding to 25.9."
+              },
+              {
+                "tex": "v_y = 6.3\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Still upwards, but slower. 2 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A golf ball leaves the club at 24 m s⁻¹ at 25° above the horizontal, over level ground. Up is positive. Use g = 9.81 m s⁻². Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the initial vertical component.",
+            "steps": [
+              {
+                "tex": "u_y = 24\\sin 25^{\\circ}",
+                "note": "Use sine for the upward component."
+              },
+              {
+                "tex": "u_y = 10\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Upwards. 2 s.f., matching the data."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Determine the time to reach the highest point.",
+            "steps": [
+              {
+                "tex": "0 = u_y - gt",
+                "note": "At the top, the vertical velocity is zero."
+              },
+              {
+                "tex": "t = \\dfrac{24\\sin 25^{\\circ}}{9.81}",
+                "note": "Divide the full upward component by 9.81. Do not use the rounded 10."
+              },
+              {
+                "tex": "t = 1.0\\,\\mathrm{s}",
+                "note": "2 s.f. Do not divide the already rounded 10 by 9.81."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A velocity has components 12 m s⁻¹ horizontal and 5.0 m s⁻¹ vertical upwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{12^{2} + 5.0^{2}}",
+                "note": "The two components are at right angles. Pythagoras gives the speed."
+              },
+              {
+                "tex": "v = 13\\,\\mathrm{m\\,s^{-1}}",
+                "note": "No direction yet. The angle is the next part."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the angle above the horizontal.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{5.0}{12}\\right)",
+                "note": "Tan inverse of 5.0 over 12."
+              },
+              {
+                "tex": "\\theta = 22.6^\\circ\\ \\text{above the horizontal}",
+                "note": "Above the horizontal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball is thrown horizontally at 7.0 m s⁻¹. Air resistance is ignored."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the horizontal component stays constant if air resistance is ignored.",
+            "steps": [
+              {
+                "tex": "F_x = 0",
+                "note": "The weight pulls straight down. Nothing pushes the ball sideways."
+              },
+              {
+                "tex": "a_x = 0",
+                "note": "No sideways force means no sideways acceleration, so that component stays the same."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal distance travelled in 0.60 s.",
+            "steps": [
+              {
+                "tex": "s_x = u_x t = (7.0)(0.60)",
+                "note": "7.0 times 0.60, because the horizontal velocity does not change."
+              },
+              {
+                "tex": "s_x = 4.2\\,\\mathrm{m}",
+                "note": "Horizontal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

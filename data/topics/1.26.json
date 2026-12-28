@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A sphere falls through oil. After the speed has become steady it is timed over 0.20 m. The time is 8.0 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the terminal velocity.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{s}{t} = \\dfrac{0.20}{8.0}",
+                "note": "The speed is constant over the timed distance, so distance over time is the terminal velocity."
+              },
+              {
+                "tex": "v = 0.025\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.025 m s⁻¹ downwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the timing must not start at the oil surface.",
+            "steps": [
+              {
+                "tex": "\\text{near the surface the sphere is still accelerating}",
+                "note": "The average speed from the surface is less than the terminal velocity."
+              },
+              {
+                "tex": "\\text{time only after the speed is steady}",
+                "note": "Two equal distances should take equal times before the timed section is trusted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A micrometer gives the diameter of a sphere as 3.20 mm, 3.24 mm and 3.22 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mean diameter.",
+            "steps": [
+              {
+                "tex": "d = \\dfrac{3.20 + 3.24 + 3.22}{3}",
+                "note": "Repeat readings reduce the effect of a single awkward reading."
+              },
+              {
+                "tex": "d = 3.22\\,\\mathrm{mm}",
+                "note": "3.22 mm."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the radius in metres.",
+            "steps": [
+              {
+                "tex": "r = \\dfrac{3.22}{2} = 1.61\\,\\mathrm{mm}",
+                "note": "Stokes' law uses the radius, not the diameter."
+              },
+              {
+                "tex": "r = 1.61 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "1.61 × 10⁻³ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A sphere of radius 2.0 × 10⁻³ m falls at a terminal velocity of 0.040 m s⁻¹ in oil of viscosity 1.4 Pa s. Stokes' law applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(1.4)(2.0 \\times 10^{-3})(0.040)",
+                "note": "Use the terminal velocity, not a speed from earlier in the fall."
+              },
+              {
+                "tex": "F = 2.1 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "2.1 × 10⁻³ N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State why this drag, together with the upthrust, equals the weight.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "The sphere is at terminal velocity."
+              },
+              {
+                "tex": "W = U + F",
+                "note": "The resultant force is zero, so the upward forces balance the weight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "The temperature of the oil rises during the lesson. The same sphere is timed again."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State what happens to the viscosity of a liquid when the temperature rises.",
+            "steps": [
+              {
+                "tex": "\\eta\\ \\text{decreases}",
+                "note": "A liquid becomes less viscous as it gets warmer."
+              },
+              {
+                "tex": "\\text{temperature is a control variable}",
+                "note": "A fair comparison needs the same temperature."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the effect on the terminal velocity.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi\\eta rv",
+                "note": "A smaller viscosity gives a smaller drag at the same speed."
+              },
+              {
+                "tex": "v_{\\text{terminal}}\\ \\text{increases}",
+                "note": "The sphere must go faster before the drag is large enough, with the upthrust, to balance the weight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Six times for the same terminal-velocity distance are 10.2 s, 10.4 s, 10.1 s, 12.8 s, 10.3 s and 10.5 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State which time is anomalous.",
+            "steps": [
+              {
+                "tex": "12.8\\,\\mathrm{s}",
+                "note": "It is far from the cluster near 10.3 s."
+              },
+              {
+                "tex": "\\text{check it, and leave it out of the mean}",
+                "note": "An anomalous time should not be forced into the average."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the mean of the remaining times.",
+            "steps": [
+              {
+                "tex": "\\bar{t} = \\dfrac{10.2 + 10.4 + 10.1 + 10.3 + 10.5}{5}",
+                "note": "Five readings remain."
+              },
+              {
+                "tex": "\\bar{t} = 10.3\\,\\mathrm{s}",
+                "note": "10.3 s."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses the diameter, 4.0 × 10⁻³ m, in Stokes' law instead of the radius. The viscosity is 1.0 Pa s and the terminal velocity is 0.020 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct drag.",
+            "steps": [
+              {
+                "tex": "r = 2.0 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "The radius is half the diameter."
+              },
+              {
+                "tex": "F = 7.5 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "7.5 × 10⁻⁴ N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the value the student gets and why it is wrong.",
+            "steps": [
+              {
+                "tex": "F_{\\text{wrong}} = 1.5 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "1.5 × 10⁻³ N, twice the correct drag."
+              },
+              {
+                "tex": "\\text{Stokes' law uses } r,\\ \\text{not } d",
+                "note": "Using the diameter doubles the result."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The distance between the timing marks is 25.0 cm. The mean time at terminal velocity is 12.5 s. The radius is 1.5 mm and the viscosity is 1.8 Pa s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the terminal velocity.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{0.250}{12.5}",
+                "note": "25.0 cm is 0.250 m."
+              },
+              {
+                "tex": "v = 0.0200\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.0200 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(1.8)(1.5 \\times 10^{-3})(0.0200)",
+                "note": "Radius 1.5 mm is 1.5 × 10⁻³ m."
+              },
+              {
+                "tex": "F = 1.0 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "1.0 × 10⁻³ N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student wants to be sure a sphere has reached terminal velocity before using its speed in Stokes' law. The oil temperature can change."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe how to check that the speed is steady.",
+            "steps": [
+              {
+                "tex": "\\text{time two successive equal distances}",
+                "note": "If the times are equal, the speed is constant."
+              },
+              {
+                "tex": "\\text{equal times mean terminal velocity}",
+                "note": "Do not start the measured run until those times agree."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State one control variable and why it matters.",
+            "steps": [
+              {
+                "tex": "\\text{temperature of the oil}",
+                "note": "Viscosity changes with temperature."
+              },
+              {
+                "tex": "\\text{keep the temperature the same}",
+                "note": "Otherwise a change in terminal velocity may be caused by the oil warming, not by the change being tested."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A sphere falls through oil. After the speed has become steady it is timed over 0.20 m. The time is 8.0 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the steady speed.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{s}{t} = \\dfrac{0.20}{8.0}",
+                "note": "The speed is steady over the timed distance, so distance over time is the final speed."
+              },
+              {
+                "tex": "v = 0.025\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.025 m s⁻¹ downwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the timing must not start at the oil surface.",
+            "steps": [
+              {
+                "tex": "\\text{near the surface the sphere is still accelerating}",
+                "note": "Near the surface the sphere is still speeding up."
+              },
+              {
+                "tex": "\\text{time only after the speed is steady}",
+                "note": "Time only after the speed has stopped increasing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A micrometer gives the diameter of a sphere as 3.20 mm, 3.24 mm and 3.22 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mean diameter.",
+            "steps": [
+              {
+                "tex": "d = \\dfrac{3.20 + 3.24 + 3.22}{3}",
+                "note": "Repeat readings reduce the effect of one awkward reading."
+              },
+              {
+                "tex": "d = 3.22\\,\\mathrm{mm}",
+                "note": "3.22 mm."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the radius in metres.",
+            "steps": [
+              {
+                "tex": "r = \\dfrac{3.22}{2} = 1.61\\,\\mathrm{mm}",
+                "note": "Stokes' law uses the radius, not the diameter."
+              },
+              {
+                "tex": "r = 1.61 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "1.61 × 10⁻³ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A sphere of radius 2.0 × 10⁻³ m falls at a steady speed of 0.040 m s⁻¹ in oil of viscosity 1.4 Pa s. Stokes' law applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(1.4)(2.0 \\times 10^{-3})(0.040)",
+                "note": "Use the steady speed, not a speed from earlier in the fall."
+              },
+              {
+                "tex": "F = 2.1 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "2.1 × 10⁻³ N upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State why this drag, together with the upthrust, equals the weight.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "The sphere is at its steady speed."
+              },
+              {
+                "tex": "W = U + F",
+                "note": "The leftover force is zero, so the upward forces match the weight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "The temperature of the oil rises during the lesson. The same sphere is timed again."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State what happens to the viscosity of a liquid when the temperature rises.",
+            "steps": [
+              {
+                "tex": "\\eta\\ \\text{decreases}",
+                "note": "A liquid gets runnier as it gets warmer."
+              },
+              {
+                "tex": "\\text{temperature is a control variable}",
+                "note": "A fair test needs the same temperature."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the effect on the steady speed.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi\\eta rv",
+                "note": "A smaller viscosity gives a smaller drag at the same speed."
+              },
+              {
+                "tex": "v_{\\text{terminal}}\\ \\text{increases}",
+                "note": "The sphere must go faster before the drag is large enough to balance the weight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Six times for the same steady-speed distance are 10.2 s, 10.4 s, 10.1 s, 12.8 s, 10.3 s and 10.5 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State which time does not fit.",
+            "steps": [
+              {
+                "tex": "12.8\\,\\mathrm{s}",
+                "note": "It is much larger than the other times."
+              },
+              {
+                "tex": "\\text{check it, and leave it out of the mean}",
+                "note": "Do not force it into the average."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the mean of the remaining times.",
+            "steps": [
+              {
+                "tex": "\\bar{t} = \\dfrac{10.2 + 10.4 + 10.1 + 10.3 + 10.5}{5}",
+                "note": "Five readings remain."
+              },
+              {
+                "tex": "\\bar{t} = 10.3\\,\\mathrm{s}",
+                "note": "10.3 s."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses the diameter, 4.0 × 10⁻³ m, in Stokes' law instead of the radius. The viscosity is 1.0 Pa s and the steady speed is 0.020 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct drag.",
+            "steps": [
+              {
+                "tex": "r = 2.0 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "The radius is half the diameter."
+              },
+              {
+                "tex": "F = 7.5 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "7.5 × 10⁻⁴ N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the value the student gets and why it is wrong.",
+            "steps": [
+              {
+                "tex": "F_{\\text{wrong}} = 1.5 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "1.5 × 10⁻³ N, twice the correct drag."
+              },
+              {
+                "tex": "\\text{Stokes' law uses } r,\\ \\text{not } d",
+                "note": "Using the diameter doubles the result."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The distance between the timing marks is 25.0 cm. The mean time at the steady speed is 12.5 s. The radius is 1.5 mm and the viscosity is 1.8 Pa s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the steady speed.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{0.250}{12.5}",
+                "note": "25.0 cm is 0.250 m."
+              },
+              {
+                "tex": "v = 0.0200\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.0200 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(1.8)(1.5 \\times 10^{-3})(0.0200)",
+                "note": "The radius is 1.5 × 10⁻³ m."
+              },
+              {
+                "tex": "F = 1.0 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "1.0 × 10⁻³ N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student wants to be sure a sphere has reached its steady speed before using that speed in Stokes' law. The oil temperature can change."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe how to check that the speed is steady.",
+            "steps": [
+              {
+                "tex": "\\text{time two successive equal distances}",
+                "note": "If the times are equal, the speed is not changing."
+              },
+              {
+                "tex": "\\text{equal times mean terminal velocity}",
+                "note": "Do not start the measured run until those times agree."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State one control variable and why it matters.",
+            "steps": [
+              {
+                "tex": "\\text{temperature of the oil}",
+                "note": "The runniness of the oil changes with temperature."
+              },
+              {
+                "tex": "\\text{keep the temperature the same}",
+                "note": "Otherwise a change in the steady speed may be caused by the oil warming."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

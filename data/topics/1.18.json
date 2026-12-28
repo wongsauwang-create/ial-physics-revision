@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A trolley of mass 2.0 kg moves at 3.0 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}mv^{2} = \\tfrac{1}{2}(2.0)(3.0)^{2}",
+                "note": "Square the speed, not the half-mass."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 9.0\\,\\mathrm{J}",
+                "note": "Kinetic energy is a scalar."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy if the speed doubles.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(2.0)(6.0)^{2}",
+                "note": "Doubling the speed multiplies v² by four."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 36\\,\\mathrm{J}",
+                "note": "36 J, four times 9.0 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A car of mass 900 kg has kinetic energy 1.8 × 10⁵ J."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2E_{\\mathrm{k}}}{m}} = \\sqrt{\\dfrac{2 \\times 1.8 \\times 10^{5}}{900}}",
+                "note": "Rearrange ½mv² before substituting."
+              },
+              {
+                "tex": "v = 20\\,\\mathrm{m\\,s^{-1}}",
+                "note": "20 m s⁻¹. The direction is not fixed by the kinetic energy."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State why the direction of travel is not needed.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}}\\ \\text{uses speed, not velocity}",
+                "note": "Kinetic energy is a scalar."
+              },
+              {
+                "tex": "v^{2}\\ \\text{removes the sign}",
+                "note": "A negative velocity squares to the same kinetic energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball of mass 0.40 kg speeds up from 2.0 m s⁻¹ to 5.0 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the initial kinetic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(0.40)(2.0)^{2}",
+                "note": "Use the initial speed."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 0.80\\,\\mathrm{J}",
+                "note": "0.80 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the increase in kinetic energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{k}} = \\tfrac{1}{2}(0.40)(5.0)^{2} - 0.80",
+                "note": "Final kinetic energy minus initial kinetic energy."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{k}} = 4.2\\,\\mathrm{J}",
+                "note": "4.2 J. The final kinetic energy is 5.0 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two objects each have kinetic energy 16 J. One has mass 0.50 kg. The other has mass 2.0 kg."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed of the 0.50 kg object.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 16}{0.50}}",
+                "note": "Same energy and smaller mass means a larger speed."
+              },
+              {
+                "tex": "v = 8.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "8.0 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed of the 2.0 kg object.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 16}{2.0}}",
+                "note": "The larger mass needs a smaller speed for the same kinetic energy."
+              },
+              {
+                "tex": "v = 4.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "4.0 m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student forgets to square the speed for a 4.0 kg object moving at 5.0 m s⁻¹, and calculates ½mv."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct kinetic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(4.0)(5.0)^{2}",
+                "note": "The square is on the speed only."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 50\\,\\mathrm{J}",
+                "note": "50 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the incorrect value and the mistake.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wrong}} = 10\\,\\mathrm{J}",
+                "note": "10 J. The speed was not squared."
+              },
+              {
+                "tex": "\\text{square } v,\\ \\text{not } \\tfrac{1}{2}m",
+                "note": "½m is already the factor in front. Only v is squared."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 70 kg runner and a 0.20 kg ball both move at 4.0 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate both kinetic energies.",
+            "steps": [
+              {
+                "tex": "E_{\\text{runner}} = 560\\,\\mathrm{J}",
+                "note": "560 J."
+              },
+              {
+                "tex": "E_{\\text{ball}} = 1.6\\,\\mathrm{J}",
+                "note": "1.6 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why equal speeds do not mean equal kinetic energies.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} \\propto m \\text{ at the same speed}",
+                "note": "Kinetic energy is proportional to mass when the speed is fixed."
+              },
+              {
+                "tex": "70 \\gg 0.20",
+                "note": "The runner's mass is much larger, so the kinetic energy is much larger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 1.5 kg model vehicle starts from rest and is given 12 J of kinetic energy. Friction is ignored."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed reached.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 12}{1.5}}",
+                "note": "All 12 J is kinetic energy."
+              },
+              {
+                "tex": "v = 4.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "4.0 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done on the vehicle.",
+            "steps": [
+              {
+                "tex": "\\text{work done} = \\text{gain in kinetic energy}",
+                "note": "No other store changed, and friction was ignored."
+              },
+              {
+                "tex": "W = 12\\,\\mathrm{J}",
+                "note": "12 J transferred to the kinetic store."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 3.0 kg block moving at 4.0 m s⁻¹ on level ground is brought to rest by friction in 2.0 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy removed.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(3.0)(4.0)^{2}",
+                "note": "The block ends at rest, so all of this kinetic energy is removed."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 24\\,\\mathrm{J}",
+                "note": "24 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the average friction force.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{24}{2.0}",
+                "note": "The work done by friction is −24 J over 2.0 m."
+              },
+              {
+                "tex": "F = 12\\,\\mathrm{N}",
+                "note": "12 N, opposite to the motion."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A trolley of mass 2.0 kg moves at 3.0 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}mv^{2} = \\tfrac{1}{2}(2.0)(3.0)^{2}",
+                "note": "Square the speed. Do not square the 1.0 from ½ × 2.0."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 9.0\\,\\mathrm{J}",
+                "note": "9.0 J. Kinetic energy has no direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy if the speed doubles.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(2.0)(6.0)^{2}",
+                "note": "Doubling the speed multiplies the kinetic energy by four."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 36\\,\\mathrm{J}",
+                "note": "36 J, four times 9.0 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A car of mass 900 kg has kinetic energy 1.8 × 10⁵ J."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2E_{\\mathrm{k}}}{m}} = \\sqrt{\\dfrac{2 \\times 1.8 \\times 10^{5}}{900}}",
+                "note": "Rearrange before you put the numbers in."
+              },
+              {
+                "tex": "v = 20\\,\\mathrm{m\\,s^{-1}}",
+                "note": "20 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State why the direction of travel is not needed.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}}\\ \\text{uses speed, not velocity}",
+                "note": "Kinetic energy has no direction."
+              },
+              {
+                "tex": "v^{2}\\ \\text{removes the sign}",
+                "note": "A backwards velocity gives the same kinetic energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball of mass 0.40 kg speeds up from 2.0 m s⁻¹ to 5.0 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the starting kinetic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(0.40)(2.0)^{2}",
+                "note": "Use the start speed."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 0.80\\,\\mathrm{J}",
+                "note": "0.80 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the increase in kinetic energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{k}} = \\tfrac{1}{2}(0.40)(5.0)^{2} - 0.80",
+                "note": "End value minus start value."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{k}} = 4.2\\,\\mathrm{J}",
+                "note": "4.2 J. The end value is 5.0 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two objects each have kinetic energy 16 J. One has mass 0.50 kg. The other has mass 2.0 kg."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed of the 0.50 kg object.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 16}{0.50}}",
+                "note": "Same energy and smaller mass means a larger speed."
+              },
+              {
+                "tex": "v = 8.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "8.0 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed of the 2.0 kg object.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 16}{2.0}}",
+                "note": "The heavier object needs a smaller speed for the same kinetic energy."
+              },
+              {
+                "tex": "v = 4.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "4.0 m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student forgets to square the speed for a 4.0 kg object moving at 5.0 m s⁻¹, and works out ½mv."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct kinetic energy.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(4.0)(5.0)^{2}",
+                "note": "Square the speed only."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 50\\,\\mathrm{J}",
+                "note": "50 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the incorrect value and the mistake.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wrong}} = 10\\,\\mathrm{J}",
+                "note": "10 J. The speed was not squared."
+              },
+              {
+                "tex": "\\text{square } v,\\ \\text{not } \\tfrac{1}{2}m",
+                "note": "The ½m stays as it is. Only the speed is squared."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 70 kg runner and a 0.20 kg ball both move at 4.0 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate both kinetic energies.",
+            "steps": [
+              {
+                "tex": "E_{\\text{runner}} = 560\\,\\mathrm{J}",
+                "note": "560 J."
+              },
+              {
+                "tex": "E_{\\text{ball}} = 1.6\\,\\mathrm{J}",
+                "note": "1.6 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why equal speeds do not mean equal kinetic energies.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} \\propto m \\text{ at the same speed}",
+                "note": "At the same speed, kinetic energy is proportional to mass."
+              },
+              {
+                "tex": "70 \\gg 0.20",
+                "note": "The runner has much more mass, so much more kinetic energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 1.5 kg model vehicle starts still and is given 12 J of kinetic energy. Friction is ignored."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed reached.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{\\dfrac{2 \\times 12}{1.5}}",
+                "note": "All 12 J is kinetic energy."
+              },
+              {
+                "tex": "v = 4.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "4.0 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done on the vehicle.",
+            "steps": [
+              {
+                "tex": "\\text{work done} = \\text{gain in kinetic energy}",
+                "note": "No other store changed, and friction was ignored."
+              },
+              {
+                "tex": "W = 12\\,\\mathrm{J}",
+                "note": "12 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 3.0 kg block moving at 4.0 m s⁻¹ on flat ground is brought to rest by friction in 2.0 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy removed.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(3.0)(4.0)^{2}",
+                "note": "The block ends still, so all of this kinetic energy is removed."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 24\\,\\mathrm{J}",
+                "note": "24 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the average friction force.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{24}{2.0}",
+                "note": "Friction takes 24 J away over 2.0 m."
+              },
+              {
+                "tex": "F = 12\\,\\mathrm{N}",
+                "note": "12 N, against the motion."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

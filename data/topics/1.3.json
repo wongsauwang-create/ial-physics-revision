@@ -28,6 +28,340 @@
     ],
     "examples": [
       {
+        "marks": 5,
+        "stemBlocks": [
+          "A velocity–time graph for a tram on a straight track is a straight line from 2.0 m s⁻¹ to 14 m s⁻¹ in 6.0 s. The tram does not reverse. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration from the slope.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t}",
+                "note": "The slope of a velocity–time graph is the acceleration. Keep the sign."
+              },
+              {
+                "tex": "a = \\dfrac{14 - 2.0}{6.0}",
+                "note": "The line rises, so the acceleration is forwards."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement using a trapezium.",
+            "steps": [
+              {
+                "tex": "s = \\dfrac{v_{1} + v_{2}}{2} \\times t",
+                "note": "The area under a straight v–t line that does not meet the origin is a trapezium."
+              },
+              {
+                "tex": "s = \\dfrac{2.0 + 14}{2} \\times 6.0",
+                "note": "Do not use a triangle of height 14 m s⁻¹. The velocity does not start at zero."
+              },
+              {
+                "tex": "s = 48\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A curved velocity–time graph is drawn on paper where one small square is 0.80 m s⁻¹ by 0.50 s. Between the times asked, 32 squares are complete and 8 are cut by the line. Treat each cut square as a half."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Estimate the displacement.",
+            "steps": [
+              {
+                "tex": "\\text{one square} = (0.80)(0.50)",
+                "note": "Area on a v–t graph is displacement. Multiply the sides of one square."
+              },
+              {
+                "tex": "s = 32 \\times 0.40 + 8 \\times 0.20",
+                "note": "Whole squares count fully. Cut squares are taken as half, as instructed."
+              },
+              {
+                "tex": "s = 14.4\\,\\mathrm{m}",
+                "note": "This is an estimate. Three significant figures follow the square size and the exact count given."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the value is an estimate.",
+            "steps": [
+              {
+                "tex": "\\text{cut squares are not all exactly half}",
+                "note": "The instruction to count a half is a fair average, not the true area of each cut square."
+              },
+              {
+                "tex": "\\text{a curve is not a single triangle}",
+                "note": "Forcing one triangle or trapezium onto a curve would miss the bends."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A displacement–time graph for a cyclist on a straight road is a curve. The tangent at t = 4.0 s passes through (0, 1.0 m) and (8.0 s, 13 m). Take the direction of travel as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the instantaneous velocity at t = 4.0 s.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope of the tangent}",
+                "note": "The tangent touches the curve at the instant asked."
+              },
+              {
+                "tex": "v = \\dfrac{13 - 1.0}{8.0 - 0}",
+                "note": "Both points lie on the tangent. The 4.0 s is the instant, not the run used in the slope."
+              },
+              {
+                "tex": "v = 1.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the positive direction at that instant."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what the area under this displacement–time graph does not represent.",
+            "steps": [
+              {
+                "tex": "\\text{area under } s\\text{-}t \\neq s",
+                "note": "The displacement has already been plotted on the vertical axis. The area is not another displacement."
+              },
+              {
+                "tex": "\\text{area under } s\\text{-}t \\neq v",
+                "note": "Velocity is the slope. The area would have the unit m s, which is neither velocity nor displacement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A velocity–time graph for a car on a straight road has an area of 25 m above the time axis and an area of 7.0 m below it. Take the positive direction as the direction of the first area."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the displacement.",
+            "steps": [
+              {
+                "tex": "s = A_{\\text{above}} - A_{\\text{below}}",
+                "note": "Area below the axis is a negative displacement. Subtract it."
+              },
+              {
+                "tex": "s = 25 - 7.0",
+                "note": "The signs follow the chosen positive direction."
+              },
+              {
+                "tex": "s = 18\\,\\mathrm{m}",
+                "note": "In the positive direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the distance travelled.",
+            "steps": [
+              {
+                "tex": "\\text{distance} = A_{\\text{above}} + A_{\\text{below}}",
+                "note": "Distance adds the sizes. A reversal still counts as ground covered."
+              },
+              {
+                "tex": "\\text{distance} = 32\\,\\mathrm{m}",
+                "note": "No direction. 32 m is not the displacement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two points on a straight velocity–time line are (2.0 s, 3.0 m s⁻¹) and (8.0 s, 15 m s⁻¹). A student calculates (3.0 − 15) / (8.0 − 2.0). Take the positive direction as the direction of the velocities."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration correctly.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v_{2} - v_{1}}{t_{2} - t_{1}}",
+                "note": "Subtract in the same order for velocity and time. Later minus earlier."
+              },
+              {
+                "tex": "a = \\dfrac{15 - 3.0}{8.0 - 2.0}",
+                "note": "The line rises, so this acceleration is positive."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "In the positive direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the sign of the student's value.",
+            "steps": [
+              {
+                "tex": "a_{\\text{student}} = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Only the velocity subtraction was reversed. The time subtraction was left in the correct order."
+              },
+              {
+                "tex": "\\text{the line is rising, so } a > 0",
+                "note": "The negative sign is a subtraction error, not a real deceleration."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A straight velocity–time line for a cart passes through (0, 0) and (5.0 s, 10 m s⁻¹). Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{10 - 0}{5.0 - 0}",
+                "note": "Slope between the two given points."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement from the triangular area.",
+            "steps": [
+              {
+                "tex": "s = \\tfrac{1}{2}(5.0)(10)",
+                "note": "The line starts at the origin, so the area is a triangle, not a trapezium."
+              },
+              {
+                "tex": "s = 25\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A velocity–time graph falls in a straight line from 12 m s⁻¹ to 4.0 m s⁻¹ in 4.0 s, then stays at 4.0 m s⁻¹ for 6.0 s. The velocity stays positive. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration in the first 4.0 s.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{4.0 - 12}{4.0}",
+                "note": "Use only the sloping section. The later horizontal section has a different acceleration."
+              },
+              {
+                "tex": "a = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The object is slowing but still moving forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement in the whole 10 s.",
+            "steps": [
+              {
+                "tex": "s = \\text{trapezium} + \\text{rectangle}",
+                "note": "Split the graph. Do not use one triangle for the whole 10 s."
+              },
+              {
+                "tex": "s = \\dfrac{12 + 4.0}{2}(4.0) + (4.0)(6.0)",
+                "note": "Trapezium 32 m plus rectangle 24 m."
+              },
+              {
+                "tex": "s = 56\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An s–t graph is a curve that gets steeper. A student draws a chord from t = 0 to t = 8.0 s and treats its slope as the velocity at t = 8.0 s. The displacement stays positive and increasing."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why that chord is not the velocity at t = 8.0 s.",
+            "steps": [
+              {
+                "tex": "v_{\\text{chord}} = \\dfrac{\\Delta s}{8.0\\,\\mathrm{s}}",
+                "note": "A chord gives the average velocity over the whole interval from 0 to 8.0 s."
+              },
+              {
+                "tex": "v(8.0\\,\\mathrm{s}) = \\text{slope of the tangent}",
+                "note": "The instant needs the tangent at t = 8.0 s. On this curve the tangent is steeper than the chord."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State how a positive increasing acceleration would show on this s–t graph.",
+            "steps": [
+              {
+                "tex": "\\text{the slope of the tangent increases}",
+                "note": "A positive acceleration means the velocity, which is the tangent slope, is increasing."
+              },
+              {
+                "tex": "\\text{the steepening becomes faster}",
+                "note": "If the acceleration itself is increasing, the slope of the tangent increases at an increasing rate."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Reads the slope of a velocity-time graph as velocity.",
         "fix": "The vertical axis is already velocity. The slope is how that velocity changes: the acceleration."
       },
@@ -81,6 +415,340 @@
       }
     ],
     "examples": [
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A tram on a straight track has a straight velocity–time line from 2.0 m s⁻¹ to 14 m s⁻¹ in 6.0 s. It does not turn around. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration from the slope.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t}",
+                "note": "Slope means change of velocity divided by change of time."
+              },
+              {
+                "tex": "a = \\dfrac{14 - 2.0}{6.0}",
+                "note": "The line goes up, so the tram is speeding up forwards."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement using a trapezium.",
+            "steps": [
+              {
+                "tex": "s = \\dfrac{v_{1} + v_{2}}{2} \\times t",
+                "note": "Average of the two velocities, times the time. That is the trapezium."
+              },
+              {
+                "tex": "s = \\dfrac{2.0 + 14}{2} \\times 6.0",
+                "note": "Do not use half of 14 times 6. The tram was already moving at 2.0 m s⁻¹."
+              },
+              {
+                "tex": "s = 48\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A curved velocity–time graph is drawn on squared paper. One small square is 0.80 m s⁻¹ tall and 0.50 s wide. In the time asked, the line covers 32 whole squares and cuts 8 squares. Count each cut square as a half."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Estimate the displacement.",
+            "steps": [
+              {
+                "tex": "\\text{one square} = (0.80)(0.50)",
+                "note": "Each square stands for velocity times time, which is a displacement."
+              },
+              {
+                "tex": "s = 32 \\times 0.40 + 8 \\times 0.20",
+                "note": "32 full squares plus 8 half squares."
+              },
+              {
+                "tex": "s = 14.4\\,\\mathrm{m}",
+                "note": "This is an estimate, not an exact measurement off the curve."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the value is an estimate.",
+            "steps": [
+              {
+                "tex": "\\text{cut squares are not all exactly half}",
+                "note": "Some cut squares are more than half full and some are less."
+              },
+              {
+                "tex": "\\text{a curve is not a single triangle}",
+                "note": "You cannot replace the curve with one straight shape and still call it exact."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A cyclist on a straight road has a curved displacement–time graph. The tangent at t = 4.0 s passes through (0, 1.0 m) and (8.0 s, 13 m). The direction of travel is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the velocity at the instant t = 4.0 s.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope of the tangent}",
+                "note": "Use the tangent, not a chord across the curve."
+              },
+              {
+                "tex": "v = \\dfrac{13 - 1.0}{8.0 - 0}",
+                "note": "The run of this tangent is 8.0 s, even though the instant is 4.0 s."
+              },
+              {
+                "tex": "v = 1.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the positive direction at that moment."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what the area under this displacement–time graph does not represent.",
+            "steps": [
+              {
+                "tex": "\\text{area under } s\\text{-}t \\neq s",
+                "note": "The displacement is the vertical reading, not the space under the line."
+              },
+              {
+                "tex": "\\text{area under } s\\text{-}t \\neq v",
+                "note": "Velocity is the slope. The area is not a velocity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A car on a straight road has a velocity–time graph. The area above the time axis is 25 m and the area below it is 7.0 m. The first area is the positive direction."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the displacement.",
+            "steps": [
+              {
+                "tex": "s = A_{\\text{above}} - A_{\\text{below}}",
+                "note": "Take the area below the axis away, because that motion was backwards."
+              },
+              {
+                "tex": "s = 25 - 7.0",
+                "note": "25 forwards minus 7.0 backwards."
+              },
+              {
+                "tex": "s = 18\\,\\mathrm{m}",
+                "note": "In the positive direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the distance travelled.",
+            "steps": [
+              {
+                "tex": "\\text{distance} = A_{\\text{above}} + A_{\\text{below}}",
+                "note": "Distance ignores direction, so add the two areas."
+              },
+              {
+                "tex": "\\text{distance} = 32\\,\\mathrm{m}",
+                "note": "No direction. This is not the same as the displacement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A straight velocity–time line passes through (2.0 s, 3.0 m s⁻¹) and (8.0 s, 15 m s⁻¹). A student works out (3.0 − 15) / (8.0 − 2.0). The velocities are in the positive direction."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration the right way.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v_{2} - v_{1}}{t_{2} - t_{1}}",
+                "note": "Later velocity minus earlier velocity, over later time minus earlier time."
+              },
+              {
+                "tex": "a = \\dfrac{15 - 3.0}{8.0 - 2.0}",
+                "note": "The line goes up, so the acceleration is positive."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "In the positive direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the sign of the student's value.",
+            "steps": [
+              {
+                "tex": "a_{\\text{student}} = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The student did earlier velocity minus later velocity. That flips the sign."
+              },
+              {
+                "tex": "\\text{the line is rising, so } a > 0",
+                "note": "The object is speeding up. The minus sign does not describe the motion."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A cart has a straight velocity–time line through (0, 0) and (5.0 s, 10 m s⁻¹). Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{10 - 0}{5.0 - 0}",
+                "note": "The slope is 10 divided by 5.0."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement from the triangular area.",
+            "steps": [
+              {
+                "tex": "s = \\tfrac{1}{2}(5.0)(10)",
+                "note": "The line starts at zero, so the area is a triangle."
+              },
+              {
+                "tex": "s = 25\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A velocity–time graph falls in a straight line from 12 m s⁻¹ to 4.0 m s⁻¹ in 4.0 s, then stays at 4.0 m s⁻¹ for 6.0 s. The velocity stays positive. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration in the first 4.0 s.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{4.0 - 12}{4.0}",
+                "note": "Use only the first 4.0 s. After that the acceleration is zero."
+              },
+              {
+                "tex": "a = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "It is slowing down, but it is still going forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement in the whole 10 s.",
+            "steps": [
+              {
+                "tex": "s = \\text{trapezium} + \\text{rectangle}",
+                "note": "Do the sloping part and the flat part separately."
+              },
+              {
+                "tex": "s = \\dfrac{12 + 4.0}{2}(4.0) + (4.0)(6.0)",
+                "note": "Average of 12 and 4.0, times 4.0, then 4.0 times 6.0."
+              },
+              {
+                "tex": "s = 56\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A displacement–time graph is a curve that gets steeper. A student draws a straight chord from t = 0 to t = 8.0 s and calls its slope the velocity at t = 8.0 s. The displacement stays positive and keeps increasing."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why that chord is not the velocity at t = 8.0 s.",
+            "steps": [
+              {
+                "tex": "v_{\\text{chord}} = \\dfrac{\\Delta s}{8.0\\,\\mathrm{s}}",
+                "note": "The chord averages the whole 8.0 s."
+              },
+              {
+                "tex": "v(8.0\\,\\mathrm{s}) = \\text{slope of the tangent}",
+                "note": "The velocity at one moment is the tangent at that moment. The tangent is steeper than the chord."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State how a positive, increasing acceleration would show on this s–t graph.",
+            "steps": [
+              {
+                "tex": "\\text{the slope of the tangent increases}",
+                "note": "The tangent gets steeper as time goes on. That is a positive acceleration."
+              },
+              {
+                "tex": "\\text{the steepening becomes faster}",
+                "note": "If the acceleration is getting bigger, the tangent gets steeper faster and faster."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They call the slope of a speed-time graph the speed.",
         "fix": "The speed is how high the line is. The slope is how quickly that speed is changing."

@@ -28,6 +28,348 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A trolley of mass 0.80 kg is on a level track. A forward force of 6.0 N pulls it, and friction is 2.0 N backwards. The trolley starts from rest. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the resultant force.",
+            "steps": [
+              {
+                "tex": "F = 6.0 - 2.0",
+                "note": "The resultant is the forward force minus friction."
+              },
+              {
+                "tex": "F = 4.0\\,\\mathrm{N}",
+                "note": "Forwards. Both forces are along the track."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "F = ma",
+                "note": "F is the resultant, not the 6.0 N pull alone."
+              },
+              {
+                "tex": "a = \\dfrac{4.0}{0.80}",
+                "note": "Mass is in kilograms and the resultant is in newtons."
+              },
+              {
+                "tex": "a = 5.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards, the same direction as the resultant."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A car of mass 1.20 × 10³ kg slows from 18 m s⁻¹ to 6.0 m s⁻¹ in 8.0 s on a straight road. The braking force is the resultant force. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v - u}{t}",
+                "note": "The speed change and the time are known, so the acceleration is constant over this 8.0 s."
+              },
+              {
+                "tex": "a = \\dfrac{6.0 - 18}{8.0}",
+                "note": "Forwards is positive, so both velocities are positive."
+              },
+              {
+                "tex": "a = -1.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The negative sign means the forwards velocity is decreasing."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the resultant force.",
+            "steps": [
+              {
+                "tex": "F = ma",
+                "note": "The resultant force is what F means in Newton's second law."
+              },
+              {
+                "tex": "F = (1.20 \\times 10^{3})(-1.5)",
+                "note": "Keep the negative acceleration. It gives the direction."
+              },
+              {
+                "tex": "F = -1.80 \\times 10^{3}\\,\\mathrm{N}",
+                "note": "Backwards. 1.80 × 10³ N opposing the motion."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A resultant force of 15 N gives a box an acceleration of 2.5 m s⁻² along a straight level floor. No other resultant is acting."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass of the box.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{F}{a}",
+                "note": "Rearrange F = ma before substituting."
+              },
+              {
+                "tex": "m = \\dfrac{15}{2.5}",
+                "note": "The 15 N is already the resultant."
+              },
+              {
+                "tex": "m = 6.0\\,\\mathrm{kg}",
+                "note": "Mass is a scalar. It has no direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what one newton means, using this box as the check.",
+            "steps": [
+              {
+                "tex": "1\\,\\mathrm{N} = 1\\,\\mathrm{kg\\,m\\,s^{-2}}",
+                "note": "One newton gives a mass of 1 kg an acceleration of 1 m s⁻²."
+              },
+              {
+                "tex": "a = \\dfrac{15}{6.0} = 2.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The same relation returns the given acceleration, so the unit is being used consistently."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A block of mass 2.5 kg is released from rest on a smooth slope at 20° to the horizontal. The only force along the slope is the component of the weight. Take g = 9.81 N kg⁻¹ and take down the slope as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the component of the weight down the slope.",
+            "steps": [
+              {
+                "tex": "F = mg\\sin\\theta",
+                "note": "The angle is with the horizontal, so the component down the slope uses sine."
+              },
+              {
+                "tex": "F = (2.5)(9.81)\\sin 20^\\circ",
+                "note": "The slope is smooth, so there is no friction to subtract."
+              },
+              {
+                "tex": "F = 8.39\\,\\mathrm{N}",
+                "note": "Down the slope. Three significant figures follow from 9.81."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration of the block.",
+            "steps": [
+              {
+                "tex": "a = g\\sin\\theta",
+                "note": "The mass cancels when the only force along the slope is the weight component."
+              },
+              {
+                "tex": "a = 3.36\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Down the slope. There is no friction in this model."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two horizontal forces act on a 4.0 kg crate on a smooth level surface: 30 N east and 14 N west. Take east as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the resultant force.",
+            "steps": [
+              {
+                "tex": "F = 30 - 14",
+                "note": "Opposite directions subtract once a positive direction has been chosen."
+              },
+              {
+                "tex": "F = 16\\,\\mathrm{N}",
+                "note": "East. The larger force sets the direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{F}{m} = \\dfrac{16}{4.0}",
+                "note": "Use the resultant from part (a), not either force on its own."
+              },
+              {
+                "tex": "a = 4.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "East, the same direction as the resultant."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A rocket sled of mass 80 kg has a forward thrust of 500 N. Friction is 180 N. The sled starts from rest on a straight rail. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "F = 500 - 180 = 320\\,\\mathrm{N}",
+                "note": "Subtract friction from the thrust before using F = ma."
+              },
+              {
+                "tex": "a = \\dfrac{320}{80}",
+                "note": "The mass is 80 kg."
+              },
+              {
+                "tex": "a = 4.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the velocity after 5.0 s.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "The sled starts from rest and the acceleration stays constant."
+              },
+              {
+                "tex": "v = 0 + (4.0)(5.0)",
+                "note": "Use the acceleration from part (a)."
+              },
+              {
+                "tex": "v = 20\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student pulls a 3.0 kg box along a level floor with 10 N. Friction is 4.0 N. The student substitutes 10 N into F = ma."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct acceleration.",
+            "steps": [
+              {
+                "tex": "F = 10 - 4.0 = 6.0\\,\\mathrm{N}",
+                "note": "The resultant is the pull minus friction."
+              },
+              {
+                "tex": "a = \\dfrac{6.0}{3.0}",
+                "note": "Divide the resultant by the mass."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "In the direction of the pull."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the error in using 10 N.",
+            "steps": [
+              {
+                "tex": "a_{\\text{wrong}} = \\dfrac{10}{3.0} = 3.3\\,\\mathrm{m\\,s^{-2}}",
+                "note": "That calculation treats the pull as if friction were not there."
+              },
+              {
+                "tex": "\\text{F in } F = ma \\text{ is the resultant}",
+                "note": "The 10 N and the 4.0 N both act on the box. Only their difference accelerates it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object of weight 49 N is in free fall. Air resistance is ignored. Take g = 9.81 N kg⁻¹ and take downwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{W}{g}",
+                "note": "Weight is the gravitational force, W = mg."
+              },
+              {
+                "tex": "m = \\dfrac{49}{9.81}",
+                "note": "The 49 N is the weight, not the mass."
+              },
+              {
+                "tex": "m = 5.0\\,\\mathrm{kg}",
+                "note": "Mass does not depend on the fall."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the acceleration.",
+            "steps": [
+              {
+                "tex": "F = W = mg",
+                "note": "With air resistance ignored, the weight is the resultant force."
+              },
+              {
+                "tex": "a = 9.81\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Downwards. The acceleration is g, the same for any mass in this model."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Uses the original length where the extension is required.",
         "fix": "Read the symbol in the equation. In F = kx, x is the extension."
       },
@@ -76,6 +418,348 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A trolley of mass 0.80 kg is on a flat track. Something pulls it forwards with 6.0 N, and friction pushes back with 2.0 N. It starts still. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the leftover force.",
+            "steps": [
+              {
+                "tex": "F = 6.0 - 2.0",
+                "note": "Take the pull and subtract the friction."
+              },
+              {
+                "tex": "F = 4.0\\,\\mathrm{N}",
+                "note": "Forwards. This is the leftover force."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "F = ma",
+                "note": "Use the leftover force, not the whole pull."
+              },
+              {
+                "tex": "a = \\dfrac{4.0}{0.80}",
+                "note": "Divide the leftover force by the mass."
+              },
+              {
+                "tex": "a = 5.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards, the same way as the leftover force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A car of mass 1.20 × 10³ kg slows from 18 m s⁻¹ to 6.0 m s⁻¹ in 8.0 s on a straight road. The braking force is the only horizontal force left over. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v - u}{t}",
+                "note": "The speed change and the time are both known."
+              },
+              {
+                "tex": "a = \\dfrac{6.0 - 18}{8.0}",
+                "note": "Both speeds are forwards, so both are positive."
+              },
+              {
+                "tex": "a = -1.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The negative sign means the car is slowing down."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the leftover force.",
+            "steps": [
+              {
+                "tex": "F = ma",
+                "note": "The leftover force equals mass times acceleration."
+              },
+              {
+                "tex": "F = (1.20 \\times 10^{3})(-1.5)",
+                "note": "Keep the minus sign. It shows the direction."
+              },
+              {
+                "tex": "F = -1.80 \\times 10^{3}\\,\\mathrm{N}",
+                "note": "Backwards. The brakes push the car backwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A leftover force of 15 N makes a box speed up at 2.5 m s⁻² along a straight flat floor."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass of the box.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{F}{a}",
+                "note": "Divide the force by the acceleration."
+              },
+              {
+                "tex": "m = \\dfrac{15}{2.5}",
+                "note": "15 N is the leftover force."
+              },
+              {
+                "tex": "m = 6.0\\,\\mathrm{kg}",
+                "note": "Mass has no direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what one newton means, using this box as the check.",
+            "steps": [
+              {
+                "tex": "1\\,\\mathrm{N} = 1\\,\\mathrm{kg\\,m\\,s^{-2}}",
+                "note": "One newton makes 1 kg speed up by 1 m s⁻²."
+              },
+              {
+                "tex": "a = \\dfrac{15}{6.0} = 2.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The same sum gives the acceleration in the question, so the unit fits."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A block of mass 2.5 kg is let go on a smooth slope at 20° to the flat. The only force along the slope is part of its weight. Use g = 9.81 N kg⁻¹. Down the slope is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the part of the weight that acts down the slope.",
+            "steps": [
+              {
+                "tex": "F = mg\\sin\\theta",
+                "note": "The angle is with the flat, so the part down the slope uses sine."
+              },
+              {
+                "tex": "F = (2.5)(9.81)\\sin 20^\\circ",
+                "note": "The slope is smooth, so there is no friction."
+              },
+              {
+                "tex": "F = 8.39\\,\\mathrm{N}",
+                "note": "Down the slope."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration of the block.",
+            "steps": [
+              {
+                "tex": "a = g\\sin\\theta",
+                "note": "The mass cancels. Every mass speeds up the same way on this smooth slope."
+              },
+              {
+                "tex": "a = 3.36\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Down the slope."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two horizontal forces act on a 4.0 kg crate on a smooth flat surface: 30 N east and 14 N west. East is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the leftover force.",
+            "steps": [
+              {
+                "tex": "F = 30 - 14",
+                "note": "East is positive, so the westward force is taken away."
+              },
+              {
+                "tex": "F = 16\\,\\mathrm{N}",
+                "note": "East. The bigger push wins."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{F}{m} = \\dfrac{16}{4.0}",
+                "note": "Use the leftover force, not one of the pushes on its own."
+              },
+              {
+                "tex": "a = 4.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "East."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A rocket sled of mass 80 kg is pushed forwards by 500 N. Friction is 180 N. It starts still on a straight rail. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "F = 500 - 180 = 320\\,\\mathrm{N}",
+                "note": "Take away the friction before you use the force law."
+              },
+              {
+                "tex": "a = \\dfrac{320}{80}",
+                "note": "Divide the leftover force by 80 kg."
+              },
+              {
+                "tex": "a = 4.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the velocity after 5.0 s.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "It starts still, and the acceleration stays the same."
+              },
+              {
+                "tex": "v = 0 + (4.0)(5.0)",
+                "note": "Use the acceleration you just found."
+              },
+              {
+                "tex": "v = 20\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student pulls a 3.0 kg box along a flat floor with 10 N. Friction is 4.0 N. The student puts 10 N into F = ma."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct acceleration.",
+            "steps": [
+              {
+                "tex": "F = 10 - 4.0 = 6.0\\,\\mathrm{N}",
+                "note": "The leftover force is the pull minus the friction."
+              },
+              {
+                "tex": "a = \\dfrac{6.0}{3.0}",
+                "note": "Divide the leftover force by the mass."
+              },
+              {
+                "tex": "a = 2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "In the direction of the pull."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain what is wrong with using 10 N.",
+            "steps": [
+              {
+                "tex": "a_{\\text{wrong}} = \\dfrac{10}{3.0} = 3.3\\,\\mathrm{m\\,s^{-2}}",
+                "note": "That sum pretends the friction is not there."
+              },
+              {
+                "tex": "\\text{F in } F = ma \\text{ is the resultant}",
+                "note": "Both forces act on the box. Only the difference speeds it up."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object of weight 49 N is falling freely. Air resistance is ignored. Use g = 9.81 N kg⁻¹. Downwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{W}{g}",
+                "note": "Weight is mass times g."
+              },
+              {
+                "tex": "m = \\dfrac{49}{9.81}",
+                "note": "49 N is a force, not a mass."
+              },
+              {
+                "tex": "m = 5.0\\,\\mathrm{kg}",
+                "note": "The mass is 5.0 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the acceleration.",
+            "steps": [
+              {
+                "tex": "F = W = mg",
+                "note": "With no air resistance, the weight is the leftover force."
+              },
+              {
+                "tex": "a = 9.81\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Downwards. It is g."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They use the whole length instead of the extra length.",
         "fix": "Use only the extra bit when the equation says extension."

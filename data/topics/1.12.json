@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A book of weight 12 N rests in equilibrium on a horizontal table."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the third-law partner of the book's weight.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on Earth}} = 12\\,\\mathrm{N\\ upwards}",
+                "note": "The book attracts the Earth upwards with 12 N. The force is gravitational and acts on the Earth."
+              },
+              {
+                "tex": "\\text{same kind, equal size, opposite direction}",
+                "note": "The two gravitational forces act on different objects."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the normal contact force is not that partner.",
+            "steps": [
+              {
+                "tex": "\\text{the normal force acts on the book}",
+                "note": "A third-law pair never consists of two forces on the same object."
+              },
+              {
+                "tex": "\\text{contact force, not gravitational}",
+                "note": "The normal force balances the weight. It is a different kind of force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person's foot pushes the ground backwards with a force of 80 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the third-law partner of that force.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on foot}} = 80\\,\\mathrm{N\\ forwards}",
+                "note": "The ground pushes the foot forwards with 80 N."
+              },
+              {
+                "tex": "\\text{both forces are contact forces}",
+                "note": "The pair is the same kind, equal in size, and opposite in direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain how that forward force can accelerate the person.",
+            "steps": [
+              {
+                "tex": "\\text{the forward force acts on the person}",
+                "note": "It is an external force on the person's free-body diagram."
+              },
+              {
+                "tex": "\\text{the backward force acts on the Earth}",
+                "note": "The two forces do not cancel, because they are not on the same object."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "Skater A, mass 60 kg, pushes skater B, mass 40 kg. During the push the force of A on B is 30 N to the right. Ignore friction. Take right as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force of B on A.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on A}} = -30\\,\\mathrm{N}",
+                "note": "The partner is equal, opposite, and on A."
+              },
+              {
+                "tex": "F_{\\text{on A}} = 30\\,\\mathrm{N\\ to\\ the\\ left}",
+                "note": "The negative sign is to the left if right is positive."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the acceleration of each skater during the push.",
+            "steps": [
+              {
+                "tex": "a_{\\mathrm{B}} = \\dfrac{30}{40} = 0.75\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The 30 N on B is to the right."
+              },
+              {
+                "tex": "a_{\\mathrm{A}} = -0.50\\,\\mathrm{m\\,s^{-2}}",
+                "note": "0.50 m s⁻² to the left. The forces are equal, but the masses are not, so the accelerations differ."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A racket hits a ball of mass 0.060 kg. While they are touching, the force on the ball is 100 N forwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force on the racket from the ball.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on racket}} = 100\\,\\mathrm{N\\ backwards}",
+                "note": "The third-law partner is equal and opposite, and it acts on the racket."
+              },
+              {
+                "tex": "\\text{the player's hand also acts on the racket}",
+                "note": "The racket does not accelerate at the ball's acceleration, because the hand exerts another force."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration of the ball during the contact.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{F}{m} = \\dfrac{100}{0.060}",
+                "note": "Use the force on the ball and the mass of the ball."
+              },
+              {
+                "tex": "a = 1.7 \\times 10^{3}\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards. 1.7 × 10³ m s⁻². The ball's mass is small, so its acceleration is large."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A magnet attracts an iron nail with a force of 0.40 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force of the nail on the magnet.",
+            "steps": [
+              {
+                "tex": "F = 0.40\\,\\mathrm{N\\ towards\\ the\\ nail}",
+                "note": "The partner is equal, opposite, and magnetic, and it acts on the magnet."
+              },
+              {
+                "tex": "\\text{same kind of force}",
+                "note": "Both forces are magnetic. One acts on the nail and one acts on the magnet."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why it is wrong to say the nail does not attract the magnet.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on magnet}} = -F_{\\text{on nail}}",
+                "note": "Newton's third law requires the pair. The nail does attract the magnet."
+              },
+              {
+                "tex": "\\text{the forces act on different objects}",
+                "note": "The nail may move more because its mass is smaller, not because the force is larger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two trolleys carry repelling magnets. Trolley A feels a force of 4.0 N to the left from trolley B. Trolley B is then held fixed by a hand."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force on trolley B from trolley A.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on B}} = 4.0\\,\\mathrm{N\\ to\\ the\\ right}",
+                "note": "The magnetic forces are an equal and opposite pair."
+              },
+              {
+                "tex": "\\text{holding B fixed does not remove the pair}",
+                "note": "The third law does not depend on whether B is free to move."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the extra force when B is held fixed.",
+            "steps": [
+              {
+                "tex": "F_{\\text{hand on B}} = 4.0\\,\\mathrm{N\\ to\\ the\\ left}",
+                "note": "For B to stay at rest, the hand must balance the magnetic push."
+              },
+              {
+                "tex": "\\text{the hand's force is not the third-law partner}",
+                "note": "The partner of the magnetic force on B is the magnetic force on A. The hand adds a second force on B."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A swimmer pushes the water backwards with an average force of 45 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the force of the water on the swimmer.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on swimmer}} = 45\\,\\mathrm{N\\ forwards}",
+                "note": "The water pushes the swimmer forwards with an equal force."
+              },
+              {
+                "tex": "\\text{contact forces, on different objects}",
+                "note": "One force is on the water and the other is on the swimmer."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the swimmer and the water move in opposite directions.",
+            "steps": [
+              {
+                "tex": "\\text{each force accelerates its own object}",
+                "note": "The forward force accelerates the swimmer. The backward force accelerates the water."
+              },
+              {
+                "tex": "\\text{they do not cancel}",
+                "note": "Cancelling would require both forces to be on the same free-body diagram."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student says the weight of a parked car and the normal contact force on the car are a Newton's third-law pair, because they are equal and opposite."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why that statement is wrong.",
+            "steps": [
+              {
+                "tex": "\\text{both forces act on the car}",
+                "note": "A third-law pair acts on two different objects."
+              },
+              {
+                "tex": "\\text{weight is gravitational; the normal force is a contact force}",
+                "note": "The partner of the weight is the car's gravitational pull on the Earth."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the third-law partner of the normal contact force.",
+            "steps": [
+              {
+                "tex": "\\text{the car pushes the ground downwards}",
+                "note": "That contact force is equal in size to the normal force and opposite in direction."
+              },
+              {
+                "tex": "\\text{it acts on the ground, not on the car}",
+                "note": "It belongs on the free-body diagram of the ground."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A book of weight 12 N rests in equilibrium on a horizontal table."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the third-law partner of the book's weight.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on Earth}} = 12\\,\\mathrm{N\\ upwards}",
+                "note": "The book pulls the Earth upwards with 12 N. That pull acts on the Earth."
+              },
+              {
+                "tex": "\\text{same kind, equal size, opposite direction}",
+                "note": "The two pulls are the same size, opposite ways, and on different objects."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the upward push from the table is not that partner.",
+            "steps": [
+              {
+                "tex": "\\text{the normal force acts on the book}",
+                "note": "Both this push and the weight act on the book, so they are not a pair."
+              },
+              {
+                "tex": "\\text{contact force, not gravitational}",
+                "note": "It is a contact push. The partner of the weight is a gravitational pull."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person's foot pushes the ground backwards with a force of 80 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the third-law partner of that force.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on foot}} = 80\\,\\mathrm{N\\ forwards}",
+                "note": "The ground pushes the foot forwards with 80 N."
+              },
+              {
+                "tex": "\\text{both forces are contact forces}",
+                "note": "Both are contact forces, equal in size and opposite in direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain how that forward force can speed the person up.",
+            "steps": [
+              {
+                "tex": "\\text{the forward force acts on the person}",
+                "note": "It is a force on the person."
+              },
+              {
+                "tex": "\\text{the backward force acts on the Earth}",
+                "note": "The backward force is on the Earth, so the two forces do not cancel on the person."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "Skater A, mass 60 kg, pushes skater B, mass 40 kg. During the push, A pushes B with 30 N to the right. Ignore friction. Right is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force of B on A.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on A}} = -30\\,\\mathrm{N}",
+                "note": "B pushes A just as hard, the other way."
+              },
+              {
+                "tex": "F_{\\text{on A}} = 30\\,\\mathrm{N\\ to\\ the\\ left}",
+                "note": "30 N to the left."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the acceleration of each skater during the push.",
+            "steps": [
+              {
+                "tex": "a_{\\mathrm{B}} = \\dfrac{30}{40} = 0.75\\,\\mathrm{m\\,s^{-2}}",
+                "note": "B is pushed right, so B's acceleration is to the right."
+              },
+              {
+                "tex": "a_{\\mathrm{A}} = -0.50\\,\\mathrm{m\\,s^{-2}}",
+                "note": "0.50 m s⁻² to the left. Same size force, different mass, so a different acceleration."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A racket hits a ball of mass 0.060 kg. While they touch, the force on the ball is 100 N forwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force on the racket from the ball.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on racket}} = 100\\,\\mathrm{N\\ backwards}",
+                "note": "The ball pushes the racket backwards with 100 N."
+              },
+              {
+                "tex": "\\text{the player's hand also acts on the racket}",
+                "note": "The hand also pushes the racket, so the racket does not fly backwards like the ball flies forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration of the ball while they touch.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{F}{m} = \\dfrac{100}{0.060}",
+                "note": "Divide the force on the ball by the mass of the ball."
+              },
+              {
+                "tex": "a = 1.7 \\times 10^{3}\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards. The ball is light, so its acceleration is large."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A magnet attracts an iron nail with a force of 0.40 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force of the nail on the magnet.",
+            "steps": [
+              {
+                "tex": "F = 0.40\\,\\mathrm{N\\ towards\\ the\\ nail}",
+                "note": "The nail pulls the magnet towards the nail with 0.40 N."
+              },
+              {
+                "tex": "\\text{same kind of force}",
+                "note": "Both are magnetic pulls, on different objects."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why it is wrong to say the nail does not attract the magnet.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on magnet}} = -F_{\\text{on nail}}",
+                "note": "The law says the nail pulls back just as hard."
+              },
+              {
+                "tex": "\\text{the forces act on different objects}",
+                "note": "The nail may move more because it has less mass, not because the force is bigger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two trolleys carry magnets that push each other apart. Trolley A feels 4.0 N to the left from trolley B. A hand then holds trolley B still."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the force on trolley B from trolley A.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on B}} = 4.0\\,\\mathrm{N\\ to\\ the\\ right}",
+                "note": "A pushes B to the right with 4.0 N."
+              },
+              {
+                "tex": "\\text{holding B fixed does not remove the pair}",
+                "note": "Holding B still does not switch the pair off."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the extra force when B is held still.",
+            "steps": [
+              {
+                "tex": "F_{\\text{hand on B}} = 4.0\\,\\mathrm{N\\ to\\ the\\ left}",
+                "note": "The hand must push B left with 4.0 N if B is not to move."
+              },
+              {
+                "tex": "\\text{the hand's force is not the third-law partner}",
+                "note": "The hand's push is a new force on B. It is not the partner of the magnet force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A swimmer pushes the water backwards with an average force of 45 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the force of the water on the swimmer.",
+            "steps": [
+              {
+                "tex": "F_{\\text{on swimmer}} = 45\\,\\mathrm{N\\ forwards}",
+                "note": "The water pushes the swimmer forwards with 45 N."
+              },
+              {
+                "tex": "\\text{contact forces, on different objects}",
+                "note": "One force is on the water. The other is on the swimmer."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the swimmer and the water move opposite ways.",
+            "steps": [
+              {
+                "tex": "\\text{each force accelerates its own object}",
+                "note": "The forward force speeds the swimmer up. The backward force pushes the water back."
+              },
+              {
+                "tex": "\\text{they do not cancel}",
+                "note": "They do not cancel, because they are on different objects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student says the weight of a parked car and the upward push of the ground on the car are a third-law pair, because they are equal and opposite."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why that statement is wrong.",
+            "steps": [
+              {
+                "tex": "\\text{both forces act on the car}",
+                "note": "Both forces are on the car, so they are not a pair."
+              },
+              {
+                "tex": "\\text{weight is gravitational; the normal force is a contact force}",
+                "note": "The partner of the weight is the car pulling the Earth, not the push from the ground."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the third-law partner of the upward push from the ground.",
+            "steps": [
+              {
+                "tex": "\\text{the car pushes the ground downwards}",
+                "note": "The car pushes the ground down just as hard."
+              },
+              {
+                "tex": "\\text{it acts on the ground, not on the car}",
+                "note": "Draw it on the ground, not on the car."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

@@ -23,6 +23,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A steady force of 40 N moves a crate 3.0 m along a level floor in the direction of the force. The speed is constant."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done by the 40 N force.",
+            "steps": [
+              {
+                "tex": "W = Fs = (40)(3.0)",
+                "note": "The force is parallel to the displacement."
+              },
+              {
+                "tex": "W = 120\\,\\mathrm{J}",
+                "note": "Work is a scalar. 120 J is transferred by this force."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the kinetic energy stays the same.",
+            "steps": [
+              {
+                "tex": "\\text{resultant force} = 0",
+                "note": "Constant speed on a level floor means the resultant force is zero."
+              },
+              {
+                "tex": "W_{\\text{friction}} = -120\\,\\mathrm{J}",
+                "note": "Friction transfers 120 J from the crate to the thermal store, so the net work is zero."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person pulls a sledge with a force of 50 N at 40° to the horizontal. The sledge moves 8.0 m horizontally."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal component of the force.",
+            "steps": [
+              {
+                "tex": "F_x = 50\\cos 40^\\circ",
+                "note": "The displacement is horizontal, so only the horizontal component does work."
+              },
+              {
+                "tex": "F_x = 38.3\\,\\mathrm{N}",
+                "note": "Forwards, along the displacement."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done by the person.",
+            "steps": [
+              {
+                "tex": "W = Fs\\cos\\theta = (50)(8.0)\\cos 40^\\circ",
+                "note": "Use the component of the force along the displacement."
+              },
+              {
+                "tex": "W = 310\\,\\mathrm{J}",
+                "note": "3.1 × 10² J to 2 significant figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A lift motor raises a 200 kg load by 5.0 m at constant speed. Ignore the weight of the cable. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the tension in the cable.",
+            "steps": [
+              {
+                "tex": "T = mg",
+                "note": "At constant speed the tension equals the weight."
+              },
+              {
+                "tex": "T = 1.96 \\times 10^{3}\\,\\mathrm{N}",
+                "note": "Upwards. 1.96 × 10³ N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done by the tension.",
+            "steps": [
+              {
+                "tex": "W = Ts = mgh",
+                "note": "The tension is parallel to the upward displacement."
+              },
+              {
+                "tex": "W = 9.81 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "9.81 × 10³ J, equal to the gain in gravitational potential energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A porter carries a 15 kg suitcase 20 m horizontally at constant height and constant speed. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the upward force the porter exerts on the suitcase.",
+            "steps": [
+              {
+                "tex": "F = mg",
+                "note": "Constant speed and no vertical acceleration, so the upward force equals the weight."
+              },
+              {
+                "tex": "F = 147\\,\\mathrm{N}",
+                "note": "Upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why that force does no work on the suitcase.",
+            "steps": [
+              {
+                "tex": "\\theta = 90^\\circ",
+                "note": "The force is vertical and the displacement is horizontal."
+              },
+              {
+                "tex": "W = Fs\\cos 90^\\circ = 0",
+                "note": "The cosine of 90° is zero, so the work done by this force is zero."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A force of 12 N pushes a trolley 0.80 m forwards. Friction of 5.0 N acts backwards over the same distance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done by the push.",
+            "steps": [
+              {
+                "tex": "W = (12)(0.80)",
+                "note": "The push is in the direction of the displacement."
+              },
+              {
+                "tex": "W = 9.6\\,\\mathrm{J}",
+                "note": "Energy is transferred to the trolley by the push."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done by friction.",
+            "steps": [
+              {
+                "tex": "W = (-5.0)(0.80)",
+                "note": "Friction is opposite to the displacement, so its work is negative."
+              },
+              {
+                "tex": "W = -4.0\\,\\mathrm{J}",
+                "note": "4.0 J is transferred from the trolley to the thermal store."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student of weight 500 N climbs a vertical ladder through 4.0 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done against the student's weight.",
+            "steps": [
+              {
+                "tex": "W = Fs = (500)(4.0)",
+                "note": "The weight is vertical and the height change is vertical."
+              },
+              {
+                "tex": "W = 2.0 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "2.0 × 10³ J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the energy store that increases if the climb is slow.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 2.0 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "A slow climb does not increase the kinetic store."
+              },
+              {
+                "tex": "\\text{the gravitational store increases}",
+                "note": "The work done against the weight is stored as gravitational potential energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force acts at 60° to a displacement of 5.0 m. The size of the force is 30 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the work done is 75 J.",
+            "steps": [
+              {
+                "tex": "W = Fs\\cos 60^\\circ = (30)(5.0)(0.50)",
+                "note": "cos 60° is 0.50, so only half of the force is along the displacement."
+              },
+              {
+                "tex": "W = 75\\,\\mathrm{J}",
+                "note": "75 J, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the work if the same force is turned parallel to the displacement.",
+            "steps": [
+              {
+                "tex": "W = Fs = (30)(5.0)",
+                "note": "cos 0° = 1 when the force is parallel to the displacement."
+              },
+              {
+                "tex": "W = 150\\,\\mathrm{J}",
+                "note": "Twice the previous work, because the cosine changed from 0.50 to 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A car's engine does 2.4 × 10⁵ J of work over 400 m of level road at constant speed. The driving force is parallel to the road."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the driving force.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{W}{s} = \\dfrac{2.4 \\times 10^{5}}{400}",
+                "note": "Work is force times distance when they are parallel."
+              },
+              {
+                "tex": "F = 600\\,\\mathrm{N}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the total resistive force.",
+            "steps": [
+              {
+                "tex": "\\text{constant speed means resultant force} = 0",
+                "note": "The resistive force balances the driving force."
+              },
+              {
+                "tex": "F_{\\mathrm{resist}} = 600\\,\\mathrm{N}",
+                "note": "Backwards."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -76,6 +382,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A steady force of 40 N moves a crate 3.0 m along a flat floor in the direction of the force. The speed stays the same."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done by the 40 N force.",
+            "steps": [
+              {
+                "tex": "W = Fs = (40)(3.0)",
+                "note": "The force is along the movement."
+              },
+              {
+                "tex": "W = 120\\,\\mathrm{J}",
+                "note": "120 J. Work has no direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the kinetic energy stays the same.",
+            "steps": [
+              {
+                "tex": "\\text{resultant force} = 0",
+                "note": "A steady speed on a flat floor means the leftover force is zero."
+              },
+              {
+                "tex": "W_{\\text{friction}} = -120\\,\\mathrm{J}",
+                "note": "Friction takes 120 J into heating, so the overall work is zero."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person pulls a sledge with a force of 50 N at 40° to the flat. The sledge moves 8.0 m horizontally."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal part of the force.",
+            "steps": [
+              {
+                "tex": "F_x = 50\\cos 40^\\circ",
+                "note": "The movement is horizontal, so only the horizontal part of the force does work."
+              },
+              {
+                "tex": "F_x = 38.3\\,\\mathrm{N}",
+                "note": "Forwards, along the movement."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done by the person.",
+            "steps": [
+              {
+                "tex": "W = Fs\\cos\\theta = (50)(8.0)\\cos 40^\\circ",
+                "note": "Use the part of the force along the movement."
+              },
+              {
+                "tex": "W = 310\\,\\mathrm{J}",
+                "note": "About 310 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A lift motor raises a 200 kg load by 5.0 m at a steady speed. Ignore the weight of the cable. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the tension in the cable.",
+            "steps": [
+              {
+                "tex": "T = mg",
+                "note": "At a steady speed the tension equals the weight."
+              },
+              {
+                "tex": "T = 1.96 \\times 10^{3}\\,\\mathrm{N}",
+                "note": "Upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done by the tension.",
+            "steps": [
+              {
+                "tex": "W = Ts = mgh",
+                "note": "The tension is along the upward movement."
+              },
+              {
+                "tex": "W = 9.81 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "9.81 × 10³ J, the same as the gain in gravitational energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A porter carries a 15 kg suitcase 20 m sideways at a constant height and a steady speed. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the upward force the porter exerts on the suitcase.",
+            "steps": [
+              {
+                "tex": "F = mg",
+                "note": "The suitcase is not speeding up or down, so the upward force equals the weight."
+              },
+              {
+                "tex": "F = 147\\,\\mathrm{N}",
+                "note": "Upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why that force does no work on the suitcase.",
+            "steps": [
+              {
+                "tex": "\\theta = 90^\\circ",
+                "note": "The force is up and the movement is sideways."
+              },
+              {
+                "tex": "W = Fs\\cos 90^\\circ = 0",
+                "note": "Cosine of 90° is zero, so this force does no work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A force of 12 N pushes a trolley 0.80 m forwards. Friction of 5.0 N acts backwards over the same distance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done by the push.",
+            "steps": [
+              {
+                "tex": "W = (12)(0.80)",
+                "note": "The push is along the movement."
+              },
+              {
+                "tex": "W = 9.6\\,\\mathrm{J}",
+                "note": "9.6 J is transferred by the push."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done by friction.",
+            "steps": [
+              {
+                "tex": "W = (-5.0)(0.80)",
+                "note": "Friction is against the movement, so its work is negative."
+              },
+              {
+                "tex": "W = -4.0\\,\\mathrm{J}",
+                "note": "4.0 J goes into heating."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student of weight 500 N climbs a vertical ladder through 4.0 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done against the student's weight.",
+            "steps": [
+              {
+                "tex": "W = Fs = (500)(4.0)",
+                "note": "The weight is straight down and the height change is straight up."
+              },
+              {
+                "tex": "W = 2.0 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "2000 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the energy store that increases if the climb is slow.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 2.0 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "A slow climb does not make the student much faster."
+              },
+              {
+                "tex": "\\text{the gravitational store increases}",
+                "note": "The work against the weight is stored as gravitational energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force acts at 60° to a movement of 5.0 m. The size of the force is 30 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the work done is 75 J.",
+            "steps": [
+              {
+                "tex": "W = Fs\\cos 60^\\circ = (30)(5.0)(0.50)",
+                "note": "cos 60° is 0.50, so only half of the force is along the movement."
+              },
+              {
+                "tex": "W = 75\\,\\mathrm{J}",
+                "note": "75 J, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the work if the same force is turned along the movement.",
+            "steps": [
+              {
+                "tex": "W = Fs = (30)(5.0)",
+                "note": "The whole force is now along the movement."
+              },
+              {
+                "tex": "W = 150\\,\\mathrm{J}",
+                "note": "Twice the previous work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A car's engine does 2.4 × 10⁵ J of work over 400 m of flat road at a steady speed. The driving force is along the road."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the driving force.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{W}{s} = \\dfrac{2.4 \\times 10^{5}}{400}",
+                "note": "Work is force times distance when they are along the same line."
+              },
+              {
+                "tex": "F = 600\\,\\mathrm{N}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the total resistive force.",
+            "steps": [
+              {
+                "tex": "\\text{constant speed means resultant force} = 0",
+                "note": "A steady speed means the leftover force is zero."
+              },
+              {
+                "tex": "F_{\\mathrm{resist}} = 600\\,\\mathrm{N}",
+                "note": "Backwards."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire has original length 2.50 m. A micrometer gives diameters 0.28 mm and 0.32 mm in two perpendicular directions."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mean diameter.",
+            "steps": [
+              {
+                "tex": "d = \\dfrac{0.28 + 0.32}{2}",
+                "note": "Two perpendicular readings allow for a wire that is not perfectly round."
+              },
+              {
+                "tex": "d = 0.30\\,\\mathrm{mm}",
+                "note": "0.30 mm."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the cross-sectional area.",
+            "steps": [
+              {
+                "tex": "A = \\dfrac{\\pi d^{2}}{4},\\ d = 3.0 \\times 10^{-4}\\,\\mathrm{m}",
+                "note": "Convert 0.30 mm to metres before using it."
+              },
+              {
+                "tex": "A = 7.07 \\times 10^{-8}\\,\\mathrm{m^{2}}",
+                "note": "7.07 × 10⁻⁸ m²."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The same wire has area 7.07 × 10⁻⁸ m² and original length 2.50 m. A load of 15 N extends it by 1.5 mm. The wire is on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{15}{7.07 \\times 10^{-8}}",
+                "note": "Force over the mean area."
+              },
+              {
+                "tex": "\\text{stress} = 2.12 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "Use this with the strain in part (b)."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = \\dfrac{1.5 \\times 10^{-3}}{2.50}",
+                "note": "The extension is 1.5 mm, which is 1.5 × 10⁻³ m."
+              },
+              {
+                "tex": "E = 3.5 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "The diameter was 0.30 mm to 2 significant figures, so 3.5 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A graph of force against extension is a straight line through the origin of gradient 1.2 × 10⁴ N m⁻¹. The original length is 2.00 m and the area is 1.0 × 10⁻⁷ m²."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State how the gradient is related to the Young modulus.",
+            "steps": [
+              {
+                "tex": "\\dfrac{F}{\\Delta x} = \\dfrac{EA}{L}",
+                "note": "Because stress/strain = F/A divided by Δx/L."
+              },
+              {
+                "tex": "E = \\text{gradient} \\times \\dfrac{L}{A}",
+                "note": "Rearrange for E."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = (1.2 \\times 10^{4}) \\times \\dfrac{2.00}{1.0 \\times 10^{-7}}",
+                "note": "Gradient times original length, divided by area."
+              },
+              {
+                "tex": "E = 2.4 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "2.4 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student measures a wire diameter once, at one place, and reads 0.33 mm when the mean diameter is 0.30 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the diameter should be measured in several places and in two perpendicular directions.",
+            "steps": [
+              {
+                "tex": "\\text{the wire may not be circular or uniform}",
+                "note": "One reading can miss a flat side or a thin place."
+              },
+              {
+                "tex": "A \\propto d^{2}",
+                "note": "A small error in diameter becomes a larger error in area, and so in the Young modulus."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the ratio of the wrong area to the correct area.",
+            "steps": [
+              {
+                "tex": "\\dfrac{A_{\\text{wrong}}}{A} = \\left(\\dfrac{0.33}{0.30}\\right)^{2}",
+                "note": "Area is proportional to diameter squared."
+              },
+              {
+                "tex": "\\text{ratio} = 1.21\\,\\mathrm{}",
+                "note": "1.21. The area is 21% too large, so a Young modulus found from F/A is too small by that factor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Loads are hung on a long metal wire and the extension is read with a marker and a metre rule."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe one safety precaution.",
+            "steps": [
+              {
+                "tex": "\\text{wear eye protection}",
+                "note": "A wire under tension can snap and whip."
+              },
+              {
+                "tex": "\\text{do not lean over the hanging load}",
+                "note": "The load can fall if the wire or the chuck fails."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why a long wire is used.",
+            "steps": [
+              {
+                "tex": "\\Delta x = \\text{strain} \\times L",
+                "note": "A metal has a small strain, so a short wire gives a tiny extension."
+              },
+              {
+                "tex": "\\text{a longer wire gives a larger, easier extension}",
+                "note": "The same strain is easier to measure if L is large."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A first load is added to straighten a wire before the extension is taken as zero. A further 20 N then produces a further 0.80 mm. After straightening, the original length is 2.40 m and the area is 2.0 × 10⁻⁷ m²."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the first load is not counted as the force that caused the measured extension.",
+            "steps": [
+              {
+                "tex": "\\text{the first load removes kinks}",
+                "note": "Measurements of extra force and extra extension start once the wire is straight."
+              },
+              {
+                "tex": "\\text{using it would mix straightening with stretching}",
+                "note": "The 20 N and the 0.80 mm are the paired increases."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{20 / (2.0 \\times 10^{-7})}{0.80 \\times 10^{-3} / 2.40}",
+                "note": "Stress divided by strain, using the further load and the further extension."
+              },
+              {
+                "tex": "E = 3.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "3.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student plots strain on the y-axis and stress on the x-axis. The gradient of the straight line is 5.0 × 10⁻¹² Pa⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain the mistake.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{\\text{stress}}{\\text{strain}}",
+                "note": "If the gradient is to be E, stress must be on the y-axis."
+              },
+              {
+                "tex": "\\text{the student's gradient is } 1/E",
+                "note": "It is strain over stress."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{1}{5.0 \\times 10^{-12}}",
+                "note": "Invert the gradient."
+              },
+              {
+                "tex": "E = 2.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "2.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two extensions for the same added load disagree because the wire slipped in the chuck."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State how the readings should be checked.",
+            "steps": [
+              {
+                "tex": "\\text{repeat the readings}",
+                "note": "A point far from the straight line should be checked, not forced into the line."
+              },
+              {
+                "tex": "\\text{refit the wire if it slipped}",
+                "note": "A slip changes the marker position without a real extension."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why E should come from the gradient of the whole straight line.",
+            "steps": [
+              {
+                "tex": "\\text{one pair carries the full uncertainty}",
+                "note": "A line uses all the points."
+              },
+              {
+                "tex": "\\text{the line also shows the straight region}",
+                "note": "If the points leave the straight line, that load is beyond the limit of proportionality."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wire has original length 2.50 m. A micrometer gives diameters 0.28 mm and 0.32 mm in two directions at right angles."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mean diameter.",
+            "steps": [
+              {
+                "tex": "d = \\dfrac{0.28 + 0.32}{2}",
+                "note": "Two readings at right angles help if the wire is not perfectly round."
+              },
+              {
+                "tex": "d = 0.30\\,\\mathrm{mm}",
+                "note": "0.30 mm."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the cross-sectional area.",
+            "steps": [
+              {
+                "tex": "A = \\dfrac{\\pi d^{2}}{4},\\ d = 3.0 \\times 10^{-4}\\,\\mathrm{m}",
+                "note": "Change 0.30 mm into metres first."
+              },
+              {
+                "tex": "A = 7.07 \\times 10^{-8}\\,\\mathrm{m^{2}}",
+                "note": "7.07 × 10⁻⁸ m²."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The same wire has area 7.07 × 10⁻⁸ m² and original length 2.50 m. A load of 15 N stretches it by 1.5 mm. The wire is on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = \\dfrac{15}{7.07 \\times 10^{-8}}",
+                "note": "Force divided by the mean area."
+              },
+              {
+                "tex": "\\text{stress} = 2.12 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "Use this with the strain in part (b)."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = \\dfrac{1.5 \\times 10^{-3}}{2.50}",
+                "note": "1.5 mm is 1.5 × 10⁻³ m."
+              },
+              {
+                "tex": "E = 3.5 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "3.5 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A graph of force against extra length is a straight line through the origin of slope 1.2 × 10⁴ N m⁻¹. The original length is 2.00 m and the area is 1.0 × 10⁻⁷ m²."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State how the slope is related to the Young modulus.",
+            "steps": [
+              {
+                "tex": "\\dfrac{F}{\\Delta x} = \\dfrac{EA}{L}",
+                "note": "Because Young modulus is (F/A) divided by (extra length / original length)."
+              },
+              {
+                "tex": "E = \\text{gradient} \\times \\dfrac{L}{A}",
+                "note": "Rearrange for the Young modulus."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = (1.2 \\times 10^{4}) \\times \\dfrac{2.00}{1.0 \\times 10^{-7}}",
+                "note": "Slope times original length, divided by area."
+              },
+              {
+                "tex": "E = 2.4 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "2.4 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student measures a wire diameter once, at one place, and reads 0.33 mm when the mean diameter is 0.30 mm."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the diameter should be measured in several places and in two directions at right angles.",
+            "steps": [
+              {
+                "tex": "\\text{the wire may not be circular or uniform}",
+                "note": "One reading can miss a flat side or a thin place."
+              },
+              {
+                "tex": "A \\propto d^{2}",
+                "note": "A small error in diameter becomes a bigger error in area."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the ratio of the wrong area to the correct area.",
+            "steps": [
+              {
+                "tex": "\\dfrac{A_{\\text{wrong}}}{A} = \\left(\\dfrac{0.33}{0.30}\\right)^{2}",
+                "note": "Area depends on the diameter squared."
+              },
+              {
+                "tex": "\\text{ratio} = 1.21\\,\\mathrm{}",
+                "note": "1.21. The area is 21% too big, so the Young modulus comes out too small."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Loads are hung on a long metal wire and the extra length is read with a marker and a metre rule."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe one safety precaution.",
+            "steps": [
+              {
+                "tex": "\\text{wear eye protection}",
+                "note": "A tight wire can snap and whip."
+              },
+              {
+                "tex": "\\text{do not lean over the hanging load}",
+                "note": "The load can fall if the wire or the clamp fails."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why a long wire is used.",
+            "steps": [
+              {
+                "tex": "\\Delta x = \\text{strain} \\times L",
+                "note": "A metal stretches only a little, so a short wire gives a tiny extra length."
+              },
+              {
+                "tex": "\\text{a longer wire gives a larger, easier extension}",
+                "note": "The same strain is easier to measure if the wire is long."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A first load is added to straighten a wire before the extra length is taken as zero. A further 20 N then produces a further 0.80 mm. After straightening, the original length is 2.40 m and the area is 2.0 × 10⁻⁷ m²."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why the first load is not counted as the force that caused the measured extra length.",
+            "steps": [
+              {
+                "tex": "\\text{the first load removes kinks}",
+                "note": "The first load takes out the bends. Measuring starts after that."
+              },
+              {
+                "tex": "\\text{using it would mix straightening with stretching}",
+                "note": "The 20 N and the 0.80 mm belong together."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{20 / (2.0 \\times 10^{-7})}{0.80 \\times 10^{-3} / 2.40}",
+                "note": "Stress divided by strain, using the extra load and the extra stretch."
+              },
+              {
+                "tex": "E = 3.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "3.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student plots strain up the y-axis and stress along the x-axis. The slope of the straight line is 5.0 × 10⁻¹² Pa⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain the mistake.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{\\text{stress}}{\\text{strain}}",
+                "note": "If the slope is to be the Young modulus, stress must be up the y-axis."
+              },
+              {
+                "tex": "\\text{the student's gradient is } 1/E",
+                "note": "It is strain divided by stress."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{1}{5.0 \\times 10^{-12}}",
+                "note": "Turn the slope upside down."
+              },
+              {
+                "tex": "E = 2.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "2.0 × 10¹¹ Pa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two extra lengths for the same added load disagree because the wire slipped in the clamp."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State how the readings should be checked.",
+            "steps": [
+              {
+                "tex": "\\text{repeat the readings}",
+                "note": "A point far from the straight line should be checked, not forced into the line."
+              },
+              {
+                "tex": "\\text{refit the wire if it slipped}",
+                "note": "A slip moves the marker without a real stretch."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the Young modulus should come from the slope of the whole straight line.",
+            "steps": [
+              {
+                "tex": "\\text{one pair carries the full uncertainty}",
+                "note": "A line uses all the points."
+              },
+              {
+                "tex": "\\text{the line also shows the straight region}",
+                "note": "If the points leave the straight line, that load is past the limit."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

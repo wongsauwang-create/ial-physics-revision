@@ -23,6 +23,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A force-extension graph is a straight line through the origin. A force of 12 N produces an extension of 0.040 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{12}{0.040}",
+                "note": "The gradient of a force-extension graph is the stiffness."
+              },
+              {
+                "tex": "k = 300\\,\\mathrm{N\\,m^{-1}}",
+                "note": "300 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+                "note": "The area under the straight line through the origin is a triangle."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.24\\,\\mathrm{J}",
+                "note": "0.24 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force-extension graph is a straight line through (0, 0) and (0.080 m, 4.0 N)."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gradient.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{4.0 - 0}{0.080 - 0}",
+                "note": "Rise over run, force over extension."
+              },
+              {
+                "tex": "k = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "50 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Determine the force at an extension of 0.020 m.",
+            "steps": [
+              {
+                "tex": "F = kx = (50)(0.020)",
+                "note": "0.020 m is still on the same straight line."
+              },
+              {
+                "tex": "F = 1.0\\,\\mathrm{N}",
+                "note": "1.0 N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A force-extension graph is straight up to (0.050 m, 10 N) and then curves. At an extension of 0.090 m the force is 14 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stiffness of the straight region.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{10}{0.050}",
+                "note": "Use only the straight part, which passes through the origin."
+              },
+              {
+                "tex": "k = 200\\,\\mathrm{N\\,m^{-1}}",
+                "note": "200 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the energy at 0.090 m is not ½ × 14 × 0.090.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}(14)(0.090) = 0.63\\,\\mathrm{J}",
+                "note": "That is the area of a triangle. The graph is not a triangle over the whole extension."
+              },
+              {
+                "tex": "\\text{count the area under the curve}",
+                "note": "The energy is the real area, not the triangle forced onto a curve."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A rubber band is loaded and then unloaded. The unloading line is below the loading line, and both lines meet at the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe what the area between the two lines represents.",
+            "steps": [
+              {
+                "tex": "\\text{energy transferred to the thermal store}",
+                "note": "That area is the energy not returned as useful elastic energy in one cycle."
+              },
+              {
+                "tex": "\\text{one cycle of loading and unloading}",
+                "note": "The band does not return all the energy that was stored on the way up."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what the area under the unloading curve represents.",
+            "steps": [
+              {
+                "tex": "\\text{energy returned by the band}",
+                "note": "As the band contracts, that area is the energy given back."
+              },
+              {
+                "tex": "\\text{it is smaller than the area under the loading curve}",
+                "note": "The difference is the thermal transfer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A spring's force-extension graph is a straight line through the origin to 5.0 N at an extension of 0.20 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the energy stored is 0.50 J.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(5.0)(0.20)",
+                "note": "Triangle area under the line."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.50\\,\\mathrm{J}",
+                "note": "0.50 J, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{5.0}{0.20}",
+                "note": "Gradient of the line."
+              },
+              {
+                "tex": "k = 25\\,\\mathrm{N\\,m^{-1}}",
+                "note": "25 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student takes the gradient of a force-extension graph as extension divided by force. The line rises by 8.0 N when the extension increases by 0.16 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the correct gradient and its unit.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{\\Delta F}{\\Delta x}",
+                "note": "Force over extension, not the other way round."
+              },
+              {
+                "tex": "\\text{unit: } \\mathrm{N\\,m^{-1}}",
+                "note": "That gradient is the stiffness."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{8.0}{0.16}",
+                "note": "Use the changes given."
+              },
+              {
+                "tex": "k = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "50 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two points on the straight region of a force-extension graph are (0.010 m, 2.0 N) and (0.030 m, 6.0 N). The line, if extended, passes through the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gradient.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{6.0 - 2.0}{0.030 - 0.010}",
+                "note": "Use the two points. Do not use only one of them unless you also use the origin."
+              },
+              {
+                "tex": "k = 200\\,\\mathrm{N\\,m^{-1}}",
+                "note": "200 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored at the second point.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(6.0)(0.030)",
+                "note": "The line through the origin makes the area a triangle up to that point."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.090\\,\\mathrm{J}",
+                "note": "0.090 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire is stretched elastically. Its force-extension graph is a straight line through the origin. The load is then removed."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe the graph during unloading.",
+            "steps": [
+              {
+                "tex": "\\text{the same straight line is followed back}",
+                "note": "Elastic unloading retraces the loading line."
+              },
+              {
+                "tex": "\\text{the line returns to the origin}",
+                "note": "The extension returns to zero with the force."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the energy stored when the extension returns to zero.",
+            "steps": [
+              {
+                "tex": "\\text{area} = 0",
+                "note": "There is no area under the graph at the origin."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0\\,\\mathrm{J}",
+                "note": "The elastic energy has been released."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -76,6 +382,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A force-extension graph is a straight line through the origin. A force of 12 N produces an extra length of 0.040 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{12}{0.040}",
+                "note": "The slope of a force-extension graph is the stiffness."
+              },
+              {
+                "tex": "k = 300\\,\\mathrm{N\\,m^{-1}}",
+                "note": "300 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+                "note": "The area is a triangle."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.24\\,\\mathrm{J}",
+                "note": "0.24 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force-extension graph is a straight line through (0, 0) and (0.080 m, 4.0 N)."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gradient.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{4.0 - 0}{0.080 - 0}",
+                "note": "The change in force divided by the change in extra length."
+              },
+              {
+                "tex": "k = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "50 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Determine the force at an extra length of 0.020 m.",
+            "steps": [
+              {
+                "tex": "F = kx = (50)(0.020)",
+                "note": "0.020 m is still on the same straight line."
+              },
+              {
+                "tex": "F = 1.0\\,\\mathrm{N}",
+                "note": "1.0 N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A force-extension graph is straight up to (0.050 m, 10 N) and then curves. At an extra length of 0.090 m the force is 14 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stiffness of the straight part.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{10}{0.050}",
+                "note": "Use only the straight part."
+              },
+              {
+                "tex": "k = 200\\,\\mathrm{N\\,m^{-1}}",
+                "note": "200 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the energy at 0.090 m is not ½ × 14 × 0.090.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}(14)(0.090) = 0.63\\,\\mathrm{J}",
+                "note": "That is a triangle. The graph is not a triangle all the way."
+              },
+              {
+                "tex": "\\text{count the area under the curve}",
+                "note": "The energy is the real area under the curve."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A rubber band is loaded and then unloaded. The unloading line is below the loading line, and both lines meet at the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe what the area between the two lines represents.",
+            "steps": [
+              {
+                "tex": "\\text{energy transferred to the thermal store}",
+                "note": "That area is the energy that warms the band instead of coming back as useful spring energy."
+              },
+              {
+                "tex": "\\text{one cycle of loading and unloading}",
+                "note": "The band does not give back all the energy stored on the way up."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what the area under the unloading curve represents.",
+            "steps": [
+              {
+                "tex": "\\text{energy returned by the band}",
+                "note": "As the band shortens, that area is the energy given back."
+              },
+              {
+                "tex": "\\text{it is smaller than the area under the loading curve}",
+                "note": "The difference has gone to heating."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A spring's force-extension graph is a straight line through the origin to 5.0 N at an extra length of 0.20 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the energy stored is 0.50 J.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(5.0)(0.20)",
+                "note": "Triangle area under the line."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.50\\,\\mathrm{J}",
+                "note": "0.50 J, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{5.0}{0.20}",
+                "note": "Slope of the line."
+              },
+              {
+                "tex": "k = 25\\,\\mathrm{N\\,m^{-1}}",
+                "note": "25 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student takes the gradient of a force-extension graph as extra length divided by force. The line rises by 8.0 N when the extra length increases by 0.16 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the correct gradient and its unit.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{\\Delta F}{\\Delta x}",
+                "note": "Force over extra length, not the other way round."
+              },
+              {
+                "tex": "\\text{unit: } \\mathrm{N\\,m^{-1}}",
+                "note": "That slope is the stiffness."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{8.0}{0.16}",
+                "note": "Use the changes given."
+              },
+              {
+                "tex": "k = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "50 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two points on the straight part of a force-extension graph are (0.010 m, 2.0 N) and (0.030 m, 6.0 N). The line, if extended, passes through the origin."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gradient.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{6.0 - 2.0}{0.030 - 0.010}",
+                "note": "Use both points."
+              },
+              {
+                "tex": "k = 200\\,\\mathrm{N\\,m^{-1}}",
+                "note": "200 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored at the second point.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(6.0)(0.030)",
+                "note": "The line through the origin makes the area a triangle."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.090\\,\\mathrm{J}",
+                "note": "0.090 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire is stretched elastically. Its force-extension graph is a straight line through the origin. The load is then taken off."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe the graph while the load is taken off.",
+            "steps": [
+              {
+                "tex": "\\text{the same straight line is followed back}",
+                "note": "Taking the load off follows the same straight line backwards."
+              },
+              {
+                "tex": "\\text{the line returns to the origin}",
+                "note": "The extra length goes back to zero with the force."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the energy stored when the extra length returns to zero.",
+            "steps": [
+              {
+                "tex": "\\text{area} = 0",
+                "note": "There is no area left under the graph."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0\\,\\mathrm{J}",
+                "note": "The stored energy has been given back."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

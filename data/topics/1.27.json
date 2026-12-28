@@ -28,6 +28,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring has stiffness 25 N m⁻¹. A load stretches it by 0.080 m, still on the straight region of the force-extension graph."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force.",
+            "steps": [
+              {
+                "tex": "F = kx = (25)(0.080)",
+                "note": "x is the extension, and the spring is below the limit of proportionality."
+              },
+              {
+                "tex": "F = 2.0\\,\\mathrm{N}",
+                "note": "2.0 N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the elastic energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx = \\tfrac{1}{2}(2.0)(0.080)",
+                "note": "The area under the straight line through the origin is a triangle."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.080\\,\\mathrm{J}",
+                "note": "0.080 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring extends by 0.15 m when the force is 6.0 N. The extension is on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{F}{x} = \\dfrac{6.0}{0.15}",
+                "note": "Stiffness is the gradient of the straight region."
+              },
+              {
+                "tex": "k = 40\\,\\mathrm{N\\,m^{-1}}",
+                "note": "40 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+                "note": "½kx² gives the same result while the line is straight."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.45\\,\\mathrm{J}",
+                "note": "0.45 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An unloaded spring is 0.20 m long. With a 4.0 N load, still obeying Hooke's law, its length is 0.28 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the extension.",
+            "steps": [
+              {
+                "tex": "x = 0.28 - 0.20",
+                "note": "Extension is the extra length, not the new total length."
+              },
+              {
+                "tex": "x = 0.080\\,\\mathrm{m}",
+                "note": "0.080 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{4.0}{0.080}",
+                "note": "Use the extension, not 0.28 m."
+              },
+              {
+                "tex": "k = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "50 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring of stiffness 30 N m⁻¹ is compressed by 0.050 m. Hooke's law still applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force.",
+            "steps": [
+              {
+                "tex": "F = kx = (30)(0.050)",
+                "note": "Compression is used as the extension in F = kx while the law applies."
+              },
+              {
+                "tex": "F = 1.5\\,\\mathrm{N}",
+                "note": "1.5 N, opposing the compression."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored and explain why ½kx² still applies.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^{2}",
+                "note": "The force-compression graph is the same straight line through the origin."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.038\\,\\mathrm{J}",
+                "note": "0.038 J to 2 significant figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring's straight region ends at an extension of 0.10 m and a force of 5.0 N, so k = 50 N m⁻¹ there. Later, the extension is 0.20 m when the force is 8.0 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why ½kx² with x = 0.20 m is not valid.",
+            "steps": [
+              {
+                "tex": "\\text{the graph is no longer straight}",
+                "note": "½kx² is the triangle area. It applies only up to the limit of proportionality."
+              },
+              {
+                "tex": "\\tfrac{1}{2}(50)(0.20)^{2} = 1.0\\,\\mathrm{J\\ would\\ be\\ wrong}",
+                "note": "The real area is not that triangle."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored at the limit of proportionality.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(5.0)(0.10)",
+                "note": "Use the force and extension at the end of the straight region."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.25\\,\\mathrm{J}",
+                "note": "0.25 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two identical springs, each of stiffness 20 N m⁻¹, hang side by side and share a 4.0 N load equally. Each spring stays on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the extension of each spring.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{4.0}{2} = 2.0\\,\\mathrm{N}",
+                "note": "The springs are side by side and share the load equally."
+              },
+              {
+                "tex": "x = 0.10\\,\\mathrm{m}",
+                "note": "x = 2.0/20 = 0.10 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the total elastic energy in both springs.",
+            "steps": [
+              {
+                "tex": "E = 2 \\times \\tfrac{1}{2}(2.0)(0.10)",
+                "note": "Each spring stores a triangle of energy, and there are two of them."
+              },
+              {
+                "tex": "E = 0.20\\,\\mathrm{J}",
+                "note": "0.20 J altogether."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A spring has stiffness 80 N m⁻¹ and is extended by 0.10 m on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the elastic energy stored is 0.40 J.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^{2} = \\tfrac{1}{2}(80)(0.10)^{2}",
+                "note": "The graph is straight, so ½kx² is valid."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.40\\,\\mathrm{J}",
+                "note": "0.40 J, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the force at that extension.",
+            "steps": [
+              {
+                "tex": "F = kx = (80)(0.10)",
+                "note": "Hooke's law on the straight region."
+              },
+              {
+                "tex": "F = 8.0\\,\\mathrm{N}",
+                "note": "8.0 N. Then ½Fx is also 0.40 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses the total length, 0.30 m, in F = kx. The unstretched length is 0.22 m and k = 40 N m⁻¹. The spring is still on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct extension.",
+            "steps": [
+              {
+                "tex": "x = 0.30 - 0.22",
+                "note": "Subtract the original length."
+              },
+              {
+                "tex": "x = 0.080\\,\\mathrm{m}",
+                "note": "0.080 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the correct force and state the incorrect force.",
+            "steps": [
+              {
+                "tex": "F = 3.2\\,\\mathrm{N}",
+                "note": "Correct force 3.2 N."
+              },
+              {
+                "tex": "F_{\\text{wrong}} = 12\\,\\mathrm{N}",
+                "note": "Using 0.30 m gives 12 N, which treats the original length as if it were extension."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Uses the original length where the extension is required.",
         "fix": "Read the symbol in the equation. In F = kx, x is the extension."
       },
@@ -81,6 +387,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring has stiffness 25 N m⁻¹. A load stretches it by 0.080 m, and the graph is still a straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force.",
+            "steps": [
+              {
+                "tex": "F = kx = (25)(0.080)",
+                "note": "x is the extra length, and the spring is still on the straight line."
+              },
+              {
+                "tex": "F = 2.0\\,\\mathrm{N}",
+                "note": "2.0 N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the elastic energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx = \\tfrac{1}{2}(2.0)(0.080)",
+                "note": "The area under the straight line is a triangle."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.080\\,\\mathrm{J}",
+                "note": "0.080 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring extends by 0.15 m when the force is 6.0 N. The extension is on the straight part of the graph."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{F}{x} = \\dfrac{6.0}{0.15}",
+                "note": "Stiffness is force divided by extra length on the straight line."
+              },
+              {
+                "tex": "k = 40\\,\\mathrm{N\\,m^{-1}}",
+                "note": "40 N m⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+                "note": "Half times force times extra length."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.45\\,\\mathrm{J}",
+                "note": "0.45 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An unloaded spring is 0.20 m long. With a 4.0 N load, still on the straight line, its length is 0.28 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the extra length.",
+            "steps": [
+              {
+                "tex": "x = 0.28 - 0.20",
+                "note": "Extra length is the new length minus the old length."
+              },
+              {
+                "tex": "x = 0.080\\,\\mathrm{m}",
+                "note": "0.080 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the stiffness.",
+            "steps": [
+              {
+                "tex": "k = \\dfrac{4.0}{0.080}",
+                "note": "Use the extra length, not 0.28 m."
+              },
+              {
+                "tex": "k = 50\\,\\mathrm{N\\,m^{-1}}",
+                "note": "50 N m⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring of stiffness 30 N m⁻¹ is squashed by 0.050 m. Hooke's law still applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force.",
+            "steps": [
+              {
+                "tex": "F = kx = (30)(0.050)",
+                "note": "The squash is used as the extra length in the same equation."
+              },
+              {
+                "tex": "F = 1.5\\,\\mathrm{N}",
+                "note": "1.5 N, pushing back against the squash."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored and explain why ½kx² still applies.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^{2}",
+                "note": "The graph for squashing is the same straight line through the origin."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.038\\,\\mathrm{J}",
+                "note": "0.038 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring's straight line ends at an extra length of 0.10 m and a force of 5.0 N, so k = 50 N m⁻¹ there. Later, the extra length is 0.20 m when the force is 8.0 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why ½kx² with x = 0.20 m is not valid.",
+            "steps": [
+              {
+                "tex": "\\text{the graph is no longer straight}",
+                "note": "That formula is the triangle area. It works only on the straight line."
+              },
+              {
+                "tex": "\\tfrac{1}{2}(50)(0.20)^{2} = 1.0\\,\\mathrm{J\\ would\\ be\\ wrong}",
+                "note": "The real area is not that triangle."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy stored at the end of the straight line.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}(5.0)(0.10)",
+                "note": "Use the force and extra length at the end of the straight line."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.25\\,\\mathrm{J}",
+                "note": "0.25 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two identical springs, each of stiffness 20 N m⁻¹, hang side by side and share a 4.0 N load equally. Each spring stays on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the extra length of each spring.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{4.0}{2} = 2.0\\,\\mathrm{N}",
+                "note": "Each spring carries half the load."
+              },
+              {
+                "tex": "x = 0.10\\,\\mathrm{m}",
+                "note": "0.10 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the total elastic energy in both springs.",
+            "steps": [
+              {
+                "tex": "E = 2 \\times \\tfrac{1}{2}(2.0)(0.10)",
+                "note": "Each spring stores some energy, and there are two of them."
+              },
+              {
+                "tex": "E = 0.20\\,\\mathrm{J}",
+                "note": "0.20 J altogether."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A spring has stiffness 80 N m⁻¹ and is stretched by 0.10 m on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the elastic energy stored is 0.40 J.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^{2} = \\tfrac{1}{2}(80)(0.10)^{2}",
+                "note": "The graph is straight, so this formula is valid."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 0.40\\,\\mathrm{J}",
+                "note": "0.40 J, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the force at that extra length.",
+            "steps": [
+              {
+                "tex": "F = kx = (80)(0.10)",
+                "note": "The straight-line law."
+              },
+              {
+                "tex": "F = 8.0\\,\\mathrm{N}",
+                "note": "8.0 N. Half times force times extra length is also 0.40 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses the total length, 0.30 m, in F = kx. The unstretched length is 0.22 m and k = 40 N m⁻¹. The spring is still on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct extra length.",
+            "steps": [
+              {
+                "tex": "x = 0.30 - 0.22",
+                "note": "Take away the original length."
+              },
+              {
+                "tex": "x = 0.080\\,\\mathrm{m}",
+                "note": "0.080 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the correct force and state the incorrect force.",
+            "steps": [
+              {
+                "tex": "F = 3.2\\,\\mathrm{N}",
+                "note": "Correct force 3.2 N."
+              },
+              {
+                "tex": "F_{\\text{wrong}} = 12\\,\\mathrm{N}",
+                "note": "Using 0.30 m gives 12 N, which treats the original length as extra length."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They use the whole length instead of the extra length.",
         "fix": "Use only the extra bit when the equation says extension."

@@ -23,6 +23,336 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A book of mass 0.50 kg rests on a horizontal table. Take g = 9.81 N kg⁻¹. The free-body diagram shows only the forces on the book."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Name the forces on the book and their directions.",
+            "steps": [
+              {
+                "tex": "\\text{weight, downwards}",
+                "note": "Weight acts at the centre of gravity, from the gravitational pull of the Earth."
+              },
+              {
+                "tex": "\\text{normal contact force, upwards}",
+                "note": "The table pushes perpendicular to its surface. Do not add a force from the book onto the table."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the normal contact force.",
+            "steps": [
+              {
+                "tex": "N = mg",
+                "note": "The book is at rest, so the vertical resultant is zero. The normal force balances the weight."
+              },
+              {
+                "tex": "N = (0.50)(9.81)",
+                "note": "Two significant figures follow the mass."
+              },
+              {
+                "tex": "N = 4.9\\,\\mathrm{N}",
+                "note": "Upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A person of mass 55.0 kg stands in a lift. The lift accelerates upwards at 1.50 m s⁻². Take g = 9.81 N kg⁻¹ and upwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Name the two forces on the person.",
+            "steps": [
+              {
+                "tex": "\\text{weight, downwards}",
+                "note": "mg acts downwards whatever the acceleration of the lift."
+              },
+              {
+                "tex": "\\text{normal force from the floor, upwards}",
+                "note": "Only forces on the person go on this diagram. The person's push on the floor does not."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the normal force from the floor.",
+            "steps": [
+              {
+                "tex": "N - mg = ma",
+                "note": "The resultant is upwards because the acceleration is upwards. N is larger than the weight."
+              },
+              {
+                "tex": "N = m(g + a) = (55.0)(9.81 + 1.50)",
+                "note": "Rearrange before substituting. Do not use g on its own."
+              },
+              {
+                "tex": "N = 622\\,\\mathrm{N}",
+                "note": "Upwards. Three significant figures match 55.0, 1.50 and 9.81."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A sky diver of weight 700 N falls at constant velocity. The drag is vertical. The free-body diagram is for the sky diver only."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "Constant velocity means zero acceleration."
+              },
+              {
+                "tex": "R = 0\\,\\mathrm{N}",
+                "note": "Zero resultant. There is no leftover direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Deduce the drag and explain what must not be added to the diagram.",
+            "steps": [
+              {
+                "tex": "D - 700 = 0",
+                "note": "Take upwards as positive. Weight is downwards and drag is upwards at terminal velocity."
+              },
+              {
+                "tex": "D = 700\\,\\mathrm{N}",
+                "note": "Upwards, on the sky diver."
+              },
+              {
+                "tex": "\\text{do not draw the force on the air}",
+                "note": "The force of the diver on the air acts on the air. It belongs on the air's free-body diagram, not on the diver's."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A lamp of mass 1.50 kg hangs at rest from one vertical wire. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the forces on the lamp.",
+            "steps": [
+              {
+                "tex": "\\text{weight, downwards}",
+                "note": "The gravitational force on the lamp."
+              },
+              {
+                "tex": "\\text{tension, upwards}",
+                "note": "The wire pulls the lamp upwards. The lamp's pull on the wire is not drawn here."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the tension.",
+            "steps": [
+              {
+                "tex": "T = mg = (1.50)(9.81)",
+                "note": "The lamp is at rest, so the tension balances the weight."
+              },
+              {
+                "tex": "T = 14.7\\,\\mathrm{N}",
+                "note": "Upwards. Three significant figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A 2.0 kg toy is pulled along a smooth horizontal surface by a string at 30° above the horizontal. The tension is 8.0 N. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the vertical component of the tension.",
+            "steps": [
+              {
+                "tex": "T_y = 8.0\\sin 30^{\\circ}",
+                "note": "The angle is above the horizontal, so the vertical component is opposite."
+              },
+              {
+                "tex": "T_y = 4.0\\,\\mathrm{N}",
+                "note": "Upwards. sin 30° = 0.50 exactly."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the normal contact force from the surface.",
+            "steps": [
+              {
+                "tex": "N + T_y = mg",
+                "note": "Vertical acceleration is zero. The upward forces balance the weight. The surface is smooth, so there is no vertical friction."
+              },
+              {
+                "tex": "mg = (2.0)(9.81) = 19.62\\,\\mathrm{N} = 20\\,\\mathrm{N}\\ \\text{to 2 s.f.}",
+                "note": "The mass is given to 2 s.f., so the weight is used as 20 N before the subtraction."
+              },
+              {
+                "tex": "N = 16\\,\\mathrm{N}",
+                "note": "Upwards. 20 N minus 4.0 N, to 2 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A box on level ground is pushed by 20 N to the left and 12 N to the right. Its weight is balanced by the normal contact force. Take right as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Name the forces that belong on the free-body diagram.",
+            "steps": [
+              {
+                "tex": "\\text{weight down, normal force up}",
+                "note": "Both act on the box. They are equal and opposite here, but both are drawn because both act on the box."
+              },
+              {
+                "tex": "\\text{20 N left and 12 N right}",
+                "note": "Both pushes act on the box, so both arrows belong. Do not replace them with the resultant before the diagram is drawn."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the resultant horizontal force.",
+            "steps": [
+              {
+                "tex": "R = 12 + (-20)",
+                "note": "Right is positive. The vertical forces cancel and do not add to this resultant."
+              },
+              {
+                "tex": "R = -8.0\\,\\mathrm{N}",
+                "note": "To the left."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A block of mass 3.5 kg rests on a rough slope at 18° to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram shows only the forces on the block."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Name the three forces and the direction of each.",
+            "steps": [
+              {
+                "tex": "\\text{weight, vertically down}",
+                "note": "Weight stays vertical. It is not drawn along the slope."
+              },
+              {
+                "tex": "\\text{normal contact force, perpendicular to the slope}",
+                "note": "Outwards from the surface, at right angles to it."
+              },
+              {
+                "tex": "\\text{friction, up the slope}",
+                "note": "The block does not slide. Friction opposes the would-be slide, so it acts up the slope."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the component of the weight down the slope.",
+            "steps": [
+              {
+                "tex": "F = mg\\sin 18^{\\circ}",
+                "note": "The component down the slope is mg sin θ, with θ the angle to the horizontal."
+              },
+              {
+                "tex": "F = (3.5)(9.81)\\sin 18^\\circ = 10.6\\,\\mathrm{N}",
+                "note": "Show the full substitution before rounding. 3.5 kg and 18° support 2 s.f. in the final line."
+              },
+              {
+                "tex": "F = 11\\,\\mathrm{N}",
+                "note": "Down the slope. Two significant figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A book rests on a horizontal table. A student draws, on the book, both the weight of the book and the upward force of the book on the table."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain which of those two forces does not belong on the book's free-body diagram.",
+            "steps": [
+              {
+                "tex": "\\text{weight acts on the book}",
+                "note": "The weight belongs on the book's diagram. It is the gravitational force on the book."
+              },
+              {
+                "tex": "\\text{the force on the table acts on the table}",
+                "note": "The upward force of the book on the table is a force on the table. It must not be drawn on the book."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State where that force is drawn instead.",
+            "steps": [
+              {
+                "tex": "\\text{on the table}",
+                "note": "A free-body diagram contains only the forces on the object it names."
+              },
+              {
+                "tex": "\\text{free-body diagram of the table}",
+                "note": "Draw that force on the table. The contact force on the book is the upward normal force from the table."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -76,6 +406,336 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A book of mass 0.50 kg rests on a horizontal table. Use g = 9.81 N kg⁻¹. Draw only the forces on the book."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Name the forces on the book and their directions.",
+            "steps": [
+              {
+                "tex": "\\text{weight, downwards}",
+                "note": "The weight pulls the book straight down."
+              },
+              {
+                "tex": "\\text{normal contact force, upwards}",
+                "note": "The table pushes straight up on the book. Do not add the push of the book on the table."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the normal contact force.",
+            "steps": [
+              {
+                "tex": "N = mg",
+                "note": "The book is still, so the upward force matches the weight."
+              },
+              {
+                "tex": "N = (0.50)(9.81)",
+                "note": "0.50 times 9.81."
+              },
+              {
+                "tex": "N = 4.9\\,\\mathrm{N}",
+                "note": "Upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A person of mass 55.0 kg stands in a lift. The lift accelerates upwards at 1.50 m s⁻². Use g = 9.81 N kg⁻¹. Up is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Name the two forces on the person.",
+            "steps": [
+              {
+                "tex": "\\text{weight, downwards}",
+                "note": "The weight still pulls downwards."
+              },
+              {
+                "tex": "\\text{normal force from the floor, upwards}",
+                "note": "The floor pushes up on the person. The person's push on the floor belongs on the floor's diagram."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the normal force from the floor.",
+            "steps": [
+              {
+                "tex": "N - mg = ma",
+                "note": "The person is accelerating upwards, so the upward force is bigger than the weight."
+              },
+              {
+                "tex": "N = m(g + a) = (55.0)(9.81 + 1.50)",
+                "note": "Add 9.81 and 1.50, then multiply by 55.0."
+              },
+              {
+                "tex": "N = 622\\,\\mathrm{N}",
+                "note": "Upwards. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A sky diver of weight 700 N falls at a steady velocity. The drag is vertical. The diagram is for the sky diver only."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "A steady velocity means the sky diver is not speeding up."
+              },
+              {
+                "tex": "R = 0\\,\\mathrm{N}",
+                "note": "The resultant is zero."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Deduce the drag, and explain what must not be added to the diagram.",
+            "steps": [
+              {
+                "tex": "D - 700 = 0",
+                "note": "The upward drag balances the downward weight."
+              },
+              {
+                "tex": "D = 700\\,\\mathrm{N}",
+                "note": "Upwards, on the sky diver."
+              },
+              {
+                "tex": "\\text{do not draw the force on the air}",
+                "note": "The push of the diver on the air is not a force on the diver. Leave it off this diagram."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A lamp of mass 1.50 kg hangs still from one vertical wire. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the forces on the lamp.",
+            "steps": [
+              {
+                "tex": "\\text{weight, downwards}",
+                "note": "The weight pulls the lamp down."
+              },
+              {
+                "tex": "\\text{tension, upwards}",
+                "note": "The wire pulls the lamp up. Do not draw the lamp pulling on the wire."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the tension.",
+            "steps": [
+              {
+                "tex": "T = mg = (1.50)(9.81)",
+                "note": "The lamp is still, so the tension equals the weight."
+              },
+              {
+                "tex": "T = 14.7\\,\\mathrm{N}",
+                "note": "Upwards. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A 2.0 kg toy is pulled along a smooth flat surface by a string at 30° above the horizontal. The tension is 8.0 N. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the vertical component of the tension.",
+            "steps": [
+              {
+                "tex": "T_y = 8.0\\sin 30^{\\circ}",
+                "note": "The upward part of the pull is 8.0 times sin 30°."
+              },
+              {
+                "tex": "T_y = 4.0\\,\\mathrm{N}",
+                "note": "Upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the normal contact force from the surface.",
+            "steps": [
+              {
+                "tex": "N + T_y = mg",
+                "note": "The toy does not lift off or sink, so the upward forces match the weight."
+              },
+              {
+                "tex": "mg = (2.0)(9.81) = 19.62\\,\\mathrm{N} = 20\\,\\mathrm{N}\\ \\text{to 2 s.f.}",
+                "note": "The weight to 2 s.f. is 20 N."
+              },
+              {
+                "tex": "N = 16\\,\\mathrm{N}",
+                "note": "Upwards. 20 N minus 4.0 N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A box on flat ground is pushed by 20 N to the left and 12 N to the right. The weight is balanced by the normal contact force. Right is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Name the forces that belong on the free-body diagram.",
+            "steps": [
+              {
+                "tex": "\\text{weight down, normal force up}",
+                "note": "Draw the weight down and the normal force up. Both act on the box."
+              },
+              {
+                "tex": "\\text{20 N left and 12 N right}",
+                "note": "Draw both pushes. Do not draw only the leftover force if the question asks for the forces acting."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the resultant horizontal force.",
+            "steps": [
+              {
+                "tex": "R = 12 + (-20)",
+                "note": "Right is positive, so the leftward push is negative. The weight and the normal force cancel."
+              },
+              {
+                "tex": "R = -8.0\\,\\mathrm{N}",
+                "note": "To the left."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A block of mass 3.5 kg rests on a rough slope at 18° to the horizontal. It does not slide. Use g = 9.81 N kg⁻¹. Show only the forces on the block."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Name the three forces and the direction of each.",
+            "steps": [
+              {
+                "tex": "\\text{weight, vertically down}",
+                "note": "The weight pulls straight down, not along the slope."
+              },
+              {
+                "tex": "\\text{normal contact force, perpendicular to the slope}",
+                "note": "The slope pushes straight out, at right angles to itself."
+              },
+              {
+                "tex": "\\text{friction, up the slope}",
+                "note": "The block is not sliding down, so friction acts up the slope."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the component of the weight down the slope.",
+            "steps": [
+              {
+                "tex": "F = mg\\sin 18^{\\circ}",
+                "note": "Down the slope, use mass times g times sin 18°."
+              },
+              {
+                "tex": "F = (3.5)(9.81)\\sin 18^\\circ = 10.6\\,\\mathrm{N}",
+                "note": "Work this out fully, then round. The last line is 2 s.f."
+              },
+              {
+                "tex": "F = 11\\,\\mathrm{N}",
+                "note": "Down the slope. 2 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A book rests on a flat table. A student draws, on the book, both the weight of the book and the upward force of the book on the table."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain which of those two forces does not belong on the book's free-body diagram.",
+            "steps": [
+              {
+                "tex": "\\text{weight acts on the book}",
+                "note": "The weight does act on the book, so that arrow can stay."
+              },
+              {
+                "tex": "\\text{the force on the table acts on the table}",
+                "note": "The book's upward push acts on the table, not on the book. Take that arrow off the book."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State where that force is drawn instead.",
+            "steps": [
+              {
+                "tex": "\\text{on the table}",
+                "note": "Draw it on the object it pushes."
+              },
+              {
+                "tex": "\\text{free-body diagram of the table}",
+                "note": "Put it on the free-body diagram of the table. The book gets the upward push from the table instead."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

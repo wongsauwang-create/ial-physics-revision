@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A motor is supplied with 500 J and does 350 J of useful work."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the efficiency.",
+            "steps": [
+              {
+                "tex": "\\text{efficiency} = \\dfrac{\\text{useful}}{\\text{total}} = \\dfrac{350}{500}",
+                "note": "Efficiency is a ratio. It has no unit."
+              },
+              {
+                "tex": "\\eta = 0.70\\,\\mathrm{}",
+                "note": "0.70, or 70%."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the wasted energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wasted}} = 500 - 350",
+                "note": "The input that is not useful is still transferred somewhere."
+              },
+              {
+                "tex": "E_{\\text{wasted}} = 150\\,\\mathrm{J}",
+                "note": "150 J to the thermal store."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A winch has a useful output power of 200 W and an efficiency of 0.80."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the input power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{in}} = \\dfrac{P_{\\text{useful}}}{0.80}",
+                "note": "Efficiency is useful divided by total, so the input is larger."
+              },
+              {
+                "tex": "P_{\\text{in}} = 250\\,\\mathrm{W}",
+                "note": "250 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the wasted power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{wasted}} = 250 - 200",
+                "note": "The difference is transferred to unwanted stores."
+              },
+              {
+                "tex": "P_{\\text{wasted}} = 50\\,\\mathrm{W}",
+                "note": "50 W."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A machine has a measured input of 400 J and a useful output of 260 J. A student calculates the efficiency as 400/260."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why an efficiency of 1.5 cannot be correct.",
+            "steps": [
+              {
+                "tex": "\\text{useful output cannot exceed the input}",
+                "note": "Efficiency cannot be greater than 1."
+              },
+              {
+                "tex": "400/260 = 1.5 > 1",
+                "note": "The student divided the wrong way up."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the correct efficiency.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{260}{400}",
+                "note": "Useful energy divided by total input energy."
+              },
+              {
+                "tex": "\\eta = 0.65\\,\\mathrm{}",
+                "note": "0.65, or 65%."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A lift uses 1.2 × 10⁴ J of electrical energy to raise a load. The gravitational store gains 9.0 × 10³ J."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the efficiency.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{9.0 \\times 10^{3}}{1.2 \\times 10^{4}}",
+                "note": "Useful gravitational gain divided by the electrical input."
+              },
+              {
+                "tex": "\\eta = 0.75\\,\\mathrm{}",
+                "note": "0.75, or 75%."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State one store that gains the wasted energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wasted}} = 3.0 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "1.2 × 10⁴ minus 9.0 × 10³."
+              },
+              {
+                "tex": "\\text{the thermal store}",
+                "note": "The wasted energy warms the motor and the surroundings. It is not destroyed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A lamp is 15% efficient. It is supplied with 40 J of electrical energy each second."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the input power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{in}} = 40\\,\\mathrm{J\\,s^{-1}}",
+                "note": "Energy per second is power."
+              },
+              {
+                "tex": "P_{\\text{in}} = 40\\,\\mathrm{W}",
+                "note": "40 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the useful light power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{light}} = 0.15 \\times 40",
+                "note": "15% is 0.15 as a ratio."
+              },
+              {
+                "tex": "P_{\\text{light}} = 6.0\\,\\mathrm{W}",
+                "note": "6.0 W of light. The other 34 W heats the lamp."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Machine A wastes 20 J out of every 100 J supplied. Machine B wastes 20 J out of every 50 J supplied."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate both efficiencies.",
+            "steps": [
+              {
+                "tex": "\\eta_{\\mathrm{A}} = 0.80\\,\\mathrm{}",
+                "note": "Useful energy is 80 J out of 100 J."
+              },
+              {
+                "tex": "\\eta_{\\mathrm{B}} = 0.60\\,\\mathrm{}",
+                "note": "Useful energy is 30 J out of 50 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain which machine is more efficient.",
+            "steps": [
+              {
+                "tex": "\\eta_{\\mathrm{A}} > \\eta_{\\mathrm{B}}",
+                "note": "Efficiency is the ratio, not the wasted amount on its own."
+              },
+              {
+                "tex": "\\text{A wastes a smaller fraction}",
+                "note": "Both waste 20 J, but B wastes 20 J from a smaller input."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A motor of efficiency 0.70 lifts a 20.0 kg load through 3.0 m. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the useful energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{useful}} = mgh = (20.0)(9.81)(3.0)",
+                "note": "The useful transfer is the gain in the gravitational store."
+              },
+              {
+                "tex": "E_{\\text{useful}} = 589\\,\\mathrm{J}",
+                "note": "589 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the input energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{in}} = \\dfrac{588.6}{0.70}",
+                "note": "Use the unrounded useful energy, then round the input."
+              },
+              {
+                "tex": "E_{\\text{in}} = 841\\,\\mathrm{J}",
+                "note": "841 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A dynamo transfers 18 J to a lamp. The work done in turning the dynamo is 72 J."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the efficiency.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{18}{72}",
+                "note": "Useful electrical energy to the lamp, divided by the work done turning the dynamo."
+              },
+              {
+                "tex": "\\eta = 0.25\\,\\mathrm{}",
+                "note": "0.25, or 25%."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the answer has no unit.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{\\text{energy}}{\\text{energy}}",
+                "note": "A ratio of two energies. The joules cancel."
+              },
+              {
+                "tex": "\\text{it can be written as 0.25 or 25 percent}",
+                "note": "Percent is the same ratio multiplied by 100. It is still not a physical unit."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A motor is supplied with 500 J and does 350 J of useful work."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the efficiency.",
+            "steps": [
+              {
+                "tex": "\\text{efficiency} = \\dfrac{\\text{useful}}{\\text{total}} = \\dfrac{350}{500}",
+                "note": "Efficiency is a ratio. It has no unit."
+              },
+              {
+                "tex": "\\eta = 0.70\\,\\mathrm{}",
+                "note": "0.70, or 70%."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the wasted energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wasted}} = 500 - 350",
+                "note": "The input that is not useful still goes somewhere."
+              },
+              {
+                "tex": "E_{\\text{wasted}} = 150\\,\\mathrm{J}",
+                "note": "150 J to heating."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A winch has a useful output power of 200 W and an efficiency of 0.80."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the input power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{in}} = \\dfrac{P_{\\text{useful}}}{0.80}",
+                "note": "Useful divided by total is 0.80, so the input is larger."
+              },
+              {
+                "tex": "P_{\\text{in}} = 250\\,\\mathrm{W}",
+                "note": "250 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the wasted power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{wasted}} = 250 - 200",
+                "note": "The difference goes to unwanted stores."
+              },
+              {
+                "tex": "P_{\\text{wasted}} = 50\\,\\mathrm{W}",
+                "note": "50 W."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A machine has a measured input of 400 J and a useful output of 260 J. A student works out the efficiency as 400/260."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why an efficiency of 1.5 cannot be correct.",
+            "steps": [
+              {
+                "tex": "\\text{useful output cannot exceed the input}",
+                "note": "The useful energy cannot be more than the energy put in."
+              },
+              {
+                "tex": "400/260 = 1.5 > 1",
+                "note": "The student divided the wrong way up."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Calculate the correct efficiency.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{260}{400}",
+                "note": "Useful energy divided by the energy put in."
+              },
+              {
+                "tex": "\\eta = 0.65\\,\\mathrm{}",
+                "note": "0.65, or 65%."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A lift uses 1.2 × 10⁴ J of electrical energy to raise a load. The gravitational store gains 9.0 × 10³ J."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the efficiency.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{9.0 \\times 10^{3}}{1.2 \\times 10^{4}}",
+                "note": "Useful gravitational gain divided by the electrical input."
+              },
+              {
+                "tex": "\\eta = 0.75\\,\\mathrm{}",
+                "note": "0.75, or 75%."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State one store that gains the wasted energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wasted}} = 3.0 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "12000 minus 9000."
+              },
+              {
+                "tex": "\\text{the thermal store}",
+                "note": "The wasted energy warms the motor. It is not destroyed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A lamp is 15% efficient. It is supplied with 40 J of electrical energy each second."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the input power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{in}} = 40\\,\\mathrm{J\\,s^{-1}}",
+                "note": "Energy each second is power."
+              },
+              {
+                "tex": "P_{\\text{in}} = 40\\,\\mathrm{W}",
+                "note": "40 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the useful light power.",
+            "steps": [
+              {
+                "tex": "P_{\\text{light}} = 0.15 \\times 40",
+                "note": "15% means 0.15 of the input."
+              },
+              {
+                "tex": "P_{\\text{light}} = 6.0\\,\\mathrm{W}",
+                "note": "6.0 W of light. The other 34 W heats the lamp."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Machine A wastes 20 J out of every 100 J supplied. Machine B wastes 20 J out of every 50 J supplied."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate both efficiencies.",
+            "steps": [
+              {
+                "tex": "\\eta_{\\mathrm{A}} = 0.80\\,\\mathrm{}",
+                "note": "Useful energy is 80 J out of 100 J."
+              },
+              {
+                "tex": "\\eta_{\\mathrm{B}} = 0.60\\,\\mathrm{}",
+                "note": "Useful energy is 30 J out of 50 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain which machine is more efficient.",
+            "steps": [
+              {
+                "tex": "\\eta_{\\mathrm{A}} > \\eta_{\\mathrm{B}}",
+                "note": "Efficiency is the ratio, not just how many joules are wasted."
+              },
+              {
+                "tex": "\\text{A wastes a smaller fraction}",
+                "note": "Both waste 20 J, but B's input is smaller."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A motor of efficiency 0.70 lifts a 20.0 kg load through 3.0 m. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the useful energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{useful}} = mgh = (20.0)(9.81)(3.0)",
+                "note": "The useful transfer is the gain in gravitational energy."
+              },
+              {
+                "tex": "E_{\\text{useful}} = 589\\,\\mathrm{J}",
+                "note": "589 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the input energy.",
+            "steps": [
+              {
+                "tex": "E_{\\text{in}} = \\dfrac{588.6}{0.70}",
+                "note": "Use the full useful energy, then round."
+              },
+              {
+                "tex": "E_{\\text{in}} = 841\\,\\mathrm{J}",
+                "note": "841 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A dynamo transfers 18 J to a lamp. The work done in turning the dynamo is 72 J."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the efficiency.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{18}{72}",
+                "note": "Useful energy to the lamp, divided by the work put in."
+              },
+              {
+                "tex": "\\eta = 0.25\\,\\mathrm{}",
+                "note": "0.25, or 25%."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the answer has no unit.",
+            "steps": [
+              {
+                "tex": "\\eta = \\dfrac{\\text{energy}}{\\text{energy}}",
+                "note": "A ratio of two energies. The joules cancel."
+              },
+              {
+                "tex": "\\text{it can be written as 0.25 or 25 percent}",
+                "note": "Percent is the same ratio times 100. It is still not a unit like the joule."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

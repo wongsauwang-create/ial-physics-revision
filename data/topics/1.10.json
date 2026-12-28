@@ -23,6 +23,328 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A student of mass 45 kg stands on the Earth. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "Weight is the gravitational force on the mass."
+              },
+              {
+                "tex": "W = (45)(9.81) = 441.45\\,\\mathrm{N}",
+                "note": "Keep the extra figures, then round to the data."
+              },
+              {
+                "tex": "W = 440\\,\\mathrm{N}",
+                "note": "Downwards. The mass 45 kg has 2 significant figures, so the weight is 4.4 × 10² N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what happens to the mass if the student goes to the Moon.",
+            "steps": [
+              {
+                "tex": "m = 45\\,\\mathrm{kg}",
+                "note": "Mass measures the amount of matter. A change of planet does not change it."
+              },
+              {
+                "tex": "\\text{the mass stays } 45\\,\\mathrm{kg}",
+                "note": "Only the weight changes, because g is smaller on the Moon."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The same student, of mass 45 kg, stands on the Moon, where g = 1.6 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight on the Moon.",
+            "steps": [
+              {
+                "tex": "W = mg = (45)(1.6)",
+                "note": "Use the Moon's gravitational field strength, not 9.81."
+              },
+              {
+                "tex": "W = 72\\,\\mathrm{N}",
+                "note": "Downwards, towards the Moon. Two significant figures match 1.6 and 45."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the weight changed and the mass did not.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "Weight depends on the local value of g. Mass does not."
+              },
+              {
+                "tex": "\\text{g changed; the amount of matter did not}",
+                "note": "The student is the same collection of matter on the Moon."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring balance reads 29.4 N for an object on the Earth. Take g = 9.81 N kg⁻¹. On another planet, g = 3.7 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{W}{g} = \\dfrac{29.4}{9.81}",
+                "note": "The reading is a force. Divide by Earth's g to recover the mass."
+              },
+              {
+                "tex": "m = 3.00\\,\\mathrm{kg}",
+                "note": "The mass is 3.00 kg. It will be the same on the other planet."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the weight on the planet where g = 3.7 N kg⁻¹.",
+            "steps": [
+              {
+                "tex": "W = (3.00)(3.7)",
+                "note": "Use the mass from part (a) and the new field strength."
+              },
+              {
+                "tex": "W = 11\\,\\mathrm{N}",
+                "note": "Downwards. 3.7 has 2 significant figures, so the weight is 11 N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A balance calibrated in kilograms reads 2.50 kg for an object on the Earth. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain what the balance is responding to.",
+            "steps": [
+              {
+                "tex": "\\text{the balance responds to weight}",
+                "note": "A spring or load cell feels a force. The scale then divides by Earth's g and prints a mass."
+              },
+              {
+                "tex": "\\text{the kilogram reading is still a mass}",
+                "note": "The reading 2.50 kg is the mass the manufacturer inferred, not the weight in newtons."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the weight that produced this reading.",
+            "steps": [
+              {
+                "tex": "W = mg = (2.50)(9.81)",
+                "note": "Convert the inferred mass back into the force the balance felt."
+              },
+              {
+                "tex": "W = 24.5\\,\\mathrm{N}",
+                "note": "Downwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object weighs 98.1 N on the Earth. Take g = 9.81 N kg⁻¹. It is then taken to a place where g = 15 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{98.1}{9.81}",
+                "note": "Divide the Earth weight by Earth's g."
+              },
+              {
+                "tex": "m = 10.00\\,\\mathrm{kg}",
+                "note": "The mass is 10.0 kg in both places."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the weight where g = 15 N kg⁻¹.",
+            "steps": [
+              {
+                "tex": "W = (10.0)(15)",
+                "note": "The mass is unchanged. Only g is new."
+              },
+              {
+                "tex": "W = 150\\,\\mathrm{N}",
+                "note": "Downwards, 150 N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two objects each have mass 8.0 kg. One is on the Earth, where g = 9.81 N kg⁻¹. The other is on Mars, where g = 3.7 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate both weights.",
+            "steps": [
+              {
+                "tex": "W_{\\mathrm{E}} = (8.0)(9.81)",
+                "note": "Use each place's own value of g."
+              },
+              {
+                "tex": "W_{\\mathrm{E}} = 78\\,\\mathrm{N}",
+                "note": "78 N downwards on Earth, to 2 significant figures."
+              },
+              {
+                "tex": "W_{\\mathrm{M}} = 30\\,\\mathrm{N}",
+                "note": "30 N downwards on Mars. The masses were equal, but the weights are not."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which quantity is the same for both objects.",
+            "steps": [
+              {
+                "tex": "m = 8.0\\,\\mathrm{kg}",
+                "note": "Mass does not depend on the planet."
+              },
+              {
+                "tex": "\\text{weight is different because } g \\text{ is different}",
+                "note": "The two weights calculated in part (a) are not equal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "In one part of a question, g = 9.81 m s⁻² for a free-fall calculation. In another part, g = 9.81 N kg⁻¹ for a weight calculation."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the unit of g when it is used in W = mg.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "The left side is a force, in newtons."
+              },
+              {
+                "tex": "g = 9.81\\,\\mathrm{N\\,kg^{-1}}",
+                "note": "So g is a force per unit mass in this equation."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Explain why the two values of g are numerically equal.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "The gravitational force on a mass m is mg."
+              },
+              {
+                "tex": "a = \\dfrac{W}{m} = g",
+                "note": "Newton's second law then says the free-fall acceleration equals that same g."
+              },
+              {
+                "tex": "1\\,\\mathrm{N\\,kg^{-1}} = 1\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The units match because 1 N = 1 kg m s⁻²."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "An astronaut has mass 70 kg. On a small moon, g = 0.62 N kg⁻¹. A bathroom scale, which assumes Earth's g of 9.81 N kg⁻¹, is used there."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight on the moon.",
+            "steps": [
+              {
+                "tex": "W = (70)(0.62)",
+                "note": "Use the moon's field strength."
+              },
+              {
+                "tex": "W = 43\\,\\mathrm{N}",
+                "note": "Downwards, 43 N to 2 significant figures."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the kilogram reading the Earth-calibrated scale would show, and explain the mistake.",
+            "steps": [
+              {
+                "tex": "\\text{reading} = \\dfrac{W}{9.81}",
+                "note": "The scale divides the local weight by Earth's g and calls the result a mass."
+              },
+              {
+                "tex": "\\text{reading} = \\dfrac{43.4}{9.81}",
+                "note": "Use the unrounded weight 43.4 N so the reading is not spoiled by early rounding."
+              },
+              {
+                "tex": "m_{\\text{reading}} = 4.4\\,\\mathrm{kg}",
+                "note": "It reads 4.4 kg. The astronaut's mass is still 70 kg. The scale used the wrong g."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Uses the original length where the extension is required.",
         "fix": "Read the symbol in the equation. In F = kx, x is the extension."
       },
@@ -71,6 +393,328 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student of mass 45 kg stands on the Earth. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "Weight is a force. It is mass times g."
+              },
+              {
+                "tex": "W = (45)(9.81) = 441.45\\,\\mathrm{N}",
+                "note": "Write the full product, then round."
+              },
+              {
+                "tex": "W = 440\\,\\mathrm{N}",
+                "note": "Downwards. Round to 2 significant figures."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what happens to the mass if the student goes to the Moon.",
+            "steps": [
+              {
+                "tex": "m = 45\\,\\mathrm{kg}",
+                "note": "Mass is how much matter is there. The Moon does not change that."
+              },
+              {
+                "tex": "\\text{the mass stays } 45\\,\\mathrm{kg}",
+                "note": "The weight would change. The mass stays 45 kg."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The same student, mass 45 kg, stands on the Moon, where g = 1.6 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight on the Moon.",
+            "steps": [
+              {
+                "tex": "W = mg = (45)(1.6)",
+                "note": "Use the Moon's g, not the Earth's."
+              },
+              {
+                "tex": "W = 72\\,\\mathrm{N}",
+                "note": "Downwards, towards the Moon."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the weight changed and the mass did not.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "Weight uses the local g. Mass does not."
+              },
+              {
+                "tex": "\\text{g changed; the amount of matter did not}",
+                "note": "The student is made of the same amount of stuff."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring balance reads 29.4 N for an object on the Earth. Use g = 9.81 N kg⁻¹. On another planet, g = 3.7 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{W}{g} = \\dfrac{29.4}{9.81}",
+                "note": "The reading is a force. Divide by Earth's g."
+              },
+              {
+                "tex": "m = 3.00\\,\\mathrm{kg}",
+                "note": "The mass is 3.00 kg everywhere."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the weight where g = 3.7 N kg⁻¹.",
+            "steps": [
+              {
+                "tex": "W = (3.00)(3.7)",
+                "note": "Same mass, new g."
+              },
+              {
+                "tex": "W = 11\\,\\mathrm{N}",
+                "note": "Downwards. Round to 2 significant figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A balance marked in kilograms reads 2.50 kg for an object on the Earth. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain what the balance is actually feeling.",
+            "steps": [
+              {
+                "tex": "\\text{the balance responds to weight}",
+                "note": "The balance feels a force. The dial turns that force into a mass using Earth's g."
+              },
+              {
+                "tex": "\\text{the kilogram reading is still a mass}",
+                "note": "2.50 kg is a mass. It is not the weight in newtons."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the weight that made the balance read 2.50 kg.",
+            "steps": [
+              {
+                "tex": "W = mg = (2.50)(9.81)",
+                "note": "Turn the mass back into a force."
+              },
+              {
+                "tex": "W = 24.5\\,\\mathrm{N}",
+                "note": "Downwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object weighs 98.1 N on the Earth. Use g = 9.81 N kg⁻¹. It is then taken somewhere where g = 15 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{98.1}{9.81}",
+                "note": "Divide the Earth weight by 9.81."
+              },
+              {
+                "tex": "m = 10.00\\,\\mathrm{kg}",
+                "note": "The mass is 10.0 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the weight where g = 15 N kg⁻¹.",
+            "steps": [
+              {
+                "tex": "W = (10.0)(15)",
+                "note": "Same mass, larger g."
+              },
+              {
+                "tex": "W = 150\\,\\mathrm{N}",
+                "note": "Downwards, 150 N."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two objects each have mass 8.0 kg. One is on the Earth, where g = 9.81 N kg⁻¹. The other is on Mars, where g = 3.7 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate both weights.",
+            "steps": [
+              {
+                "tex": "W_{\\mathrm{E}} = (8.0)(9.81)",
+                "note": "Use the g of the place the object is in."
+              },
+              {
+                "tex": "W_{\\mathrm{E}} = 78\\,\\mathrm{N}",
+                "note": "About 78 N downwards on Earth."
+              },
+              {
+                "tex": "W_{\\mathrm{M}} = 30\\,\\mathrm{N}",
+                "note": "About 30 N downwards on Mars."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which quantity is the same for both objects.",
+            "steps": [
+              {
+                "tex": "m = 8.0\\,\\mathrm{kg}",
+                "note": "The mass does not depend on the planet."
+              },
+              {
+                "tex": "\\text{weight is different because } g \\text{ is different}",
+                "note": "The two weights are not equal, because g is not the same."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "In one part of a question, g = 9.81 m s⁻² for a falling object. In another part, g = 9.81 N kg⁻¹ for a weight."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the unit of g in W = mg.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "The left side is a force, in newtons."
+              },
+              {
+                "tex": "g = 9.81\\,\\mathrm{N\\,kg^{-1}}",
+                "note": "So g here is a force for each kilogram."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Explain why the two numbers for g are equal.",
+            "steps": [
+              {
+                "tex": "W = mg",
+                "note": "The pull on a mass is mg."
+              },
+              {
+                "tex": "a = \\dfrac{W}{m} = g",
+                "note": "Force divided by mass is the acceleration, so the falling acceleration equals g."
+              },
+              {
+                "tex": "1\\,\\mathrm{N\\,kg^{-1}} = 1\\,\\mathrm{m\\,s^{-2}}",
+                "note": "A newton per kilogram is the same size as a metre per second squared."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "An astronaut has mass 70 kg. On a small moon, g = 0.62 N kg⁻¹. A bathroom scale that assumes Earth's g of 9.81 N kg⁻¹ is used there."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the weight on the moon.",
+            "steps": [
+              {
+                "tex": "W = (70)(0.62)",
+                "note": "Use the moon's g."
+              },
+              {
+                "tex": "W = 43\\,\\mathrm{N}",
+                "note": "Downwards, about 43 N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the kilogram reading the Earth scale would show, and explain the mistake.",
+            "steps": [
+              {
+                "tex": "\\text{reading} = \\dfrac{W}{9.81}",
+                "note": "The scale divides the force by 9.81 and calls the answer a mass."
+              },
+              {
+                "tex": "\\text{reading} = \\dfrac{43.4}{9.81}",
+                "note": "Use 43.4 N, not the rounded 43 N."
+              },
+              {
+                "tex": "m_{\\text{reading}} = 4.4\\,\\mathrm{kg}",
+                "note": "It reads 4.4 kg. The real mass is still 70 kg."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They use the whole length instead of the extra length.",
         "fix": "Use only the extra bit when the equation says extension."

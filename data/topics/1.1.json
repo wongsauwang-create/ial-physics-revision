@@ -38,6 +38,388 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A cyclist starts from rest on a straight level path and accelerates at a constant 1.2 m s⁻² for 5.0 s. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity after 5.0 s.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "u, a and t are known. This equation leaves out the displacement."
+              },
+              {
+                "tex": "v = 0 + (1.2)(5.0)",
+                "note": "From rest means u = 0. Forwards is positive."
+              },
+              {
+                "tex": "v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. Two significant figures match 1.2 and 5.0."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement during the 5.0 s.",
+            "steps": [
+              {
+                "tex": "s = ut + \\tfrac{1}{2}at^{2}",
+                "note": "The final velocity is not needed. u, a and t are already known."
+              },
+              {
+                "tex": "s = 0 + \\tfrac{1}{2}(1.2)(5.0)^{2}",
+                "note": "Square the time before multiplying. The ut term is zero."
+              },
+              {
+                "tex": "s = 15\\,\\mathrm{m}",
+                "note": "Forwards, along the positive direction."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A train on a straight track slows from 20 m s⁻¹ to 8.0 m s⁻¹ in 6.0 s. The acceleration is constant. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v - u}{t}",
+                "note": "Constant acceleration, and both velocities and the time are known."
+              },
+              {
+                "tex": "a = \\dfrac{8.0 - 20}{6.0}",
+                "note": "Forwards is positive, so both velocities are positive."
+              },
+              {
+                "tex": "a = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The negative sign means the forwards velocity is decreasing. The train is still moving forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement during the 6.0 s.",
+            "steps": [
+              {
+                "tex": "s = \\dfrac{(u + v)t}{2}",
+                "note": "This is the average velocity multiplied by the time. Acceleration is not required."
+              },
+              {
+                "tex": "s = \\dfrac{(20 + 8.0)(6.0)}{2}",
+                "note": "The train does not reverse, so the displacement is forwards."
+              },
+              {
+                "tex": "s = 84\\,\\mathrm{m}",
+                "note": "Forwards. Displacement keeps the positive direction."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A ball is thrown vertically upwards at 7.0 m s⁻¹ and is caught again at the same height. Take upwards as positive, use g = 9.81 m s⁻², and ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Show that the greatest height above the hand is 2.5 m.",
+            "steps": [
+              {
+                "tex": "v^{2} = u^{2} + 2as",
+                "note": "At the top, v = 0. The time is not given, so the equation without t is the one to use."
+              },
+              {
+                "tex": "0 = (7.0)^{2} + 2(-9.81)s",
+                "note": "Upwards is positive, so the acceleration is −9.81 m s⁻²."
+              },
+              {
+                "tex": "s = \\dfrac{(7.0)^{2}}{2 \\times 9.81} = 2.497\\,\\mathrm{m}",
+                "note": "Divide by the coefficient of s. Keep the extra figures."
+              },
+              {
+                "tex": "s = 2.5\\,\\mathrm{m}",
+                "note": "Upwards. To 2 s.f. this is 2.5 m, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the velocity as the ball returns to the hand.",
+            "steps": [
+              {
+                "tex": "s = 0",
+                "note": "The displacement from the hand back to the hand is zero."
+              },
+              {
+                "tex": "v^{2} = u^{2} + 2a(0) = u^{2}",
+                "note": "The two roots are +u and −u. The ball is on the way down, so the velocity is negative."
+              },
+              {
+                "tex": "v = -7.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards. The negative sign is the direction, not a smaller speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A skateboarder moves along a straight level path. The initial velocity is 4.0 m s⁻¹ forwards, the acceleration is a constant 0.50 m s⁻² forwards, and the displacement is 20 m forwards. The time is not known. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the final velocity.",
+            "steps": [
+              {
+                "tex": "v^{2} = u^{2} + 2as",
+                "note": "Time is neither given nor asked, so choose the equation that leaves t out."
+              },
+              {
+                "tex": "v^{2} = (4.0)^{2} + 2(0.50)(20)",
+                "note": "Forwards is positive for u, a and s, so v is the positive root."
+              },
+              {
+                "tex": "v^{2} = 36",
+                "note": "16 + 20 = 36. Take the positive square root."
+              },
+              {
+                "tex": "v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. The negative root would be a velocity in the opposite direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State why v = u + at is not the first equation to choose.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "This equation needs the time."
+              },
+              {
+                "tex": "\\text{t is not given and not asked}",
+                "note": "An equation that needs an unknown you do not want is a longer route."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A van starts from rest on a straight road and accelerates at 2.0 m s⁻² for 4.0 s. It then brakes at a constant 1.0 m s⁻² until it stops. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity at the end of the acceleration.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "Only the first stage has a = +2.0 m s⁻². Do not include the braking."
+              },
+              {
+                "tex": "v = 0 + (2.0)(4.0)",
+                "note": "The van starts from rest."
+              },
+              {
+                "tex": "v = 8.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. This becomes u for the braking stage."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 4,
+            "ask": "Calculate the total displacement from the start until the van stops.",
+            "steps": [
+              {
+                "tex": "s_{1} = \\tfrac{1}{2}(2.0)(4.0)^{2}",
+                "note": "One equation of motion cannot cover both stages, because a changes."
+              },
+              {
+                "tex": "s_{1} = 16\\,\\mathrm{m}",
+                "note": "Displacement while accelerating, forwards."
+              },
+              {
+                "tex": "0 = (8.0)^{2} + 2(-1.0)s_{2}",
+                "note": "Braking: u = 8.0 m s⁻¹, v = 0, a = −1.0 m s⁻²."
+              },
+              {
+                "tex": "s = 48\\,\\mathrm{m}",
+                "note": "Forwards. Braking displacement is 32 m, and 16 + 32 gives the total."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A boat speeds up from 3.0 m s⁻¹ to 9.0 m s⁻¹ over a displacement of 48 m in a straight line. The acceleration is constant. The time was not measured. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Determine the time taken.",
+            "steps": [
+              {
+                "tex": "s = \\dfrac{(u + v)t}{2}",
+                "note": "u, v and s are known. This equation leaves out a, which is not needed yet."
+              },
+              {
+                "tex": "t = \\dfrac{2s}{u + v} = \\dfrac{2(48)}{3.0 + 9.0}",
+                "note": "Rearrange before substituting."
+              },
+              {
+                "tex": "t = 8.0\\,\\mathrm{s}",
+                "note": "The average velocity is 6.0 m s⁻¹, and 48 m at that average takes 8.0 s."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v - u}{t}",
+                "note": "The time from (a) can now be used. Keep it as 8.0 s, which is exact here."
+              },
+              {
+                "tex": "a = \\dfrac{9.0 - 3.0}{8.0}",
+                "note": "Forwards is positive."
+              },
+              {
+                "tex": "a = 0.75\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A sprinter accelerates at 3.0 m s⁻² from rest for 2.0 s on a straight track, then runs at that constant velocity for 4.0 s. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity after 2.0 s.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "This applies only to the first 2.0 s, while a = 3.0 m s⁻²."
+              },
+              {
+                "tex": "v = 0 + (3.0)(2.0)",
+                "note": "The sprinter starts from rest."
+              },
+              {
+                "tex": "v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. This velocity is then constant for the next 4.0 s."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Explain why s = ut + ½at² with a = 3.0 m s⁻² must not be used for the next 4.0 s, and calculate the displacement in those 4.0 s.",
+            "steps": [
+              {
+                "tex": "a = 0\\ \\text{for the next 4.0 s}",
+                "note": "The acceleration has changed. The equations apply only while a is constant, so this stage needs its own equation."
+              },
+              {
+                "tex": "s = vt = (6.0)(4.0)",
+                "note": "With a = 0 the displacement is velocity times time."
+              },
+              {
+                "tex": "s = 24\\,\\mathrm{m}",
+                "note": "Forwards. Keeping a = 3.0 m s⁻² by mistake gives 48 m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A parcel is released from rest and falls 1.80 m. Take downwards as positive, use g = 9.81 m s⁻², and ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the time of fall.",
+            "steps": [
+              {
+                "tex": "s = ut + \\tfrac{1}{2}at^{2}",
+                "note": "Released from rest, so u = 0 and a = g."
+              },
+              {
+                "tex": "1.80 = \\tfrac{1}{2}(9.81)t^{2}",
+                "note": "Downwards is positive, so g is positive."
+              },
+              {
+                "tex": "t = \\sqrt{\\dfrac{2 \\times 1.80}{9.81}} = 0.6058\\,\\mathrm{s}",
+                "note": "Keep 0.6058 s. The answer is rounded only at the end."
+              },
+              {
+                "tex": "t = 0.61\\,\\mathrm{s}",
+                "note": "Two significant figures match 1.80 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the speed as the parcel lands.",
+            "steps": [
+              {
+                "tex": "v^{2} = u^{2} + 2as",
+                "note": "The landing speed should come from s, not from the rounded time."
+              },
+              {
+                "tex": "v^{2} = 0 + 2(9.81)(1.80)",
+                "note": "u = 0 and downwards is positive."
+              },
+              {
+                "tex": "v = 5.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards. Using t = 0.61 s in v = gt gives 6.0 m s⁻¹, which is not this result."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Uses v = u + at for a whole journey in which the car accelerates and then brakes.",
         "fix": "The acceleration is not constant for the whole journey. Do the speeding-up part and the braking part separately."
       },
@@ -96,6 +478,388 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A cyclist starts still on a straight flat path. The acceleration stays 1.2 m s⁻² for 5.0 s. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity after 5.0 s, and state the direction.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "You know the start speed, the acceleration and the time."
+              },
+              {
+                "tex": "v = 0 + (1.2)(5.0)",
+                "note": "The cyclist starts still, so the start speed is 0."
+              },
+              {
+                "tex": "v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. That is the direction called positive."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement during the 5.0 s.",
+            "steps": [
+              {
+                "tex": "s = ut + \\tfrac{1}{2}at^{2}",
+                "note": "This equation uses the start speed, the acceleration and the time."
+              },
+              {
+                "tex": "s = 0 + \\tfrac{1}{2}(1.2)(5.0)^{2}",
+                "note": "The cyclist starts still, so only the half a t squared term is left."
+              },
+              {
+                "tex": "s = 15\\,\\mathrm{m}",
+                "note": "Forwards. The cyclist ends 15 m ahead of the start."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A train on a straight track slows from 20 m s⁻¹ to 8.0 m s⁻¹ in 6.0 s. The acceleration stays constant. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration, and say what the sign means.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v - u}{t}",
+                "note": "Subtract the start speed from the end speed, then divide by the time."
+              },
+              {
+                "tex": "a = \\dfrac{8.0 - 20}{6.0}",
+                "note": "Both speeds are forwards, so both velocities are positive numbers."
+              },
+              {
+                "tex": "a = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Negative means the train is still going forwards, but more slowly each second."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement during the 6.0 s.",
+            "steps": [
+              {
+                "tex": "s = \\dfrac{(u + v)t}{2}",
+                "note": "Average of the two velocities, multiplied by the time."
+              },
+              {
+                "tex": "s = \\dfrac{(20 + 8.0)(6.0)}{2}",
+                "note": "Add the speeds first, then multiply by 6.0 and divide by 2."
+              },
+              {
+                "tex": "s = 84\\,\\mathrm{m}",
+                "note": "Forwards. The train is still ahead of where this 6.0 s began."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A ball is thrown straight up at 7.0 m s⁻¹ and comes back to the same hand. Up is positive. Use g = 9.81 m s⁻². Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Show that the greatest height above the hand is 2.5 m.",
+            "steps": [
+              {
+                "tex": "v^{2} = u^{2} + 2as",
+                "note": "At the top the velocity is 0. This equation does not need the time."
+              },
+              {
+                "tex": "0 = (7.0)^{2} + 2(-9.81)s",
+                "note": "Up is positive, so gravity is negative."
+              },
+              {
+                "tex": "s = \\dfrac{(7.0)^{2}}{2 \\times 9.81} = 2.497\\,\\mathrm{m}",
+                "note": "49 divided by 19.62 gives this height before rounding."
+              },
+              {
+                "tex": "s = 2.5\\,\\mathrm{m}",
+                "note": "Upwards. Rounded to 2 s.f., the height is 2.5 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the velocity when the ball gets back to the hand.",
+            "steps": [
+              {
+                "tex": "s = 0",
+                "note": "It is caught at the same place, so the change of position is zero."
+              },
+              {
+                "tex": "v^{2} = u^{2} + 2a(0) = u^{2}",
+                "note": "The speed matches the throw. The ball is coming down, so the sign is negative."
+              },
+              {
+                "tex": "v = -7.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards, at the same speed as the throw."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A skateboarder goes along a straight flat path. The start velocity is 4.0 m s⁻¹ forwards, the acceleration is a steady 0.50 m s⁻² forwards, and the displacement is 20 m forwards. Nobody timed it. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the final velocity.",
+            "steps": [
+              {
+                "tex": "v^{2} = u^{2} + 2as",
+                "note": "The time is missing, so use the equation that has no time in it."
+              },
+              {
+                "tex": "v^{2} = (4.0)^{2} + 2(0.50)(20)",
+                "note": "All three quantities point forwards, so the final velocity is forwards."
+              },
+              {
+                "tex": "v^{2} = 36",
+                "note": "4 squared is 16, and 2 times 0.50 times 20 is 20. Together that is 36."
+              },
+              {
+                "tex": "v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. Do not take the negative square root."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State why v = u + at is not the first equation to use.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "This equation has the time in it."
+              },
+              {
+                "tex": "\\text{t is not given and not asked}",
+                "note": "The question never gives the time and does not ask for it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A van starts still on a straight road. It speeds up at 2.0 m s⁻² for 4.0 s, then brakes at a steady 1.0 m s⁻² until it stops. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity just before the brakes come on.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "Use only the speeding-up part. The braking is a different acceleration."
+              },
+              {
+                "tex": "v = 0 + (2.0)(4.0)",
+                "note": "The van starts still, so u = 0."
+              },
+              {
+                "tex": "v = 8.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. This is the start speed for the braking."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 4,
+            "ask": "Calculate the total displacement from the start until the van stops.",
+            "steps": [
+              {
+                "tex": "s_{1} = \\tfrac{1}{2}(2.0)(4.0)^{2}",
+                "note": "The acceleration changes, so do the two parts separately."
+              },
+              {
+                "tex": "s_{1} = 16\\,\\mathrm{m}",
+                "note": "This is how far it goes while speeding up."
+              },
+              {
+                "tex": "0 = (8.0)^{2} + 2(-1.0)s_{2}",
+                "note": "While braking, the start speed is 8.0, the end speed is 0, and the acceleration is negative."
+              },
+              {
+                "tex": "s = 48\\,\\mathrm{m}",
+                "note": "Forwards. The braking part is 32 m. Add it to 16 m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A boat speeds up from 3.0 m s⁻¹ to 9.0 m s⁻¹ in a straight line. The displacement is 48 m forwards. The acceleration stays constant, and the time was not measured. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Determine the time taken.",
+            "steps": [
+              {
+                "tex": "s = \\dfrac{(u + v)t}{2}",
+                "note": "You know both speeds and the displacement. This equation can be rearranged for time."
+              },
+              {
+                "tex": "t = \\dfrac{2s}{u + v} = \\dfrac{2(48)}{3.0 + 9.0}",
+                "note": "Move the time to the left before putting the numbers in."
+              },
+              {
+                "tex": "t = 8.0\\,\\mathrm{s}",
+                "note": "The average speed is 6.0 m s⁻¹. 48 divided by 6.0 is 8.0 s."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{v - u}{t}",
+                "note": "Now the time is known, so the change of velocity divided by time gives the acceleration."
+              },
+              {
+                "tex": "a = \\dfrac{9.0 - 3.0}{8.0}",
+                "note": "The boat gets faster forwards, so the acceleration is positive."
+              },
+              {
+                "tex": "a = 0.75\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards, the way the boat is speeding up."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A sprinter starts still and accelerates at 3.0 m s⁻² for 2.0 s on a straight track. For the next 4.0 s the velocity stays constant. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity after 2.0 s.",
+            "steps": [
+              {
+                "tex": "v = u + at",
+                "note": "Use this only for the first 2.0 s, while the sprinter is still speeding up."
+              },
+              {
+                "tex": "v = 0 + (3.0)(2.0)",
+                "note": "The start speed is 0."
+              },
+              {
+                "tex": "v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards. After this, the speed does not change."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Explain why a = 3.0 m s⁻² must not be used for the next 4.0 s, and calculate the displacement in those 4.0 s.",
+            "steps": [
+              {
+                "tex": "a = 0\\ \\text{for the next 4.0 s}",
+                "note": "The sprinter is no longer speeding up. The old acceleration does not belong in this part."
+              },
+              {
+                "tex": "s = vt = (6.0)(4.0)",
+                "note": "Steady speed times time gives the displacement."
+              },
+              {
+                "tex": "s = 24\\,\\mathrm{m}",
+                "note": "Forwards. If you wrongly keep the old acceleration, you get 48 m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A parcel is let go from rest and falls 1.80 m. Down is positive. Use g = 9.81 m s⁻². Ignore air resistance."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the time the parcel takes to fall.",
+            "steps": [
+              {
+                "tex": "s = ut + \\tfrac{1}{2}at^{2}",
+                "note": "It starts still, so the distance is half g t squared."
+              },
+              {
+                "tex": "1.80 = \\tfrac{1}{2}(9.81)t^{2}",
+                "note": "Down is positive, so g is positive."
+              },
+              {
+                "tex": "t = \\sqrt{\\dfrac{2 \\times 1.80}{9.81}} = 0.6058\\,\\mathrm{s}",
+                "note": "Work out the square root before you round."
+              },
+              {
+                "tex": "t = 0.61\\,\\mathrm{s}",
+                "note": "Round to 0.61 s at the end, not before the square root."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the speed as the parcel lands. Do not use the rounded time.",
+            "steps": [
+              {
+                "tex": "v^{2} = u^{2} + 2as",
+                "note": "Use the 1.80 m drop. Do not feed the rounded time back in."
+              },
+              {
+                "tex": "v^{2} = 0 + 2(9.81)(1.80)",
+                "note": "The start speed is 0."
+              },
+              {
+                "tex": "v = 5.9\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Downwards. The rounded time would give 6.0 m s⁻¹, so it is not used."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They use one equation for a ride that speeds up and then slows down.",
         "fix": "The speeding-up has to stay the same. Cut the ride into two pieces."

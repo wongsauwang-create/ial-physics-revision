@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A bag of mass 2.5 kg is lifted from the floor onto a shelf 1.6 m higher. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gain in gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h = (2.5)(9.81)(1.6)",
+                "note": "Δh is the change in height, 1.6 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 39\\,\\mathrm{J}",
+                "note": "39 J gained, to 2 significant figures."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the change if the bag is then moved 3.0 m sideways at the same height.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 0",
+                "note": "Sideways movement at one height does not change the gravitational store."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 0\\,\\mathrm{J}",
+                "note": "The gravitational potential energy does not change."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A child of mass 40 kg slides down a slope. The vertical drop is 2.5 m. The distance along the slope is 6.0 m. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h = (40)(9.81)(2.5)",
+                "note": "Use the vertical drop, with a negative change for a descent."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -980\\,\\mathrm{J}",
+                "note": "A loss of 9.8 × 10² J. The negative sign means the store decreases."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the 6.0 m is not used in mgΔh.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 2.5\\,\\mathrm{m}",
+                "note": "Δh is the vertical change in height."
+              },
+              {
+                "tex": "\\text{6.0 m is the path length}",
+                "note": "The distance along the slope is not the height change."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A book of mass 0.80 kg falls from 1.2 m above a desk to 0.30 m above the same desk. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the change in height.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 1.2 - 0.30",
+                "note": "Both heights are measured from the desk, so their difference is the fall."
+              },
+              {
+                "tex": "\\Delta h = 0.90\\,\\mathrm{m}",
+                "note": "0.90 m downwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (0.80)(9.81)(0.90)",
+                "note": "Use the change in height, not 1.2 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -7.1\\,\\mathrm{J}",
+                "note": "A loss of 7.1 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A mass of 5.0 kg is raised vertically. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that a rise of 2.0 m increases the gravitational potential energy by 98 J.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (5.0)(9.81)(2.0)",
+                "note": "Δh is 2.0 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 98\\,\\mathrm{J}",
+                "note": "98 J to 2 significant figures, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the further gain if it is raised by another 1.0 m.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (5.0)(9.81)(1.0)",
+                "note": "Only the extra height is used. The first 2.0 m is not added again."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 49\\,\\mathrm{J}",
+                "note": "49 J more."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An object gains 150 J of gravitational potential energy when it is lifted through a vertical height of 3.0 m. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{\\Delta E_{\\mathrm{grav}}}{g\\Delta h} = \\dfrac{150}{(9.81)(3.0)}",
+                "note": "Rearrange mgΔh."
+              },
+              {
+                "tex": "m = 5.10\\,\\mathrm{kg}",
+                "note": "5.10 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State whether the path was vertical or slanted.",
+            "steps": [
+              {
+                "tex": "\\text{the path cannot be told from } mg\\Delta h",
+                "note": "Only the vertical change enters the equation."
+              },
+              {
+                "tex": "\\Delta h = 3.0\\,\\mathrm{m}",
+                "note": "A vertical lift and a slope with the same vertical rise store the same gravitational energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A climber of mass 60 kg descends 8.0 m vertically. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the change in gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -(60)(9.81)(8.0)",
+                "note": "A descent makes Δh negative if upwards is the positive height change."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -4.7 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "A loss of 4.7 × 10³ J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which store loses energy.",
+            "steps": [
+              {
+                "tex": "\\text{the gravitational store}",
+                "note": "The climber is lower, so that store has decreased."
+              },
+              {
+                "tex": "\\text{energy is transferred elsewhere}",
+                "note": "It may become kinetic energy or be transferred to the thermal store by friction. It is not destroyed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A bird of mass 0.25 kg flies from a branch 4.0 m above the ground to a branch 9.0 m above the ground. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gain in gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 9.0 - 4.0 = 5.0\\,\\mathrm{m}",
+                "note": "Use the change in height."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 12.3\\,\\mathrm{J}",
+                "note": "12.3 J gained."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the horizontal distance flown does not change the answer.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 5.0\\,\\mathrm{m}",
+                "note": "mgΔh uses only the vertical change."
+              },
+              {
+                "tex": "\\text{horizontal displacement does not change the store}",
+                "note": "In this model the gravitational store depends on height, not on the horizontal position."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses the height above the sea, 120 m, for a book of mass 1.0 kg that is lifted 0.50 m from a desk. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct gain in gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 0.50\\,\\mathrm{m}",
+                "note": "The equation uses the change in height, not the height of the room above the sea."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 4.9\\,\\mathrm{J}",
+                "note": "4.9 J gained."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the mistake and state the incorrect value.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wrong}} = 1.2 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "1.2 × 10³ J. That uses 120 m, which the book did not climb."
+              },
+              {
+                "tex": "\\text{sea level is not the zero for this change}",
+                "note": "Any fixed zero gives the same Δh. The change is 0.50 m."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A bag of mass 2.5 kg is lifted from the floor onto a shelf 1.6 m higher. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gain in gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h = (2.5)(9.81)(1.6)",
+                "note": "The height change is 1.6 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 39\\,\\mathrm{J}",
+                "note": "39 J gained."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the change if the bag is then moved 3.0 m sideways at the same height.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 0",
+                "note": "Moving sideways at one height does not change the height."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 0\\,\\mathrm{J}",
+                "note": "The gravitational energy does not change."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A child of mass 40 kg slides down a slope. The vertical drop is 2.5 m. The distance along the slope is 6.0 m. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h = (40)(9.81)(2.5)",
+                "note": "Use the vertical drop."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -980\\,\\mathrm{J}",
+                "note": "A loss of about 980 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the 6.0 m is not used.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 2.5\\,\\mathrm{m}",
+                "note": "Δh is the change in height, straight up or down."
+              },
+              {
+                "tex": "\\text{6.0 m is the path length}",
+                "note": "6.0 m is how far the child slid, not how far the height changed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A book of mass 0.80 kg falls from 1.2 m above a desk to 0.30 m above the same desk. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the change in height.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 1.2 - 0.30",
+                "note": "Both heights are from the desk, so subtract them."
+              },
+              {
+                "tex": "\\Delta h = 0.90\\,\\mathrm{m}",
+                "note": "0.90 m downwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (0.80)(9.81)(0.90)",
+                "note": "Use 0.90 m, not 1.2 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -7.1\\,\\mathrm{J}",
+                "note": "A loss of 7.1 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A mass of 5.0 kg is raised straight up. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that a rise of 2.0 m increases the gravitational energy by 98 J.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (5.0)(9.81)(2.0)",
+                "note": "The height change is 2.0 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 98\\,\\mathrm{J}",
+                "note": "98 J to 2 significant figures, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the further gain if it is raised by another 1.0 m.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (5.0)(9.81)(1.0)",
+                "note": "Use only the extra 1.0 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 49\\,\\mathrm{J}",
+                "note": "49 J more."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An object gains 150 J of gravitational energy when it is lifted through a vertical height of 3.0 m. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass.",
+            "steps": [
+              {
+                "tex": "m = \\dfrac{\\Delta E_{\\mathrm{grav}}}{g\\Delta h} = \\dfrac{150}{(9.81)(3.0)}",
+                "note": "Divide the energy by g times the height change."
+              },
+              {
+                "tex": "m = 5.10\\,\\mathrm{kg}",
+                "note": "5.10 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State whether the path was straight up or on a slope.",
+            "steps": [
+              {
+                "tex": "\\text{the path cannot be told from } mg\\Delta h",
+                "note": "Only the change in height is in the equation."
+              },
+              {
+                "tex": "\\Delta h = 3.0\\,\\mathrm{m}",
+                "note": "A straight lift and a slope with the same rise store the same gravitational energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A climber of mass 60 kg goes down 8.0 m vertically. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the change in gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -(60)(9.81)(8.0)",
+                "note": "Going down decreases the gravitational store."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -4.7 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "A loss of about 4700 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which store loses energy.",
+            "steps": [
+              {
+                "tex": "\\text{the gravitational store}",
+                "note": "The climber is lower, so that store has gone down."
+              },
+              {
+                "tex": "\\text{energy is transferred elsewhere}",
+                "note": "It may become movement energy or heating. It is not destroyed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A bird of mass 0.25 kg flies from a branch 4.0 m above the ground to a branch 9.0 m above the ground. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gain in gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 9.0 - 4.0 = 5.0\\,\\mathrm{m}",
+                "note": "Use the change in height."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 12.3\\,\\mathrm{J}",
+                "note": "12.3 J gained."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the sideways distance flown does not change the answer.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 5.0\\,\\mathrm{m}",
+                "note": "The equation uses only the change in height."
+              },
+              {
+                "tex": "\\text{horizontal displacement does not change the store}",
+                "note": "Moving sideways does not change this energy store."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student uses the height above the sea, 120 m, for a book of mass 1.0 kg that is lifted 0.50 m from a desk. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct gain in gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta h = 0.50\\,\\mathrm{m}",
+                "note": "Use how much the height changed, 0.50 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 4.9\\,\\mathrm{J}",
+                "note": "4.9 J gained."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the mistake and state the incorrect value.",
+            "steps": [
+              {
+                "tex": "E_{\\text{wrong}} = 1.2 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "About 1200 J. That uses 120 m, which the book did not climb."
+              },
+              {
+                "tex": "\\text{sea level is not the zero for this change}",
+                "note": "The starting height cancels. Only the 0.50 m rise matters."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

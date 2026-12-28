@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A metal block has mass 0.540 kg and volume 2.00 × 10⁻⁴ m³. Water has density 1.00 × 10³ kg m⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the density of the block.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{m}{V} = \\dfrac{0.540}{2.00 \\times 10^{-4}}",
+                "note": "Mass in kilograms and volume in metres cubed give kg m⁻³."
+              },
+              {
+                "tex": "\\rho = 2.70 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "2.70 × 10³ kg m⁻³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State whether a solid block of this density sinks in the water.",
+            "steps": [
+              {
+                "tex": "2.70 \\times 10^{3} > 1.00 \\times 10^{3}",
+                "note": "The block is denser than the water."
+              },
+              {
+                "tex": "\\text{it sinks}",
+                "note": "A solid object sinks if its density is greater than the density of the liquid, with no trapped air."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A sample of one liquid has density 800 kg m⁻³. The density does not depend on the volume poured out."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass of 2.5 × 10⁻³ m³ of the liquid.",
+            "steps": [
+              {
+                "tex": "m = \\rho V = (800)(2.5 \\times 10^{-3})",
+                "note": "Density is mass per unit volume."
+              },
+              {
+                "tex": "m = 2.0\\,\\mathrm{kg}",
+                "note": "2.0 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the mass of twice that volume of the same liquid.",
+            "steps": [
+              {
+                "tex": "\\rho\\ \\text{is unchanged}",
+                "note": "Density does not depend on how much of the same liquid is poured."
+              },
+              {
+                "tex": "m = 4.0\\,\\mathrm{kg}",
+                "note": "Twice the volume has twice the mass."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A cube of side 4.0 cm has mass 0.192 kg."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the volume in m³.",
+            "steps": [
+              {
+                "tex": "4.0\\,\\mathrm{cm} = 0.040\\,\\mathrm{m}",
+                "note": "Convert the side before cubing it, or convert the volume afterwards with 10⁶ cm³ in 1 m³."
+              },
+              {
+                "tex": "V = 6.4 \\times 10^{-5}\\,\\mathrm{m^{3}}",
+                "note": "6.4 × 10⁻⁵ m³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the density.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{0.192}{6.4 \\times 10^{-5}}",
+                "note": "Use the volume in cubic metres."
+              },
+              {
+                "tex": "\\rho = 3.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "3.0 × 10³ kg m⁻³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student measures a mass of 250 g and a volume of 50 cm³, divides 250 by 50, and writes the density as 5 kg m⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the density in kg m⁻³.",
+            "steps": [
+              {
+                "tex": "m = 0.250\\,\\mathrm{kg},\\ V = 50 \\times 10^{-6}\\,\\mathrm{m}^{3}",
+                "note": "1 cm³ = 10⁻⁶ m³, so 50 cm³ = 5.0 × 10⁻⁵ m³."
+              },
+              {
+                "tex": "\\rho = 5.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "5.0 × 10³ kg m⁻³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the mistake in the student's unit.",
+            "steps": [
+              {
+                "tex": "5\\,\\mathrm{g\\,cm^{-3}} = 5.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "The bare number 5 is the density in g cm⁻³, not in kg m⁻³."
+              },
+              {
+                "tex": "5 \\neq 5\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "The SI density is a thousand times larger than the number the student wrote with the wrong unit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "The metal in a boat has density 7.8 × 10³ kg m⁻³. The boat's total mass, including the air space inside, is 40 kg. The volume of the outside shape is 0.20 m³. Water has density 1.0 × 10³ kg m⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the average density of the whole boat.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{40}{0.20}",
+                "note": "Use the total mass and the outside volume, so the air is included."
+              },
+              {
+                "tex": "\\rho = 200\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "2.0 × 10² kg m⁻³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the boat can float although the metal is denser than water.",
+            "steps": [
+              {
+                "tex": "2.0 \\times 10^{2} < 1.0 \\times 10^{3}",
+                "note": "The average density, including the air, is less than the density of water."
+              },
+              {
+                "tex": "\\text{floating depends on the average density}",
+                "note": "The metal itself is denser than water, but the hollow shape is not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An irregular stone has mass 0.085 kg. It displaces 32 cm³ of water in a measuring cylinder."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the volume of the stone in m³.",
+            "steps": [
+              {
+                "tex": "32\\,\\mathrm{cm}^{3} = 32 \\times 10^{-6}\\,\\mathrm{m}^{3}",
+                "note": "The displaced volume is the volume of the stone."
+              },
+              {
+                "tex": "V = 3.2 \\times 10^{-5}\\,\\mathrm{m^{3}}",
+                "note": "3.2 × 10⁻⁵ m³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the density.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{0.085}{3.2 \\times 10^{-5}}",
+                "note": "Use SI units."
+              },
+              {
+                "tex": "\\rho = 2.7 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "2.7 × 10³ kg m⁻³ to 2 significant figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The density of an alcohol is 0.79 g cm⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the density is 7.9 × 10² kg m⁻³.",
+            "steps": [
+              {
+                "tex": "0.79\\,\\mathrm{g\\,cm^{-3}} = 0.79 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "1 g cm⁻³ = 1000 kg m⁻³."
+              },
+              {
+                "tex": "\\rho = 790\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "7.9 × 10² kg m⁻³, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the volume of 1.6 kg of this alcohol.",
+            "steps": [
+              {
+                "tex": "V = \\dfrac{m}{\\rho} = \\dfrac{1.6}{790}",
+                "note": "Use the SI density."
+              },
+              {
+                "tex": "V = 2.0 \\times 10^{-3}\\,\\mathrm{m^{3}}",
+                "note": "2.0 × 10⁻³ m³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A mass of 0.20 kg of a liquid of density 800 kg m⁻³ is mixed with 0.30 kg of a liquid of density 1200 kg m⁻³. The volumes add."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the volume of each liquid.",
+            "steps": [
+              {
+                "tex": "V_1 = 2.5 \\times 10^{-4}\\,\\mathrm{m^{3}}",
+                "note": "0.20/800 = 2.5 × 10⁻⁴ m³."
+              },
+              {
+                "tex": "V_2 = 2.5 \\times 10^{-4}\\,\\mathrm{m^{3}}",
+                "note": "0.30/1200 = 2.5 × 10⁻⁴ m³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the density of the mixture.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{0.50}{5.0 \\times 10^{-4}}",
+                "note": "Total mass over total volume."
+              },
+              {
+                "tex": "\\rho = 1.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "1.0 × 10³ kg m⁻³."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A metal block has mass 0.540 kg and volume 2.00 × 10⁻⁴ m³. Water has density 1.00 × 10³ kg m⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the density of the block.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{m}{V} = \\dfrac{0.540}{2.00 \\times 10^{-4}}",
+                "note": "Kilograms and cubic metres give the SI density."
+              },
+              {
+                "tex": "\\rho = 2.70 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "2.70 × 10³ kg m⁻³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State whether a solid block of this density sinks in the water.",
+            "steps": [
+              {
+                "tex": "2.70 \\times 10^{3} > 1.00 \\times 10^{3}",
+                "note": "The block is denser than the water."
+              },
+              {
+                "tex": "\\text{it sinks}",
+                "note": "It sinks, if it is solid and no air is trapped."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A sample of one liquid has density 800 kg m⁻³. The density does not depend on the volume poured out."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the mass of 2.5 × 10⁻³ m³ of the liquid.",
+            "steps": [
+              {
+                "tex": "m = \\rho V = (800)(2.5 \\times 10^{-3})",
+                "note": "Density is mass for each unit of volume."
+              },
+              {
+                "tex": "m = 2.0\\,\\mathrm{kg}",
+                "note": "2.0 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the mass of twice that volume of the same liquid.",
+            "steps": [
+              {
+                "tex": "\\rho\\ \\text{is unchanged}",
+                "note": "The density stays the same however much you pour."
+              },
+              {
+                "tex": "m = 4.0\\,\\mathrm{kg}",
+                "note": "Twice the volume has twice the mass."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A cube of side 4.0 cm has mass 0.192 kg."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the volume in m³.",
+            "steps": [
+              {
+                "tex": "4.0\\,\\mathrm{cm} = 0.040\\,\\mathrm{m}",
+                "note": "Change centimetres to metres before you cube the side."
+              },
+              {
+                "tex": "V = 6.4 \\times 10^{-5}\\,\\mathrm{m^{3}}",
+                "note": "6.4 × 10⁻⁵ m³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the density.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{0.192}{6.4 \\times 10^{-5}}",
+                "note": "Use the volume in cubic metres."
+              },
+              {
+                "tex": "\\rho = 3.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "3.0 × 10³ kg m⁻³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A student measures a mass of 250 g and a volume of 50 cm³, divides 250 by 50, and writes the density as 5 kg m⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the density in kg m⁻³.",
+            "steps": [
+              {
+                "tex": "m = 0.250\\,\\mathrm{kg},\\ V = 50 \\times 10^{-6}\\,\\mathrm{m}^{3}",
+                "note": "50 cubic centimetres is 5.0 × 10⁻⁵ cubic metres."
+              },
+              {
+                "tex": "\\rho = 5.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "5.0 × 10³ kg m⁻³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the mistake in the student's unit.",
+            "steps": [
+              {
+                "tex": "5\\,\\mathrm{g\\,cm^{-3}} = 5.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "The number 5 is grams per cubic centimetre, not kilograms per cubic metre."
+              },
+              {
+                "tex": "5 \\neq 5\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "The SI density is much larger than 5."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "The metal in a boat has density 7.8 × 10³ kg m⁻³. The boat's total mass, including the air inside, is 40 kg. The volume of the outside shape is 0.20 m³. Water has density 1.0 × 10³ kg m⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the average density of the whole boat.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{40}{0.20}",
+                "note": "Use the total mass and the outside volume, so the air is included."
+              },
+              {
+                "tex": "\\rho = 200\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "200 kg m⁻³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the boat can float although the metal is denser than water.",
+            "steps": [
+              {
+                "tex": "2.0 \\times 10^{2} < 1.0 \\times 10^{3}",
+                "note": "The average density, including the air, is less than the density of water."
+              },
+              {
+                "tex": "\\text{floating depends on the average density}",
+                "note": "The metal is denser than water, but the hollow boat is not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An irregular stone has mass 0.085 kg. It pushes aside 32 cm³ of water in a measuring cylinder."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the volume of the stone in m³.",
+            "steps": [
+              {
+                "tex": "32\\,\\mathrm{cm}^{3} = 32 \\times 10^{-6}\\,\\mathrm{m}^{3}",
+                "note": "The volume pushed aside is the volume of the stone."
+              },
+              {
+                "tex": "V = 3.2 \\times 10^{-5}\\,\\mathrm{m^{3}}",
+                "note": "3.2 × 10⁻⁵ m³."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the density.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{0.085}{3.2 \\times 10^{-5}}",
+                "note": "Use kilograms and cubic metres."
+              },
+              {
+                "tex": "\\rho = 2.7 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "2.7 × 10³ kg m⁻³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The density of an alcohol is 0.79 g cm⁻³."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the density is 7.9 × 10² kg m⁻³.",
+            "steps": [
+              {
+                "tex": "0.79\\,\\mathrm{g\\,cm^{-3}} = 0.79 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "1 gram per cubic centimetre equals 1000 kilograms per cubic metre."
+              },
+              {
+                "tex": "\\rho = 790\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "7.9 × 10² kg m⁻³, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the volume of 1.6 kg of this alcohol.",
+            "steps": [
+              {
+                "tex": "V = \\dfrac{m}{\\rho} = \\dfrac{1.6}{790}",
+                "note": "Use the SI density."
+              },
+              {
+                "tex": "V = 2.0 \\times 10^{-3}\\,\\mathrm{m^{3}}",
+                "note": "2.0 × 10⁻³ m³."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A mass of 0.20 kg of a liquid of density 800 kg m⁻³ is mixed with 0.30 kg of a liquid of density 1200 kg m⁻³. The volumes add."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the volume of each liquid.",
+            "steps": [
+              {
+                "tex": "V_1 = 2.5 \\times 10^{-4}\\,\\mathrm{m^{3}}",
+                "note": "2.5 × 10⁻⁴ m³ of the first liquid."
+              },
+              {
+                "tex": "V_2 = 2.5 \\times 10^{-4}\\,\\mathrm{m^{3}}",
+                "note": "2.5 × 10⁻⁴ m³ of the second liquid."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the density of the mixture.",
+            "steps": [
+              {
+                "tex": "\\rho = \\dfrac{0.50}{5.0 \\times 10^{-4}}",
+                "note": "Total mass divided by total volume."
+              },
+              {
+                "tex": "\\rho = 1.0 \\times 10^{3}\\,\\mathrm{kg\\,m^{-3}}",
+                "note": "1.0 × 10³ kg m⁻³."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

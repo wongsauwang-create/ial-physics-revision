@@ -23,6 +23,328 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "Two perpendicular pulls act on a trunk: 7.0 N east and 7.0 N north."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the size of the resultant.",
+            "steps": [
+              {
+                "tex": "R = \\sqrt{7.0^{2} + 7.0^{2}}",
+                "note": "Perpendicular vectors. Pythagoras, not ordinary addition."
+              },
+              {
+                "tex": "R = 9.90\\,\\mathrm{N}",
+                "note": "The direction is found in (b). 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the direction from east.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{7.0}{7.0}\\right)",
+                "note": "The two forces are equal, so the angle is halfway between east and north."
+              },
+              {
+                "tex": "\\theta = 45.0^\\circ\\ \\text{north of east}",
+                "note": "3 s.f. Equal perpendicular forces sit on the bisector."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two people push a car in the same direction along a straight road. The forces are 18 N and 5.0 N, both forwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "R = 18 + 5.0",
+                "note": "The vectors are parallel and in the same direction, so the sizes add."
+              },
+              {
+                "tex": "R = 23\\,\\mathrm{N}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why Pythagoras is not used.",
+            "steps": [
+              {
+                "tex": "\\text{the vectors are parallel}",
+                "note": "Pythagoras is for perpendicular components. There is no right angle here."
+              },
+              {
+                "tex": "R \\neq \\sqrt{18^{2} + 5.0^{2}}",
+                "note": "That square root would be the resultant only if one push were sideways."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A barge is pulled by 30 N north and 12 N south along the same straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the resultant.",
+            "steps": [
+              {
+                "tex": "R = 30 - 12",
+                "note": "Opposite vectors subtract. Take north as positive."
+              },
+              {
+                "tex": "R = 18\\,\\mathrm{N}",
+                "note": "North."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the resultant if the southward force is removed.",
+            "steps": [
+              {
+                "tex": "R = 30 + 0",
+                "note": "Only the northward pull remains."
+              },
+              {
+                "tex": "R = 30\\,\\mathrm{N}",
+                "note": "North."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Three forces act on a point: 10 N east, 10 N west, and 10 N north."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Determine the resultant.",
+            "steps": [
+              {
+                "tex": "R_x = 10 - 10 = 0",
+                "note": "East and west are opposite and equal, so they cancel."
+              },
+              {
+                "tex": "R = 10\\,\\mathrm{N}",
+                "note": "North. The northward force has nothing to cancel it."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the sizes must not be added to give 30 N.",
+            "steps": [
+              {
+                "tex": "\\text{direction decides addition or cancellation}",
+                "note": "Vectors add as ordinary numbers only when they share a direction."
+              },
+              {
+                "tex": "30\\,\\mathrm{N} \\neq R",
+                "note": "Two of the forces cancel. The resultant is one of the 10 N forces, not three of them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "Two forces, each of 40 N, act at a point with an angle of 60° between their lines of action."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the size of the resultant.",
+            "steps": [
+              {
+                "tex": "R^{2} = 40^{2} + 40^{2} + 2(40)(40)\\cos 60^{\\circ}",
+                "note": "The forces are not perpendicular, so the cosine rule replaces Pythagoras."
+              },
+              {
+                "tex": "R^{2} = 1600 + 1600 + 1600 = 4800",
+                "note": "cos 60° = 0.50, so each of the three terms is 1600."
+              },
+              {
+                "tex": "R = 69.3\\,\\mathrm{N}",
+                "note": "3 s.f. The direction is along the bisector, in (b)."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the direction relative to either force.",
+            "steps": [
+              {
+                "tex": "\\text{the forces are equal}",
+                "note": "Equal sizes mean the resultant has no reason to lean towards either force."
+              },
+              {
+                "tex": "\\theta = 30^\\circ\\ \\text{from each force}",
+                "note": "The resultant lies along the bisector. Half of 60° is 30°."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "An aircraft velocity relative to the air is 80 m s⁻¹ east. The wind velocity is 20 m s⁻¹ north. The resultant is the velocity of the aircraft relative to the ground."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the ground speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{80^{2} + 20^{2}}",
+                "note": "The two velocities are perpendicular. Ground speed is the size of their resultant."
+              },
+              {
+                "tex": "v = \\sqrt{6400 + 400}",
+                "note": "Do not add 80 and 20. The wind does not blow along the heading."
+              },
+              {
+                "tex": "v = 82.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "This is a speed. The direction of the ground velocity is in (b). 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the direction of the ground velocity.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{20}{80}\\right)",
+                "note": "The northward component is opposite the angle measured from east."
+              },
+              {
+                "tex": "\\theta = 14.0^\\circ\\ \\text{north of east}",
+                "note": "North of east. The eastward component is the larger one, so the angle from east is small."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A scale diagram uses 1.0 cm for 2.0 N. The forces are 10 N east and 6.0 N north, drawn from one point. The forces are perpendicular."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the lengths of the two arrows.",
+            "steps": [
+              {
+                "tex": "\\text{length} = \\dfrac{\\text{force}}{2.0\\,\\mathrm{N\\,cm^{-1}}}",
+                "note": "The scale must be used before any resultant is drawn."
+              },
+              {
+                "tex": "5.0\\,\\mathrm{cm\\ east},\\ 3.0\\,\\mathrm{cm\\ north}",
+                "note": "10 N is five centimetres. 6.0 N is three centimetres."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the size and direction of the resultant as a check on the drawing.",
+            "steps": [
+              {
+                "tex": "R = \\sqrt{10^{2} + 6.0^{2}}",
+                "note": "A calculation checks the measured diagonal. The forces are perpendicular."
+              },
+              {
+                "tex": "R = 11.7\\,\\mathrm{N}",
+                "note": "3 s.f."
+              },
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{6.0}{10}\\right) = 31.0^\\circ\\ \\text{north of east}",
+                "note": "The drawing's diagonal should match this direction as well as the size."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A journey is 6.0 km east, then 2.5 km west, then 4.0 km north."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Determine the magnitude of the displacement from the start.",
+            "steps": [
+              {
+                "tex": "s_x = 6.0 - 2.5",
+                "note": "East and west are opposite. Do this before Pythagoras."
+              },
+              {
+                "tex": "R = \\sqrt{3.5^{2} + 4.0^{2}}",
+                "note": "The remaining eastward component is perpendicular to the northward leg."
+              },
+              {
+                "tex": "R = 5.32\\,\\mathrm{km}",
+                "note": "3 s.f. This is not 6.0 + 2.5 + 4.0, which is the distance along the path."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the direction.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{4.0}{3.5}\\right)",
+                "note": "North component over the remaining east component."
+              },
+              {
+                "tex": "\\theta = 48.8^\\circ\\ \\text{north of east}",
+                "note": "North of east. 3 s.f."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -76,6 +398,328 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two pulls act on a trunk at right angles: 7.0 N east and 7.0 N north."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the size of the resultant.",
+            "steps": [
+              {
+                "tex": "R = \\sqrt{7.0^{2} + 7.0^{2}}",
+                "note": "The pulls are at right angles, so use Pythagoras."
+              },
+              {
+                "tex": "R = 9.90\\,\\mathrm{N}",
+                "note": "3 s.f. The direction is the next part."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the direction measured from east.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{7.0}{7.0}\\right)",
+                "note": "Opposite and adjacent are equal, so the angle is 45°."
+              },
+              {
+                "tex": "\\theta = 45.0^\\circ\\ \\text{north of east}",
+                "note": "North of east. The two forces are the same size, so the resultant is exactly between them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two people push a car the same way along a straight road. The forces are 18 N and 5.0 N, both forwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "R = 18 + 5.0",
+                "note": "Same direction, so add the two sizes."
+              },
+              {
+                "tex": "R = 23\\,\\mathrm{N}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why Pythagoras is not used.",
+            "steps": [
+              {
+                "tex": "\\text{the vectors are parallel}",
+                "note": "The pushes are along the same line. There is no right angle."
+              },
+              {
+                "tex": "R \\neq \\sqrt{18^{2} + 5.0^{2}}",
+                "note": "A square root would be right only if one person pushed sideways."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A barge is pulled by 30 N north and 12 N south along the same straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the resultant.",
+            "steps": [
+              {
+                "tex": "R = 30 - 12",
+                "note": "They point opposite ways, so subtract."
+              },
+              {
+                "tex": "R = 18\\,\\mathrm{N}",
+                "note": "North."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the resultant if the southward force is taken away.",
+            "steps": [
+              {
+                "tex": "R = 30 + 0",
+                "note": "Only the 30 N pull is left."
+              },
+              {
+                "tex": "R = 30\\,\\mathrm{N}",
+                "note": "North."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Three forces act on one point: 10 N east, 10 N west, and 10 N north."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Determine the resultant.",
+            "steps": [
+              {
+                "tex": "R_x = 10 - 10 = 0",
+                "note": "The east and west forces cancel."
+              },
+              {
+                "tex": "R = 10\\,\\mathrm{N}",
+                "note": "North. The only force left points north."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the sizes must not be added to give 30 N.",
+            "steps": [
+              {
+                "tex": "\\text{direction decides addition or cancellation}",
+                "note": "You add sizes only when the forces point the same way."
+              },
+              {
+                "tex": "30\\,\\mathrm{N} \\neq R",
+                "note": "30 N would count the two forces that cancel. They do not help the resultant."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "Two forces, each of 40 N, act at a point. The angle between them is 60°."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the size of the resultant.",
+            "steps": [
+              {
+                "tex": "R^{2} = 40^{2} + 40^{2} + 2(40)(40)\\cos 60^{\\circ}",
+                "note": "The angle is not 90°, so include the cosine term."
+              },
+              {
+                "tex": "R^{2} = 1600 + 1600 + 1600 = 4800",
+                "note": "cos 60° is 0.50. Three lots of 1600 make 4800."
+              },
+              {
+                "tex": "R = 69.3\\,\\mathrm{N}",
+                "note": "3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the direction relative to either force.",
+            "steps": [
+              {
+                "tex": "\\text{the forces are equal}",
+                "note": "The two forces are the same size."
+              },
+              {
+                "tex": "\\theta = 30^\\circ\\ \\text{from each force}",
+                "note": "It lies halfway between them, 30° from each force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "An aircraft moves at 80 m s⁻¹ east relative to the air. The wind is 20 m s⁻¹ north. Together these give the velocity relative to the ground."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the ground speed.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{80^{2} + 20^{2}}",
+                "note": "The wind is at right angles to the aircraft's heading through the air. Use Pythagoras."
+              },
+              {
+                "tex": "v = \\sqrt{6400 + 400}",
+                "note": "6400 plus 400. Do not add 80 and 20."
+              },
+              {
+                "tex": "v = 82.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "This is the speed over the ground. The direction is the next part. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the direction of the velocity over the ground.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{20}{80}\\right)",
+                "note": "Tan of the angle from east is 20 divided by 80."
+              },
+              {
+                "tex": "\\theta = 14.0^\\circ\\ \\text{north of east}",
+                "note": "North of east. Most of the velocity is still towards the east."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A scale diagram uses 1.0 cm for 2.0 N. The forces are 10 N east and 6.0 N north, drawn from one point, at right angles."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the lengths of the two arrows.",
+            "steps": [
+              {
+                "tex": "\\text{length} = \\dfrac{\\text{force}}{2.0\\,\\mathrm{N\\,cm^{-1}}}",
+                "note": "Divide each force by 2.0 N for every centimetre."
+              },
+              {
+                "tex": "5.0\\,\\mathrm{cm\\ east},\\ 3.0\\,\\mathrm{cm\\ north}",
+                "note": "The east arrow is 5.0 cm. The north arrow is 3.0 cm."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the size and direction of the resultant, to check the drawing.",
+            "steps": [
+              {
+                "tex": "R = \\sqrt{10^{2} + 6.0^{2}}",
+                "note": "Pythagoras checks the diagonal of the drawing."
+              },
+              {
+                "tex": "R = 11.7\\,\\mathrm{N}",
+                "note": "3 s.f."
+              },
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{6.0}{10}\\right) = 31.0^\\circ\\ \\text{north of east}",
+                "note": "North of east. The drawn diagonal should point this way."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A journey is 6.0 km east, then 2.5 km west, then 4.0 km north."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Determine the size of the displacement from the start.",
+            "steps": [
+              {
+                "tex": "s_x = 6.0 - 2.5",
+                "note": "The westward leg takes 2.5 km off the eastward leg."
+              },
+              {
+                "tex": "R = \\sqrt{3.5^{2} + 4.0^{2}}",
+                "note": "Then use Pythagoras with the leftover eastward part and the 4.0 km north."
+              },
+              {
+                "tex": "R = 5.32\\,\\mathrm{km}",
+                "note": "3 s.f. Do not add 6.0, 2.5 and 4.0. That sum is the path, not the displacement."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the direction.",
+            "steps": [
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{4.0}{3.5}\\right)",
+                "note": "Tan inverse of north over the leftover east."
+              },
+              {
+                "tex": "\\theta = 48.8^\\circ\\ \\text{north of east}",
+                "note": "North of east."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

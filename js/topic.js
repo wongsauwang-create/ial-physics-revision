@@ -28,6 +28,7 @@ const TopicPage = {
       ["summary", "Summary"],
       ["visual", "Visual"],
       ["formulas", "Formulas"],
+      ["examples", "Examples"],
       ["mistakes", "Mistakes"],
       ["practice", "Practice"],
     ]) {
@@ -53,6 +54,7 @@ const TopicPage = {
       visualSection(meta, exam, simple),
       formulaSection(exam, simple),
       exampleSection(exam, simple),
+      mistakeSection(exam, simple),
       practiceSection(content),
       finishBar(meta.id)
     );
@@ -179,10 +181,19 @@ function formulaList(items, empty) {
 
 function exampleSection(exam, simple) {
   const el = document.createElement("section");
-  el.id = "mistakes";
+  el.id = "examples";
+  const count = exam?.examples?.length || simple?.examples?.length || 0;
   const h2 = document.createElement("h2");
-  h2.textContent = "4. Common mistakes and 8 example questions";
-  el.append(h2, exampleList(exam?.examples, "Example questions have not been written yet.", "exam-copy"), exampleList(simple?.examples, "The simple examples have not been written yet.", "simple-copy"));
+  h2.textContent = count ? `4. ${count} example questions` : "4. Example questions";
+  const intro = document.createElement("p");
+  intro.className = "practice-intro";
+  intro.textContent = "The solution is shown, so you can learn the method. These are written examples, not past-paper questions. Practice further down stays closed until you open it.";
+  el.append(
+    h2,
+    intro,
+    exampleList(exam?.examples, "Example questions have not been written yet.", "exam-copy"),
+    exampleList(simple?.examples, "The simple examples have not been written yet.", "simple-copy")
+  );
   return el;
 }
 
@@ -197,18 +208,70 @@ function exampleList(items, empty, className) {
   list.className = `examples ${className}`;
   items.forEach((item, index) => {
     const li = document.createElement("li");
+    li.className = "question example-question";
+    const meta = document.createElement("p");
+    meta.className = "qmeta";
+    const bits = [`Example ${index + 1}`];
+    if (item.marks) bits.push(item.marks === 1 ? "1 mark" : `${item.marks} marks`);
+    meta.textContent = bits.join(" · ");
+    const stem = document.createElement("div");
+    stem.className = "stem";
+    fillStem(stem, item);
+    const solution = document.createElement("div");
+    solution.className = "worked";
+    const label = document.createElement("p");
+    label.className = "worked-label";
+    label.textContent = "Solution";
+    solution.append(label);
+    fillAnswer(solution, item);
+    li.append(meta, stem, solution);
+    list.append(li);
+  });
+  return list;
+}
+
+function mistakeSection(exam, simple) {
+  const el = document.createElement("section");
+  el.id = "mistakes";
+  const h2 = document.createElement("h2");
+  h2.textContent = "5. Common mistakes";
+  const intro = document.createElement("p");
+  intro.className = "practice-intro";
+  intro.textContent = "These are errors to avoid. They are not questions.";
+  el.append(
+    h2,
+    intro,
+    mistakeList(exam?.mistakes, "Common mistakes have not been added yet.", "exam-copy"),
+    mistakeList(simple?.mistakes, "The simple common mistakes have not been added yet.", "simple-copy")
+  );
+  return el;
+}
+
+function mistakeList(items, empty, className) {
+  if (!items?.length) {
+    const p = document.createElement("p");
+    p.className = `pending ${className}`;
+    p.textContent = empty;
+    return p;
+  }
+  const list = document.createElement("ol");
+  list.className = `mistakes ${className}`;
+  items.forEach((item, index) => {
+    const li = document.createElement("li");
+    const meta = document.createElement("p");
+    meta.className = "qmeta";
+    meta.textContent = `Mistake ${index + 1}`;
     const wrong = document.createElement("p");
     wrong.className = "wrong";
     const wrongTag = document.createElement("span");
-    wrongTag.textContent = `Example ${index + 1}, wrong.`;
-    wrong.append(wrongTag, document.createTextNode(` ${item.wrong}`));
+    wrongTag.textContent = "Wrong.";
+    wrong.append(wrongTag, document.createTextNode(` ${item.wrong || ""}`));
     const fix = document.createElement("p");
     fix.className = "fix";
     const fixTag = document.createElement("span");
     fixTag.textContent = "Fix.";
-    fix.append(fixTag, document.createTextNode(` ${item.fix}`));
-    li.append(wrong, fix);
-    if (item.steps) li.append(stepList(item.steps));
+    fix.append(fixTag, document.createTextNode(` ${item.fix || ""}`));
+    li.append(meta, wrong, fix);
     list.append(li);
   });
   return list;
@@ -277,7 +340,8 @@ function practiceSection(content) {
   const el = document.createElement("section");
   el.id = "practice";
   const h2 = document.createElement("h2");
-  h2.textContent = "5. 8 practice questions";
+  const practiceCount = content?.practice?.length || 0;
+  h2.textContent = practiceCount ? `6. ${practiceCount} practice questions` : "6. Practice questions";
   const intro = document.createElement("p");
   intro.className = "practice-intro";
   const questions = content?.practice?.length

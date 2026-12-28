@@ -23,6 +23,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A motor transfers 2400 J of useful energy in 8.0 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the useful power.",
+            "steps": [
+              {
+                "tex": "P = \\dfrac{E}{t} = \\dfrac{2400}{8.0}",
+                "note": "Power is energy transferred per second."
+              },
+              {
+                "tex": "P = 300\\,\\mathrm{W}",
+                "note": "300 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what that power means.",
+            "steps": [
+              {
+                "tex": "300\\,\\mathrm{J\\ each\\ second}",
+                "note": "One watt is one joule per second."
+              },
+              {
+                "tex": "\\text{useful energy, not necessarily the input}",
+                "note": "This is the useful power from the energy given in the question."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A winch pulls with a steady force of 500 N at 0.40 m s⁻¹ in the direction of the force."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the power.",
+            "steps": [
+              {
+                "tex": "P = Fv",
+                "note": "The force is constant and parallel to the velocity."
+              },
+              {
+                "tex": "P = 200\\,\\mathrm{W}",
+                "note": "200 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done in 12 s.",
+            "steps": [
+              {
+                "tex": "W = Pt = (200)(12)",
+                "note": "Work is power multiplied by time."
+              },
+              {
+                "tex": "W = 2.4 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "2400 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person of weight 600 N runs up a flight of stairs of vertical height 4.0 m in 5.0 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done against the weight.",
+            "steps": [
+              {
+                "tex": "W = mgh = (600)(4.0)",
+                "note": "The weight is already 600 N, so the vertical height is enough."
+              },
+              {
+                "tex": "W = 2.4 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "2400 J to the gravitational store if the kinetic energy does not change overall."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the useful power.",
+            "steps": [
+              {
+                "tex": "P = \\dfrac{W}{t} = \\dfrac{2400}{5.0}",
+                "note": "Useful power is the useful work divided by the time."
+              },
+              {
+                "tex": "P = 480\\,\\mathrm{W}",
+                "note": "480 W."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A car engine supplies 15 kW to keep the car moving at a constant 20 m s⁻¹ on a level road. The driving force is in the direction of the velocity."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the driving force.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{P}{v} = \\dfrac{15000}{20}",
+                "note": "15 kW is 15000 W. At constant speed, P = Fv."
+              },
+              {
+                "tex": "F = 750\\,\\mathrm{N}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the resistive force.",
+            "steps": [
+              {
+                "tex": "\\text{constant velocity means resultant force} = 0",
+                "note": "The resistive force balances the driving force."
+              },
+              {
+                "tex": "F_{\\mathrm{resist}} = 750\\,\\mathrm{N}",
+                "note": "Backwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A lamp rated at 9.0 W is switched on for 2.0 minutes."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the time in seconds.",
+            "steps": [
+              {
+                "tex": "t = 2.0 \\times 60",
+                "note": "Power in watts uses seconds."
+              },
+              {
+                "tex": "t = 120\\,\\mathrm{s}",
+                "note": "120 s."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy transferred.",
+            "steps": [
+              {
+                "tex": "E = Pt = (9.0)(120)",
+                "note": "Energy is power multiplied by time."
+              },
+              {
+                "tex": "E = 1.1 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "1.1 × 10³ J to 2 significant figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Pump A transfers 6000 J in 30 s. Pump B transfers 6000 J in 10 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the power of each pump.",
+            "steps": [
+              {
+                "tex": "P_{\\mathrm{A}} = 200\\,\\mathrm{W}",
+                "note": "6000/30."
+              },
+              {
+                "tex": "P_{\\mathrm{B}} = 600\\,\\mathrm{W}",
+                "note": "6000/10. B transfers the same energy in less time."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain which pump is more powerful.",
+            "steps": [
+              {
+                "tex": "P_{\\mathrm{B}} > P_{\\mathrm{A}}",
+                "note": "The same energy in less time is a greater power."
+              },
+              {
+                "tex": "\\text{power is not efficiency}",
+                "note": "This comparison does not say which pump wastes less of its input."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A crane raises a beam of mass 2.50 × 10² kg through 6.0 m in 20 s at constant speed. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done.",
+            "steps": [
+              {
+                "tex": "W = mgh = (250)(9.81)(6.0)",
+                "note": "At constant speed the work done against the weight is the gain in gravitational energy."
+              },
+              {
+                "tex": "W = 1.47 \\times 10^{4}\\,\\mathrm{J}",
+                "note": "1.47 × 10⁴ J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the minimum output power.",
+            "steps": [
+              {
+                "tex": "P = \\dfrac{W}{t}",
+                "note": "Minimum means no extra energy is wasted above the gravitational gain."
+              },
+              {
+                "tex": "P = 736\\,\\mathrm{W}",
+                "note": "736 W."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A constant force of 40 N moves its point of application at 2.5 m s⁻¹ in the direction of the force. A student multiplies the force by the time."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct power.",
+            "steps": [
+              {
+                "tex": "P = Fv = (40)(2.5)",
+                "note": "At constant velocity, power is force times velocity."
+              },
+              {
+                "tex": "P = 100\\,\\mathrm{W}",
+                "note": "100 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why force multiplied by time is not power.",
+            "steps": [
+              {
+                "tex": "Ft \\neq \\dfrac{W}{t}",
+                "note": "Power is work per unit time. Work is force times distance."
+              },
+              {
+                "tex": "P = Fv",
+                "note": "Distance per unit time is velocity, so the correct product is force times velocity."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -76,6 +382,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A motor transfers 2400 J of useful energy in 8.0 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the useful power.",
+            "steps": [
+              {
+                "tex": "P = \\dfrac{E}{t} = \\dfrac{2400}{8.0}",
+                "note": "Power is energy moved each second."
+              },
+              {
+                "tex": "P = 300\\,\\mathrm{W}",
+                "note": "300 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what that power means.",
+            "steps": [
+              {
+                "tex": "300\\,\\mathrm{J\\ each\\ second}",
+                "note": "One watt is one joule each second."
+              },
+              {
+                "tex": "\\text{useful energy, not necessarily the input}",
+                "note": "This is the useful power from the energy in the question."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A winch pulls with a steady force of 500 N at 0.40 m s⁻¹ in the direction of the force."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the power.",
+            "steps": [
+              {
+                "tex": "P = Fv",
+                "note": "The force is steady and along the velocity."
+              },
+              {
+                "tex": "P = 200\\,\\mathrm{W}",
+                "note": "200 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the work done in 12 s.",
+            "steps": [
+              {
+                "tex": "W = Pt = (200)(12)",
+                "note": "Work is power times time."
+              },
+              {
+                "tex": "W = 2.4 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "2400 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person of weight 600 N runs up stairs of vertical height 4.0 m in 5.0 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done against the weight.",
+            "steps": [
+              {
+                "tex": "W = mgh = (600)(4.0)",
+                "note": "The weight is already 600 N, so use the vertical height."
+              },
+              {
+                "tex": "W = 2.4 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "2400 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the useful power.",
+            "steps": [
+              {
+                "tex": "P = \\dfrac{W}{t} = \\dfrac{2400}{5.0}",
+                "note": "Useful power is the useful work divided by the time."
+              },
+              {
+                "tex": "P = 480\\,\\mathrm{W}",
+                "note": "480 W."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A car engine supplies 15 kW to keep the car moving at a steady 20 m s⁻¹ on a flat road. The driving force is in the direction of the velocity."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the driving force.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{P}{v} = \\dfrac{15000}{20}",
+                "note": "15 kW is 15000 W. At a steady speed, power is force times speed."
+              },
+              {
+                "tex": "F = 750\\,\\mathrm{N}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the resistive force.",
+            "steps": [
+              {
+                "tex": "\\text{constant velocity means resultant force} = 0",
+                "note": "A steady velocity means the leftover force is zero."
+              },
+              {
+                "tex": "F_{\\mathrm{resist}} = 750\\,\\mathrm{N}",
+                "note": "Backwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A lamp rated at 9.0 W is switched on for 2.0 minutes."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "Calculate the time in seconds.",
+            "steps": [
+              {
+                "tex": "t = 2.0 \\times 60",
+                "note": "A watt uses seconds, not minutes."
+              },
+              {
+                "tex": "t = 120\\,\\mathrm{s}",
+                "note": "120 s."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy transferred.",
+            "steps": [
+              {
+                "tex": "E = Pt = (9.0)(120)",
+                "note": "Energy is power times time."
+              },
+              {
+                "tex": "E = 1.1 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "About 1100 J."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Pump A transfers 6000 J in 30 s. Pump B transfers 6000 J in 10 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the power of each pump.",
+            "steps": [
+              {
+                "tex": "P_{\\mathrm{A}} = 200\\,\\mathrm{W}",
+                "note": "6000 divided by 30."
+              },
+              {
+                "tex": "P_{\\mathrm{B}} = 600\\,\\mathrm{W}",
+                "note": "6000 divided by 10."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain which pump is more powerful.",
+            "steps": [
+              {
+                "tex": "P_{\\mathrm{B}} > P_{\\mathrm{A}}",
+                "note": "The same energy in less time is a greater power."
+              },
+              {
+                "tex": "\\text{power is not efficiency}",
+                "note": "This does not say which pump wastes less."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A crane raises a beam of mass 2.50 × 10² kg through 6.0 m in 20 s at a steady speed. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the work done.",
+            "steps": [
+              {
+                "tex": "W = mgh = (250)(9.81)(6.0)",
+                "note": "At a steady speed the work against the weight is the gravitational energy gained."
+              },
+              {
+                "tex": "W = 1.47 \\times 10^{4}\\,\\mathrm{J}",
+                "note": "1.47 × 10⁴ J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the minimum output power.",
+            "steps": [
+              {
+                "tex": "P = \\dfrac{W}{t}",
+                "note": "Minimum means no extra energy is wasted above the lift."
+              },
+              {
+                "tex": "P = 736\\,\\mathrm{W}",
+                "note": "736 W."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A steady force of 40 N moves its point of application at 2.5 m s⁻¹ in the direction of the force. A student multiplies the force by the time."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct power.",
+            "steps": [
+              {
+                "tex": "P = Fv = (40)(2.5)",
+                "note": "At a steady velocity, power is force times velocity."
+              },
+              {
+                "tex": "P = 100\\,\\mathrm{W}",
+                "note": "100 W."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why force multiplied by time is not power.",
+            "steps": [
+              {
+                "tex": "Ft \\neq \\dfrac{W}{t}",
+                "note": "Power is work each second. Work is force times distance."
+              },
+              {
+                "tex": "P = Fv",
+                "note": "Distance each second is velocity, so the correct product is force times velocity."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

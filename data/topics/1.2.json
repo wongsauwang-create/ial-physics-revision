@@ -33,6 +33,356 @@
     ],
     "examples": [
       {
+        "marks": 5,
+        "stemBlocks": [
+          "A trolley on a straight track has this velocity–time graph. It starts from rest, reaches 8.0 m s⁻¹ after 4.0 s, stays at 8.0 m s⁻¹ for 6.0 s, then returns to rest in a further 2.0 s. It does not reverse. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State what the horizontal section shows.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t} = 0",
+                "note": "A horizontal line on a velocity–time graph has zero slope."
+              },
+              {
+                "tex": "\\text{constant velocity, zero acceleration}",
+                "note": "The trolley moves forwards at 8.0 m s⁻¹. Zero acceleration is not the same as being at rest."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the total displacement.",
+            "steps": [
+              {
+                "tex": "s = \\text{area under the } v\\text{-}t \\text{ graph}",
+                "note": "The object does not go backwards, so every area is positive displacement."
+              },
+              {
+                "tex": "s = \\tfrac{1}{2}(4.0)(8.0) + (6.0)(8.0) + \\tfrac{1}{2}(2.0)(8.0)",
+                "note": "Triangle, rectangle, triangle: 16 m, 48 m and 8.0 m."
+              },
+              {
+                "tex": "s = 72\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A displacement–time graph for a glider on a straight air track is a straight line from the origin to 12 m at 4.0 s. Take the direction of travel as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope of the } s\\text{-}t \\text{ graph}",
+                "note": "A straight displacement–time graph has a constant slope, so the velocity is constant."
+              },
+              {
+                "tex": "v = \\dfrac{12 - 0}{4.0 - 0}",
+                "note": "Use the two ends of the line. Rise over run."
+              },
+              {
+                "tex": "v = 3.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the positive direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the acceleration is zero.",
+            "steps": [
+              {
+                "tex": "\\text{slope is constant}",
+                "note": "A straight line does not get steeper or less steep."
+              },
+              {
+                "tex": "a = 0",
+                "note": "Constant velocity means the acceleration is zero. A straight s–t line is not a constant acceleration."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A displacement–time graph for a buggy on a straight path is a curve. At t = 3.0 s the tangent passes through (1.0 s, 2.0 m) and (5.0 s, 14 m). Take the positive direction as the direction of travel."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the instantaneous velocity at t = 3.0 s.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope of the tangent}",
+                "note": "On a curve, the velocity at one instant is the tangent, not a chord cutting the curve."
+              },
+              {
+                "tex": "v = \\dfrac{14 - 2.0}{5.0 - 1.0}",
+                "note": "The two points fix the tangent. The instant is t = 3.0 s, between them."
+              },
+              {
+                "tex": "v = 3.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the positive direction at that instant."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what a less steep tangent at a later time would mean.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope}",
+                "note": "The size of the slope is the speed if the slope stays positive."
+              },
+              {
+                "tex": "\\text{a smaller speed}",
+                "note": "A less steep positive tangent means a smaller positive velocity, not a reversal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A mass on a straight vertical rail has this velocity–time graph. The velocity is +5.0 m s⁻¹ for 4.0 s, then changes in a straight line to −5.0 m s⁻¹ over the next 4.0 s, then stays at −5.0 m s⁻¹ for 4.0 s. Take upwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Describe the motion in the middle 4.0 s.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{-5.0 - 5.0}{4.0}",
+                "note": "The velocity changes uniformly from upwards to downwards, so the slope is constant."
+              },
+              {
+                "tex": "a = -2.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Downwards. The velocity passes through zero, so the mass reverses."
+              },
+              {
+                "tex": "\\text{upwards, then rest, then downwards}",
+                "note": "A straight v–t section is constant acceleration, not constant velocity."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement over the whole 12 s.",
+            "steps": [
+              {
+                "tex": "s = \\text{signed area}",
+                "note": "Area above the time axis is positive. Area below it is negative."
+              },
+              {
+                "tex": "s = (5.0)(4.0) + 0 + (-5.0)(4.0)",
+                "note": "The middle area is zero because the average velocity is zero. The two rectangles are 20 m and -20 m."
+              },
+              {
+                "tex": "s = 0\\,\\mathrm{m}",
+                "note": "The mass ends at the height where it started. The distance travelled is not zero, because the motion below the axis still covers ground."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An acceleration–time graph for a wagon on a straight level track shows +2.0 m s⁻² for 3.0 s, then zero acceleration. The wagon started from rest. Take forwards as positive. The acceleration stays zero after 3.0 s."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the change in velocity in the first 3.0 s.",
+            "steps": [
+              {
+                "tex": "\\Delta v = \\text{area under the } a\\text{-}t \\text{ graph}",
+                "note": "Acceleration is constant, so the area is a rectangle."
+              },
+              {
+                "tex": "\\Delta v = (2.0)(3.0)",
+                "note": "The wagon starts from rest, so this change is also the velocity at 3.0 s."
+              },
+              {
+                "tex": "\\Delta v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Describe the velocity–time graph for the whole motion.",
+            "steps": [
+              {
+                "tex": "\\text{straight rise from 0 to } 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Constant acceleration from rest gives a straight line through the origin."
+              },
+              {
+                "tex": "\\text{then a horizontal line}",
+                "note": "After 3.0 s, a = 0, so the velocity stays at 6.0 m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A scooter on a straight path has a triangular velocity–time graph. It starts from rest, reaches 5.0 m s⁻¹ after 2.0 s, and is at rest again after a further 6.0 s. It does not reverse."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration in the first 2.0 s.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t}",
+                "note": "The first section is a straight line, so the acceleration is constant."
+              },
+              {
+                "tex": "a = \\dfrac{5.0 - 0}{2.0}",
+                "note": "It starts from rest."
+              },
+              {
+                "tex": "a = 2.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards. The later slope is smaller and negative, so this value is only for the first 2.0 s."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement for the whole 8.0 s.",
+            "steps": [
+              {
+                "tex": "s = \\tfrac{1}{2} \\times \\text{base} \\times \\text{height}",
+                "note": "The graph is one triangle above the axis. There is no negative area."
+              },
+              {
+                "tex": "s = \\tfrac{1}{2}(8.0)(5.0)",
+                "note": "The base is the full 8.0 s. The height is the peak velocity."
+              },
+              {
+                "tex": "s = 20\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "On a displacement–time graph, a laboratory cart moves in a straight line from s = 6.0 m at t = 0 to s = −3.0 m at t = 3.0 s. The positive direction is to the right."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{\\Delta s}{\\Delta t}",
+                "note": "A straight s–t line means constant velocity. Keep the sign of Δs."
+              },
+              {
+                "tex": "v = \\dfrac{-3.0 - 6.0}{3.0 - 0}",
+                "note": "The cart moves towards decreasing s, so the velocity is to the left."
+              },
+              {
+                "tex": "v = -3.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the left."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the distance travelled.",
+            "steps": [
+              {
+                "tex": "\\text{distance} = |\\Delta s|",
+                "note": "The cart does not reverse, so the distance is the size of the displacement."
+              },
+              {
+                "tex": "\\text{distance} = 9.0\\,\\mathrm{m}",
+                "note": "Distance has no direction. The displacement is −9.0 m, which is not the same statement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A ferry on a straight approach has a velocity–time graph that is a straight line from 10 m s⁻¹ to 4.0 m s⁻¹ in 3.0 s. The velocity stays positive. Take forwards as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{4.0 - 10}{3.0}",
+                "note": "Slope of the v–t line. The velocity is still forwards."
+              },
+              {
+                "tex": "a = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "The negative sign means the ferry is slowing down, not reversing."
+              },
+              {
+                "tex": "v > 0",
+                "note": "A negative acceleration with a positive velocity is deceleration in the positive direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement.",
+            "steps": [
+              {
+                "tex": "s = \\text{trapezium area}",
+                "note": "Average of the two velocities, multiplied by the time."
+              },
+              {
+                "tex": "s = \\dfrac{10 + 4.0}{2} \\times 3.0",
+                "note": "The average velocity is 7.0 m s⁻¹ forwards."
+              },
+              {
+                "tex": "s = 21\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Says a horizontal line on a velocity-time graph means the object is stationary.",
         "fix": "The velocity is constant and not necessarily zero. Stationary would be a line on the time axis itself."
       },
@@ -91,6 +441,356 @@
       }
     ],
     "examples": [
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A trolley on a straight track starts still, reaches 8.0 m s⁻¹ after 4.0 s, stays at 8.0 m s⁻¹ for 6.0 s, then comes back to rest in 2.0 s. It does not turn around. Forwards is positive. The graph is velocity against time."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "State what the flat section of the velocity graph shows.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t} = 0",
+                "note": "A flat line means the velocity is not changing."
+              },
+              {
+                "tex": "\\text{constant velocity, zero acceleration}",
+                "note": "The speed stays 8.0 m s⁻¹. It is still moving. The acceleration is zero."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the total displacement from the area.",
+            "steps": [
+              {
+                "tex": "s = \\text{area under the } v\\text{-}t \\text{ graph}",
+                "note": "The space under a velocity graph is the displacement. Nothing is below the axis."
+              },
+              {
+                "tex": "s = \\tfrac{1}{2}(4.0)(8.0) + (6.0)(8.0) + \\tfrac{1}{2}(2.0)(8.0)",
+                "note": "Half of 4.0 times 8.0, plus 6.0 times 8.0, plus half of 2.0 times 8.0."
+              },
+              {
+                "tex": "s = 72\\,\\mathrm{m}",
+                "note": "Forwards. Add the three areas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A glider on a straight air track has a displacement–time graph that is a straight line from the origin to 12 m at 4.0 s. The direction of travel is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope of the } s\\text{-}t \\text{ graph}",
+                "note": "On a displacement graph, the slope is the velocity."
+              },
+              {
+                "tex": "v = \\dfrac{12 - 0}{4.0 - 0}",
+                "note": "12 m in 4.0 s."
+              },
+              {
+                "tex": "v = 3.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the positive direction, the way the glider is travelling."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the acceleration is zero.",
+            "steps": [
+              {
+                "tex": "\\text{slope is constant}",
+                "note": "The line is straight, so the slope does not change."
+              },
+              {
+                "tex": "a = 0",
+                "note": "The velocity stays the same, so the glider is not speeding up."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A buggy on a straight path has a curved displacement–time graph. At t = 3.0 s the tangent goes through (1.0 s, 2.0 m) and (5.0 s, 14 m). The direction of travel is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity at the instant t = 3.0 s.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope of the tangent}",
+                "note": "Use the tangent. A line that cuts the curve would be an average."
+              },
+              {
+                "tex": "v = \\dfrac{14 - 2.0}{5.0 - 1.0}",
+                "note": "Subtract the positions and the times on the tangent."
+              },
+              {
+                "tex": "v = 3.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the positive direction at that moment."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what a less steep tangent later on would mean.",
+            "steps": [
+              {
+                "tex": "v = \\text{slope}",
+                "note": "The steepness is the speed, while the slope stays positive."
+              },
+              {
+                "tex": "\\text{a smaller speed}",
+                "note": "The buggy is still going the same way, but more slowly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A mass on a straight vertical rail moves at +5.0 m s⁻¹ for 4.0 s. Over the next 4.0 s the velocity changes in a straight line to −5.0 m s⁻¹. It then stays at −5.0 m s⁻¹ for 4.0 s. Up is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Describe the motion in the middle 4.0 s.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{-5.0 - 5.0}{4.0}",
+                "note": "The line goes steadily from up to down. The slope is the acceleration."
+              },
+              {
+                "tex": "a = -2.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Downwards. The mass slows to a stop and then starts moving down."
+              },
+              {
+                "tex": "\\text{upwards, then rest, then downwards}",
+                "note": "It is moving up, stops for an instant, then moves down."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement over the whole 12 s.",
+            "steps": [
+              {
+                "tex": "s = \\text{signed area}",
+                "note": "Space above the axis counts as up. Space below the axis counts as down."
+              },
+              {
+                "tex": "s = (5.0)(4.0) + 0 + (-5.0)(4.0)",
+                "note": "The first 4.0 s give 20 m up. The last 4.0 s give 20 m down. The middle cancels itself."
+              },
+              {
+                "tex": "s = 0\\,\\mathrm{m}",
+                "note": "It ends at the same height. The distance travelled is not zero, because moving down still counts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wagon on a straight flat track starts still. Its acceleration is +2.0 m s⁻² for 3.0 s, then the acceleration stays zero. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the change in velocity in the first 3.0 s.",
+            "steps": [
+              {
+                "tex": "\\Delta v = \\text{area under the } a\\text{-}t \\text{ graph}",
+                "note": "The space under an acceleration graph is the change of velocity."
+              },
+              {
+                "tex": "\\Delta v = (2.0)(3.0)",
+                "note": "It starts still, so this change is the velocity it reaches."
+              },
+              {
+                "tex": "\\Delta v = 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Describe the velocity–time graph for the whole motion.",
+            "steps": [
+              {
+                "tex": "\\text{straight rise from 0 to } 6.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "The velocity climbs in a straight line from rest to 6.0 m s⁻¹."
+              },
+              {
+                "tex": "\\text{then a horizontal line}",
+                "note": "After that the line is flat, because the speed no longer changes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A scooter on a straight path starts still, reaches 5.0 m s⁻¹ after 2.0 s, and is still again after another 6.0 s. It does not turn around. The velocity–time graph is a triangle."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration in the first 2.0 s.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{\\Delta v}{\\Delta t}",
+                "note": "The slope of the velocity graph is the acceleration."
+              },
+              {
+                "tex": "a = \\dfrac{5.0 - 0}{2.0}",
+                "note": "The speed changes from 0 to 5.0 in 2.0 s."
+              },
+              {
+                "tex": "a = 2.5\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Forwards. Do not use the whole 8.0 s for this acceleration."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the displacement for the whole 8.0 s.",
+            "steps": [
+              {
+                "tex": "s = \\tfrac{1}{2} \\times \\text{base} \\times \\text{height}",
+                "note": "The area of a triangle is half the base times the height."
+              },
+              {
+                "tex": "s = \\tfrac{1}{2}(8.0)(5.0)",
+                "note": "The base is 8.0 s and the height is 5.0 m s⁻¹."
+              },
+              {
+                "tex": "s = 20\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A laboratory cart has a straight displacement–time line from s = 6.0 m at t = 0 to s = −3.0 m at t = 3.0 s. Right is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{\\Delta s}{\\Delta t}",
+                "note": "The slope is the velocity. Keep the minus sign."
+              },
+              {
+                "tex": "v = \\dfrac{-3.0 - 6.0}{3.0 - 0}",
+                "note": "The position gets smaller, so the cart is moving left."
+              },
+              {
+                "tex": "v = -3.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the left."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State the distance travelled.",
+            "steps": [
+              {
+                "tex": "\\text{distance} = |\\Delta s|",
+                "note": "It keeps going the same way, so the distance is the size of the change of position."
+              },
+              {
+                "tex": "\\text{distance} = 9.0\\,\\mathrm{m}",
+                "note": "9.0 m is how much ground it covers. The displacement is 9.0 m to the left, which is a different idea."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A ferry on a straight approach slows from 10 m s⁻¹ to 4.0 m s⁻¹ in 3.0 s. The velocity–time line is straight, and the velocity stays positive. Forwards is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the acceleration.",
+            "steps": [
+              {
+                "tex": "a = \\dfrac{4.0 - 10}{3.0}",
+                "note": "Change of velocity divided by time. The ferry is still going forwards."
+              },
+              {
+                "tex": "a = -2.0\\,\\mathrm{m\\,s^{-2}}",
+                "note": "Negative means it is slowing down. It has not started going backwards."
+              },
+              {
+                "tex": "v > 0",
+                "note": "The speed falls from 10 to 4.0, but the direction stays forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the displacement.",
+            "steps": [
+              {
+                "tex": "s = \\text{trapezium area}",
+                "note": "A trapezium: average height times the width."
+              },
+              {
+                "tex": "s = \\dfrac{10 + 4.0}{2} \\times 3.0",
+                "note": "The average of 10 and 4.0 is 7.0. Multiply by 3.0 s."
+              },
+              {
+                "tex": "s = 21\\,\\mathrm{m}",
+                "note": "Forwards."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They say a flat speed-time line means the object has stopped.",
         "fix": "Flat and above the axis means the speed is steady. Stopped would be on the axis."

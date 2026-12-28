@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A stress-strain graph is straight through the origin. At a strain of 1.2 × 10⁻³ the stress is 1.8 × 10⁸ Pa. This point is still on the straight region."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{1.8 \\times 10^{8}}{1.2 \\times 10^{-3}}",
+                "note": "The gradient of the stress-strain line is the Young modulus."
+              },
+              {
+                "tex": "E = 1.5 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.5 × 10¹¹ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which region of the graph this gradient belongs to.",
+            "steps": [
+              {
+                "tex": "\\text{the straight region only}",
+                "note": "Beyond the limit of proportionality the gradient is not E."
+              },
+              {
+                "tex": "\\text{up to the limit of proportionality}",
+                "note": "That is where stress is proportional to strain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Beyond the limit of proportionality a stress-strain graph curves. The wire still returns to its original length if it is unloaded from a point before the elastic limit."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe the difference between the limit of proportionality and the elastic limit.",
+            "steps": [
+              {
+                "tex": "\\text{limit of proportionality: end of the straight line}",
+                "note": "Past this point, stress is no longer proportional to strain."
+              },
+              {
+                "tex": "\\text{elastic limit: last point with no permanent strain}",
+                "note": "The two points are close, but they are not the same point."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what a permanent strain means.",
+            "steps": [
+              {
+                "tex": "\\text{after unloading, strain does not return to zero}",
+                "note": "The wire is longer than it was at the start."
+              },
+              {
+                "tex": "\\text{plastic deformation}",
+                "note": "Some of the extension remains."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A brittle material has a stress-strain graph that is straight from the origin to a breaking stress of 2.0 × 10⁸ Pa at a strain of 2.0 × 10⁻³. The graph does not curve."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{2.0 \\times 10^{8}}{2.0 \\times 10^{-3}}",
+                "note": "The whole graph is the straight region."
+              },
+              {
+                "tex": "E = 1.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.0 × 10¹¹ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Describe the breaking.",
+            "steps": [
+              {
+                "tex": "\\text{it breaks on the straight region}",
+                "note": "There is no plastic section."
+              },
+              {
+                "tex": "\\text{the fracture is brittle}",
+                "note": "The graph ends at the breaking point without a flat plastic region."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A metal wire yields. After the yield point the strain increases a great deal while the stress stays nearly the same, and then the wire breaks."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe the graph after the yield point.",
+            "steps": [
+              {
+                "tex": "\\text{a flatter region}",
+                "note": "Strain increases with little increase in stress."
+              },
+              {
+                "tex": "\\text{then the line ends at breaking}",
+                "note": "The wire breaks at the end of that region."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the Young modulus must not be taken from that flatter region.",
+            "steps": [
+              {
+                "tex": "E = \\text{gradient of the initial straight region}",
+                "note": "The flatter region is plastic flow, not proportional stretching."
+              },
+              {
+                "tex": "\\text{its gradient is much smaller than } E",
+                "note": "Using it would give a value that is not the Young modulus."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The gradient of the initial straight stress-strain line is 2.0 × 10¹¹ Pa. A point on that line has strain 5.0 × 10⁻⁴. The original length of the wire is 2.0 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress at that point.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = E \\times \\text{strain}",
+                "note": "On the straight line, stress is Young modulus times strain."
+              },
+              {
+                "tex": "\\text{stress} = 1.0 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "1.0 × 10⁸ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the extension.",
+            "steps": [
+              {
+                "tex": "\\Delta x = \\text{strain} \\times L = (5.0 \\times 10^{-4})(2.0)",
+                "note": "Strain is extension divided by original length."
+              },
+              {
+                "tex": "\\Delta x = 1.0 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "1.0 × 10⁻³ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student says a steeper stress-strain line means the material breaks more easily."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why that statement is wrong.",
+            "steps": [
+              {
+                "tex": "\\text{a steeper line means a larger Young modulus}",
+                "note": "More stress is needed for the same strain. The material is stiffer."
+              },
+              {
+                "tex": "\\text{stiffness is not the breaking stress}",
+                "note": "A steep line can still break at a low stress, and a less steep line can break at a high stress."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which point gives the breaking stress.",
+            "steps": [
+              {
+                "tex": "\\text{the stress at which the line ends}",
+                "note": "The wire breaks there. The breaking stress is read on the stress axis."
+              },
+              {
+                "tex": "\\text{not the gradient}",
+                "note": "The gradient is the Young modulus on the straight region."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two materials have the same breaking stress. Material A has a large plastic region. Material B breaks at the end of a short straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State which material is more brittle.",
+            "steps": [
+              {
+                "tex": "\\text{material B}",
+                "note": "It breaks with little or no plastic strain."
+              },
+              {
+                "tex": "\\text{A can be permanently extended before it breaks}",
+                "note": "A large plastic region means A is not brittle in the same way."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Describe what the areas under the graphs show.",
+            "steps": [
+              {
+                "tex": "\\text{area} = \\text{energy per unit volume}",
+                "note": "The area under a stress-strain graph is the energy stored per unit volume."
+              },
+              {
+                "tex": "\\text{A has the larger area}",
+                "note": "The plastic region stores extra energy per unit volume before breaking."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire is unloaded from a plastic extension. The unloading line is parallel to the original straight region and meets the strain axis at 0.004."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the permanent strain.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = 0.004",
+                "note": "The unloading line does not return to the origin."
+              },
+              {
+                "tex": "\\text{this strain remains when the stress is zero}",
+                "note": "The wire is permanently longer."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the unloading line is parallel to the original line.",
+            "steps": [
+              {
+                "tex": "\\text{the elastic strain is recovered with the same } E",
+                "note": "The gradient of unloading is the Young modulus."
+              },
+              {
+                "tex": "\\text{only the plastic strain remains}",
+                "note": "The parallel shift along the strain axis is the permanent strain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A stress-strain graph is straight through the origin. At a strain of 1.2 × 10⁻³ the stress is 1.8 × 10⁸ Pa. This point is still on the straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{1.8 \\times 10^{8}}{1.2 \\times 10^{-3}}",
+                "note": "The slope of the stress-strain line is the Young modulus."
+              },
+              {
+                "tex": "E = 1.5 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.5 × 10¹¹ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which part of the graph this slope belongs to.",
+            "steps": [
+              {
+                "tex": "\\text{the straight region only}",
+                "note": "Past the end of the straight line, the slope is not the Young modulus."
+              },
+              {
+                "tex": "\\text{up to the limit of proportionality}",
+                "note": "That is where stress stays proportional to strain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Past the end of the straight line a stress-strain graph curves. The wire still goes back to its original length if the load is removed before the elastic limit."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe the difference between the end of the straight line and the elastic limit.",
+            "steps": [
+              {
+                "tex": "\\text{limit of proportionality: end of the straight line}",
+                "note": "Past this point, stress is no longer proportional to strain."
+              },
+              {
+                "tex": "\\text{elastic limit: last point with no permanent strain}",
+                "note": "The two points are close, but they are not the same point."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State what a permanent strain means.",
+            "steps": [
+              {
+                "tex": "\\text{after unloading, strain does not return to zero}",
+                "note": "The wire is longer than it was at the start."
+              },
+              {
+                "tex": "\\text{plastic deformation}",
+                "note": "Some of the stretch remains."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A brittle material has a stress-strain graph that is straight from the origin to a breaking stress of 2.0 × 10⁸ Pa at a strain of 2.0 × 10⁻³. The graph does not curve."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the Young modulus.",
+            "steps": [
+              {
+                "tex": "E = \\dfrac{2.0 \\times 10^{8}}{2.0 \\times 10^{-3}}",
+                "note": "The whole graph is the straight line."
+              },
+              {
+                "tex": "E = 1.0 \\times 10^{11}\\,\\mathrm{Pa}",
+                "note": "1.0 × 10¹¹ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Describe the breaking.",
+            "steps": [
+              {
+                "tex": "\\text{it breaks on the straight region}",
+                "note": "There is no plastic section."
+              },
+              {
+                "tex": "\\text{the fracture is brittle}",
+                "note": "It snaps at the end of the straight line."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A metal wire yields. After the yield point the strain increases a great deal while the stress stays nearly the same, and then the wire breaks."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Describe the graph after the yield point.",
+            "steps": [
+              {
+                "tex": "\\text{a flatter region}",
+                "note": "The strain grows while the stress hardly rises."
+              },
+              {
+                "tex": "\\text{then the line ends at breaking}",
+                "note": "The wire breaks at the end of that region."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the Young modulus must not be taken from that flatter region.",
+            "steps": [
+              {
+                "tex": "E = \\text{gradient of the initial straight region}",
+                "note": "The flatter region is not the straight elastic line."
+              },
+              {
+                "tex": "\\text{its gradient is much smaller than } E",
+                "note": "Using it would not give the Young modulus."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The slope of the initial straight stress-strain line is 2.0 × 10¹¹ Pa. A point on that line has strain 5.0 × 10⁻⁴. The original length of the wire is 2.0 m."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the stress at that point.",
+            "steps": [
+              {
+                "tex": "\\text{stress} = E \\times \\text{strain}",
+                "note": "On the straight line, stress is the slope times the strain."
+              },
+              {
+                "tex": "\\text{stress} = 1.0 \\times 10^{8}\\,\\mathrm{Pa}",
+                "note": "1.0 × 10⁸ Pa."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the extra length.",
+            "steps": [
+              {
+                "tex": "\\Delta x = \\text{strain} \\times L = (5.0 \\times 10^{-4})(2.0)",
+                "note": "Strain is extra length divided by original length."
+              },
+              {
+                "tex": "\\Delta x = 1.0 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "1.0 × 10⁻³ m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student says a steeper stress-strain line means the material breaks more easily."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why that statement is wrong.",
+            "steps": [
+              {
+                "tex": "\\text{a steeper line means a larger Young modulus}",
+                "note": "More stress is needed for the same strain. The material is stiffer."
+              },
+              {
+                "tex": "\\text{stiffness is not the breaking stress}",
+                "note": "A steep line does not by itself say where the wire breaks."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State which point gives the breaking stress.",
+            "steps": [
+              {
+                "tex": "\\text{the stress at which the line ends}",
+                "note": "The wire breaks there. Read the stress at that point."
+              },
+              {
+                "tex": "\\text{not the gradient}",
+                "note": "The slope is the Young modulus on the straight line."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two materials have the same breaking stress. Material A has a large plastic region. Material B breaks at the end of a short straight line."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State which material is more brittle.",
+            "steps": [
+              {
+                "tex": "\\text{material B}",
+                "note": "It breaks with little or no plastic stretch."
+              },
+              {
+                "tex": "\\text{A can be permanently extended before it breaks}",
+                "note": "A can be stretched permanently before it breaks."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Describe what the areas under the graphs show.",
+            "steps": [
+              {
+                "tex": "\\text{area} = \\text{energy per unit volume}",
+                "note": "The area under a stress-strain graph is the energy stored for each unit of volume."
+              },
+              {
+                "tex": "\\text{A has the larger area}",
+                "note": "A stores more energy for each unit of volume before it breaks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A wire has the load removed after a plastic stretch. The unloading line is parallel to the original straight line and meets the strain axis at 0.004."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the permanent strain.",
+            "steps": [
+              {
+                "tex": "\\text{strain} = 0.004",
+                "note": "The line does not come back to zero strain."
+              },
+              {
+                "tex": "\\text{this strain remains when the stress is zero}",
+                "note": "The wire is permanently longer."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the unloading line is parallel to the original line.",
+            "steps": [
+              {
+                "tex": "\\text{the elastic strain is recovered with the same } E",
+                "note": "The slope while unloading is the Young modulus."
+              },
+              {
+                "tex": "\\text{only the plastic strain remains}",
+                "note": "The shift along the strain axis is the stretch that stays."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball of mass 0.30 kg is dropped from rest through 2.0 m. Air resistance is ignored. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (0.30)(9.81)(2.0)",
+                "note": "The gravitational store loses mgΔh."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -5.9\\,\\mathrm{J}",
+                "note": "A loss of 5.9 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed at the bottom.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}mv^{2} = mgh",
+                "note": "With no air resistance, the gravitational loss becomes kinetic energy. Mass cancels."
+              },
+              {
+                "tex": "v = 6.3\\,\\mathrm{m\\,s^{-1}}",
+                "note": "6.3 m s⁻¹. The direction is downwards, but kinetic energy uses the speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A pendulum bob of mass 0.20 kg is pulled aside so that it rises 0.15 m, then released from rest. Air resistance is ignored. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gravitational potential energy lost in reaching the lowest point.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (0.20)(9.81)(0.15)",
+                "note": "The vertical fall from the release point to the bottom is 0.15 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -0.29\\,\\mathrm{J}",
+                "note": "A loss of 0.29 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed at the lowest point.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{2g\\Delta h}",
+                "note": "The lost gravitational energy becomes kinetic energy."
+              },
+              {
+                "tex": "v = 1.72\\,\\mathrm{m\\,s^{-1}}",
+                "note": "1.72 m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A skier of mass 50 kg starts from rest and descends a vertical height of 20 m. The speed at the bottom is 16 m s⁻¹. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (50)(9.81)(20)",
+                "note": "Use the vertical height, not the length of the slope."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -9.8 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "A loss of 9.8 × 10³ J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the kinetic energy gained and the energy transferred to other stores.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(50)(16)^{2} = 6400\\,\\mathrm{J}",
+                "note": "The skier started from rest, so this is the gain."
+              },
+              {
+                "tex": "E_{\\text{other}} = 3.4 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "3.4 × 10³ J transferred to the thermal store by friction and air resistance. The total energy is unchanged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring launches a 0.10 kg toy vertically upwards. The spring stores 0.50 J and transfers all of it to the toy. The toy starts from rest at the launch point. Air resistance is ignored. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed as the toy leaves the spring.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}mv^{2} = 0.50",
+                "note": "The elastic store becomes the kinetic store."
+              },
+              {
+                "tex": "v = 3.2\\,\\mathrm{m\\,s^{-1}}",
+                "note": "3.2 m s⁻¹ upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the greatest height above the launch point.",
+            "steps": [
+              {
+                "tex": "mgh = 0.50",
+                "note": "At the top the kinetic energy has returned to the gravitational store."
+              },
+              {
+                "tex": "h = 0.51\\,\\mathrm{m}",
+                "note": "0.51 m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A block of mass 2.0 kg slides from rest down a smooth slope. The vertical drop is 1.5 m. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the speed at the bottom is 5.4 m s⁻¹.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{2g\\Delta h} = \\sqrt{2(9.81)(1.5)}",
+                "note": "On a smooth slope the gravitational loss becomes kinetic energy. The mass cancels."
+              },
+              {
+                "tex": "v = 5.4\\,\\mathrm{m\\,s^{-1}}",
+                "note": "5.4 m s⁻¹, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the length of the slope is not needed.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+                "note": "Only the vertical change enters."
+              },
+              {
+                "tex": "\\text{no friction, so loss} = \\text{gain}",
+                "note": "The path length would matter if friction did work along the slope. Here it does not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An electric motor is supplied with 3.00 × 10² J and lifts an 8.0 kg load through 2.5 m at constant speed. Take g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gain in gravitational potential energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (8.0)(9.81)(2.5)",
+                "note": "This is the useful energy transferred to the gravitational store."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 196\\,\\mathrm{J}",
+                "note": "196 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy transferred to other stores and name one.",
+            "steps": [
+              {
+                "tex": "E_{\\text{other}} = 300 - 196",
+                "note": "The input is not all stored gravitationally. Use the unrounded 196.2 J before the final rounding if you keep 3 significant figures."
+              },
+              {
+                "tex": "E_{\\text{other}} = 104\\,\\mathrm{J}",
+                "note": "104 J to the thermal store in the motor. Total energy is conserved."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student says the energy of a bouncing ball is lost when each bounce is lower than the one before."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain where the energy has been transferred.",
+            "steps": [
+              {
+                "tex": "\\text{thermal store of the ball and the ground}",
+                "note": "The ball and the ground warm slightly. Some energy is also transferred by sound."
+              },
+              {
+                "tex": "\\text{the gravitational and kinetic stores decrease}",
+                "note": "The ball does not return to the same height, so those stores hold less after each bounce."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the principle correctly.",
+            "steps": [
+              {
+                "tex": "\\text{total energy is conserved}",
+                "note": "Energy is transferred between stores. It is not destroyed."
+              },
+              {
+                "tex": "\\text{do not say the energy disappeared}",
+                "note": "Name the store that gained it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A trolley of mass 0.50 kg moving at 4.0 m s⁻¹ on a smooth level track hits a spring and stops briefly as the spring reaches its greatest compression."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy stored in the spring at that instant.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(0.50)(4.0)^{2}",
+                "note": "The track is smooth and level, so this kinetic energy becomes elastic energy."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 4.0\\,\\mathrm{J}",
+                "note": "4.0 J in the elastic store."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the kinetic energy of the trolley at that instant.",
+            "steps": [
+              {
+                "tex": "v = 0",
+                "note": "The trolley stops briefly at the greatest compression."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 0\\,\\mathrm{J}",
+                "note": "The energy is in the elastic store, not the kinetic store."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball of mass 0.30 kg is dropped from rest through 2.0 m. Air resistance is ignored. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (0.30)(9.81)(2.0)",
+                "note": "The gravitational store loses mg times the height drop."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -5.9\\,\\mathrm{J}",
+                "note": "A loss of 5.9 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed at the bottom.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}mv^{2} = mgh",
+                "note": "With no air resistance, the lost gravitational energy becomes kinetic energy."
+              },
+              {
+                "tex": "v = 6.3\\,\\mathrm{m\\,s^{-1}}",
+                "note": "6.3 m s⁻¹ downwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A pendulum bob of mass 0.20 kg is pulled aside so that it rises 0.15 m, then let go from rest. Air resistance is ignored. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gravitational energy lost in reaching the lowest point.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (0.20)(9.81)(0.15)",
+                "note": "The vertical drop to the bottom is 0.15 m."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -0.29\\,\\mathrm{J}",
+                "note": "A loss of 0.29 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the speed at the lowest point.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{2g\\Delta h}",
+                "note": "The lost gravitational energy becomes kinetic energy."
+              },
+              {
+                "tex": "v = 1.72\\,\\mathrm{m\\,s^{-1}}",
+                "note": "1.72 m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A skier of mass 50 kg starts from rest and drops a vertical height of 20 m. The speed at the bottom is 16 m s⁻¹. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the loss of gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (50)(9.81)(20)",
+                "note": "Use the vertical height."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = -9.8 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "A loss of about 9800 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the kinetic energy gained and the energy moved to other stores.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(50)(16)^{2} = 6400\\,\\mathrm{J}",
+                "note": "The skier started still, so this is the gain."
+              },
+              {
+                "tex": "E_{\\text{other}} = 3.4 \\times 10^{3}\\,\\mathrm{J}",
+                "note": "About 3400 J has gone to heating. The total energy is unchanged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A spring launches a 0.10 kg toy straight up. The spring stores 0.50 J and gives all of it to the toy. The toy starts still at the launch point. Air resistance is ignored. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed as the toy leaves the spring.",
+            "steps": [
+              {
+                "tex": "\\tfrac{1}{2}mv^{2} = 0.50",
+                "note": "The spring's energy becomes kinetic energy."
+              },
+              {
+                "tex": "v = 3.2\\,\\mathrm{m\\,s^{-1}}",
+                "note": "3.2 m s⁻¹ upwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the greatest height above the launch point.",
+            "steps": [
+              {
+                "tex": "mgh = 0.50",
+                "note": "At the top the kinetic energy has become gravitational energy."
+              },
+              {
+                "tex": "h = 0.51\\,\\mathrm{m}",
+                "note": "0.51 m."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A block of mass 2.0 kg slides from rest down a smooth slope. The vertical drop is 1.5 m. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the speed at the bottom is 5.4 m s⁻¹.",
+            "steps": [
+              {
+                "tex": "v = \\sqrt{2g\\Delta h} = \\sqrt{2(9.81)(1.5)}",
+                "note": "On a smooth slope the lost gravitational energy becomes kinetic energy."
+              },
+              {
+                "tex": "v = 5.4\\,\\mathrm{m\\,s^{-1}}",
+                "note": "5.4 m s⁻¹, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the length of the slope is not needed.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+                "note": "Only the vertical drop enters."
+              },
+              {
+                "tex": "\\text{no friction, so loss} = \\text{gain}",
+                "note": "The slope length would matter if friction took energy. Here it does not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An electric motor is supplied with 3.00 × 10² J and lifts an 8.0 kg load through 2.5 m at a steady speed. Use g = 9.81 N kg⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the gain in gravitational energy.",
+            "steps": [
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = (8.0)(9.81)(2.5)",
+                "note": "This is the useful energy given to the gravitational store."
+              },
+              {
+                "tex": "\\Delta E_{\\mathrm{grav}} = 196\\,\\mathrm{J}",
+                "note": "196 J."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the energy moved to other stores and name one.",
+            "steps": [
+              {
+                "tex": "E_{\\text{other}} = 300 - 196",
+                "note": "The input is not all stored as gravitational energy."
+              },
+              {
+                "tex": "E_{\\text{other}} = 104\\,\\mathrm{J}",
+                "note": "104 J to heating in the motor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student says the energy of a bouncing ball is lost when each bounce is lower than the one before."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain where the energy has gone.",
+            "steps": [
+              {
+                "tex": "\\text{thermal store of the ball and the ground}",
+                "note": "The ball and the ground warm a little. Some energy also goes to sound."
+              },
+              {
+                "tex": "\\text{the gravitational and kinetic stores decrease}",
+                "note": "The ball does not get back to the same height."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the principle correctly.",
+            "steps": [
+              {
+                "tex": "\\text{total energy is conserved}",
+                "note": "Energy moves between stores. It is not destroyed."
+              },
+              {
+                "tex": "\\text{do not say the energy disappeared}",
+                "note": "Say which store gained it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A trolley of mass 0.50 kg moving at 4.0 m s⁻¹ on a smooth flat track hits a spring and stops for an instant when the spring is most compressed."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the energy stored in the spring at that instant.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k}} = \\tfrac{1}{2}(0.50)(4.0)^{2}",
+                "note": "The track is smooth and flat, so this kinetic energy becomes spring energy."
+              },
+              {
+                "tex": "E_{\\mathrm{el}} = 4.0\\,\\mathrm{J}",
+                "note": "4.0 J in the spring."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the kinetic energy of the trolley at that instant.",
+            "steps": [
+              {
+                "tex": "v = 0",
+                "note": "The trolley stops for an instant."
+              },
+              {
+                "tex": "E_{\\mathrm{k}} = 0\\,\\mathrm{J}",
+                "note": "The energy is in the spring, not in the motion."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A trolley of mass 1.20 kg moves at 2.5 m s⁻¹ east."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum.",
+            "steps": [
+              {
+                "tex": "p = mv = (1.20)(2.5)",
+                "note": "Momentum is in the direction of the velocity."
+              },
+              {
+                "tex": "p = 3.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "East. 3.0 kg m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the momentum of the trolley after it has stopped.",
+            "steps": [
+              {
+                "tex": "p = 0",
+                "note": "The velocity is zero, so the momentum is zero whatever the mass."
+              },
+              {
+                "tex": "\\text{the buffer took the change in momentum}",
+                "note": "The wall or buffer exerted a force, so the trolley's momentum changed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball of mass 0.40 kg travels at 8.0 m s⁻¹ north and rebounds at 8.0 m s⁻¹ south. Take north as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum before and after the bounce.",
+            "steps": [
+              {
+                "tex": "p_{\\text{before}} = (0.40)(8.0) = +3.2\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "North is positive."
+              },
+              {
+                "tex": "p_{\\text{after}} = (0.40)(-8.0) = -3.2\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "South is negative. The speed is unchanged but the velocity has reversed."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the change in momentum.",
+            "steps": [
+              {
+                "tex": "\\Delta p = p_{\\text{after}} - p_{\\text{before}} = -3.2 - 3.2",
+                "note": "Change is final minus initial. Do not subtract the speeds only."
+              },
+              {
+                "tex": "\\Delta p = -6.4\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "6.4 kg m s⁻¹ south."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 1500 kg car travels at 12 m s⁻¹. A 0.020 kg bullet travels at 400 m s⁻¹ in the same direction."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate both momenta.",
+            "steps": [
+              {
+                "tex": "p_{\\text{car}} = 1.8 \\times 10^{4}\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "1.8 × 10⁴ kg m s⁻¹ in the direction of travel."
+              },
+              {
+                "tex": "p_{\\text{bullet}} = 8.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "8.0 kg m s⁻¹ in the same direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the faster bullet does not have more momentum.",
+            "steps": [
+              {
+                "tex": "p = mv",
+                "note": "Momentum depends on mass as well as on velocity."
+              },
+              {
+                "tex": "1500 \\times 12 \\gg 0.020 \\times 400",
+                "note": "The car's much larger mass more than makes up for its smaller speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An object of mass 6.0 kg has momentum 15 kg m s⁻¹ west."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{p}{m} = \\dfrac{15}{6.0}",
+                "note": "Rearrange p = mv. The direction stays with the momentum."
+              },
+              {
+                "tex": "v = 2.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "West."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State an equivalent unit for kg m s⁻¹.",
+            "steps": [
+              {
+                "tex": "1\\,\\mathrm{kg\\,m\\,s^{-1}} = 1\\,\\mathrm{N\\,s}",
+                "note": "Because 1 N = 1 kg m s⁻², a newton second is a kilogram metre per second."
+              },
+              {
+                "tex": "\\text{not the newton}",
+                "note": "The newton is kg m s⁻². Momentum is not a force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A stationary truck has mass 2.0 × 10³ kg."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State its momentum.",
+            "steps": [
+              {
+                "tex": "v = 0",
+                "note": "Stationary means the velocity is zero."
+              },
+              {
+                "tex": "p = 0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "The momentum is zero."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the large mass does not give the truck momentum.",
+            "steps": [
+              {
+                "tex": "p = mv = m \\times 0",
+                "note": "A factor of zero makes the product zero."
+              },
+              {
+                "tex": "\\text{mass alone is not momentum}",
+                "note": "Momentum needs a velocity. Mass is only one of the two factors."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A cyclist and bicycle have a total mass of 80 kg. The velocity changes from 3.0 m s⁻¹ to 8.0 m s⁻¹, both forwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the initial momentum.",
+            "steps": [
+              {
+                "tex": "p = (80)(3.0)",
+                "note": "Use the total mass and the initial velocity."
+              },
+              {
+                "tex": "p = 240\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the change in momentum.",
+            "steps": [
+              {
+                "tex": "\\Delta p = m\\Delta v = (80)(8.0 - 3.0)",
+                "note": "Final momentum minus initial momentum."
+              },
+              {
+                "tex": "\\Delta p = 400\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "Forwards. The final momentum is 640 kg m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Walker A has mass 70 kg and velocity 1.5 m s⁻¹ east. Walker B has mass 50 kg and velocity 1.5 m s⁻¹ west. Take east as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum of each walker.",
+            "steps": [
+              {
+                "tex": "p_{\\mathrm{A}} = 105\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "East, so positive. 105 kg m s⁻¹."
+              },
+              {
+                "tex": "p_{\\mathrm{B}} = -75\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "West, so negative. 75 kg m s⁻¹ west."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the total momentum.",
+            "steps": [
+              {
+                "tex": "p = 105 + (-75)",
+                "note": "Add the signed momenta. Do not add the sizes only."
+              },
+              {
+                "tex": "p = 30\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "30 kg m s⁻¹ east."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student writes the momentum of a 0.50 kg ball moving at 6.0 m s⁻¹ as 3 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum with the correct unit.",
+            "steps": [
+              {
+                "tex": "p = (0.50)(6.0)",
+                "note": "The size of the student's number happens to be right. The unit is not."
+              },
+              {
+                "tex": "p = 3.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "In the direction of the velocity."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the newton is the wrong unit.",
+            "steps": [
+              {
+                "tex": "1\\,\\mathrm{N} = 1\\,\\mathrm{kg\\,m\\,s^{-2}}",
+                "note": "The newton is the unit of force."
+              },
+              {
+                "tex": "p = mv \\Rightarrow \\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "Velocity brings s⁻¹, not s⁻². Momentum is not a force."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A trolley of mass 1.20 kg moves at 2.5 m s⁻¹ east."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum.",
+            "steps": [
+              {
+                "tex": "p = mv = (1.20)(2.5)",
+                "note": "Momentum points the same way as the velocity."
+              },
+              {
+                "tex": "p = 3.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "East. 3.0 kg m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the momentum of the trolley after it has stopped.",
+            "steps": [
+              {
+                "tex": "p = 0",
+                "note": "It is still, so the momentum is zero."
+              },
+              {
+                "tex": "\\text{the buffer took the change in momentum}",
+                "note": "The buffer took the change in momentum."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A ball of mass 0.40 kg travels at 8.0 m s⁻¹ north and bounces back at 8.0 m s⁻¹ south. North is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum before and after the bounce.",
+            "steps": [
+              {
+                "tex": "p_{\\text{before}} = (0.40)(8.0) = +3.2\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "North is positive, so this momentum is positive."
+              },
+              {
+                "tex": "p_{\\text{after}} = (0.40)(-8.0) = -3.2\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "South is negative. The speed is the same, but the direction has flipped."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the change in momentum.",
+            "steps": [
+              {
+                "tex": "\\Delta p = p_{\\text{after}} - p_{\\text{before}} = -3.2 - 3.2",
+                "note": "Final minus initial. Do not just subtract the speeds."
+              },
+              {
+                "tex": "\\Delta p = -6.4\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "6.4 kg m s⁻¹ south."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 1500 kg car travels at 12 m s⁻¹. A 0.020 kg bullet travels at 400 m s⁻¹ in the same direction."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate both momenta.",
+            "steps": [
+              {
+                "tex": "p_{\\text{car}} = 1.8 \\times 10^{4}\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "The car's momentum is 1.8 × 10⁴ kg m s⁻¹ forwards."
+              },
+              {
+                "tex": "p_{\\text{bullet}} = 8.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "The bullet's momentum is 8.0 kg m s⁻¹ the same way."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the faster bullet does not have more momentum.",
+            "steps": [
+              {
+                "tex": "p = mv",
+                "note": "Momentum depends on mass as well as on speed."
+              },
+              {
+                "tex": "1500 \\times 12 \\gg 0.020 \\times 400",
+                "note": "The car is so much heavier that its momentum is larger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "An object of mass 6.0 kg has momentum 15 kg m s⁻¹ west."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the velocity.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{p}{m} = \\dfrac{15}{6.0}",
+                "note": "Divide the momentum by the mass. The direction stays west."
+              },
+              {
+                "tex": "v = 2.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "West."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State another unit that means the same as kg m s⁻¹.",
+            "steps": [
+              {
+                "tex": "1\\,\\mathrm{kg\\,m\\,s^{-1}} = 1\\,\\mathrm{N\\,s}",
+                "note": "A newton second is the same as a kilogram metre per second."
+              },
+              {
+                "tex": "\\text{not the newton}",
+                "note": "The newton is a force. Momentum is not a force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A stationary truck has mass 2.0 × 10³ kg."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State its momentum.",
+            "steps": [
+              {
+                "tex": "v = 0",
+                "note": "Stationary means it is not moving."
+              },
+              {
+                "tex": "p = 0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "The momentum is zero."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the large mass does not give the truck momentum.",
+            "steps": [
+              {
+                "tex": "p = mv = m \\times 0",
+                "note": "Anything times zero is zero."
+              },
+              {
+                "tex": "\\text{mass alone is not momentum}",
+                "note": "You need a velocity as well as a mass."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A cyclist and bicycle have a total mass of 80 kg. The velocity changes from 3.0 m s⁻¹ to 8.0 m s⁻¹, both forwards."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the starting momentum.",
+            "steps": [
+              {
+                "tex": "p = (80)(3.0)",
+                "note": "Use the total mass and the start velocity."
+              },
+              {
+                "tex": "p = 240\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "Forwards."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the change in momentum.",
+            "steps": [
+              {
+                "tex": "\\Delta p = m\\Delta v = (80)(8.0 - 3.0)",
+                "note": "End momentum minus start momentum."
+              },
+              {
+                "tex": "\\Delta p = 400\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "Forwards. The end momentum is 640 kg m s⁻¹."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Walker A has mass 70 kg and velocity 1.5 m s⁻¹ east. Walker B has mass 50 kg and velocity 1.5 m s⁻¹ west. East is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum of each walker.",
+            "steps": [
+              {
+                "tex": "p_{\\mathrm{A}} = 105\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "East, so positive."
+              },
+              {
+                "tex": "p_{\\mathrm{B}} = -75\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "West, so negative."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the total momentum.",
+            "steps": [
+              {
+                "tex": "p = 105 + (-75)",
+                "note": "Add them with their signs. Do not just add 105 and 75."
+              },
+              {
+                "tex": "p = 30\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "30 kg m s⁻¹ east."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student writes the momentum of a 0.50 kg ball moving at 6.0 m s⁻¹ as 3 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the momentum with the correct unit.",
+            "steps": [
+              {
+                "tex": "p = (0.50)(6.0)",
+                "note": "The number 3 happens to be right. The unit is not."
+              },
+              {
+                "tex": "p = 3.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "In the direction the ball is moving."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why the newton is the wrong unit.",
+            "steps": [
+              {
+                "tex": "1\\,\\mathrm{N} = 1\\,\\mathrm{kg\\,m\\,s^{-2}}",
+                "note": "The newton is a unit of force."
+              },
+              {
+                "tex": "p = mv \\Rightarrow \\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "Speed brings per second, not per second squared. Momentum is not a force."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

@@ -28,6 +28,344 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "A rope at 15° to the horizontal has tension 36 N. Resolve the tension. The rope is the only force being resolved."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = F\\cos 15^{\\circ}",
+                "note": "The angle is with the horizontal, so the horizontal side is adjacent."
+              },
+              {
+                "tex": "F_x = 36\\cos 15^{\\circ}",
+                "note": "The component is still a force, in newtons."
+              },
+              {
+                "tex": "F_x = 34.8\\,\\mathrm{N}",
+                "note": "Horizontal. Quoted to 3 s.f. from the trigonometric value."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = F\\sin 15^{\\circ}",
+                "note": "The vertical side is opposite the angle with the horizontal."
+              },
+              {
+                "tex": "F_y = 36\\sin 15^{\\circ}",
+                "note": "Do not swap sine and cosine."
+              },
+              {
+                "tex": "F_y = 9.32\\,\\mathrm{N}",
+                "note": "Vertical. Also to 3 s.f., matching part (a)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A stay makes 55° with the horizontal. The tension in the stay is 70 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = 70\\cos 55^{\\circ}",
+                "note": "Adjacent to the angle with the horizontal."
+              },
+              {
+                "tex": "F_x = 40.2\\,\\mathrm{N}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = 70\\sin 55^{\\circ}",
+                "note": "Opposite the angle. At 55° this component is larger than the horizontal one."
+              },
+              {
+                "tex": "F_y = 57.3\\,\\mathrm{N}",
+                "note": "Vertical. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "The horizontal component of a 60 N force is 30 N. The force is above the horizontal."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Determine the angle between the force and the horizontal.",
+            "steps": [
+              {
+                "tex": "\\cos\\theta = \\dfrac{F_x}{F} = \\dfrac{30}{60}",
+                "note": "The horizontal component is adjacent, so it equals F cos θ."
+              },
+              {
+                "tex": "\\cos\\theta = 0.50",
+                "note": "The force is above the horizontal, so θ is between 0° and 90°."
+              },
+              {
+                "tex": "\\theta = 60^\\circ",
+                "note": "cos 60° = 0.50 exactly."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = 60\\sin 60^{\\circ}",
+                "note": "Opposite the angle found in (a). Do not use 30 N again as if it were the vertical component."
+              },
+              {
+                "tex": "F_y = 52.0\\,\\mathrm{N}",
+                "note": "Vertical. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A block of weight 25 N is on a smooth slope at 28° to the horizontal. Resolve the weight parallel and perpendicular to the slope."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the component of the weight down the slope.",
+            "steps": [
+              {
+                "tex": "W_{\\parallel} = 25\\sin 28^{\\circ}",
+                "note": "The angle of the slope is the angle between the weight and the perpendicular to the slope. Down the slope is the opposite side."
+              },
+              {
+                "tex": "W_{\\parallel} = 11.7\\,\\mathrm{N}",
+                "note": "Down the slope. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the component perpendicular to the slope.",
+            "steps": [
+              {
+                "tex": "W_{\\perp} = 25\\cos 28^{\\circ}",
+                "note": "This component is into the slope. On a smooth slope there is no friction, but the normal force still balances this component."
+              },
+              {
+                "tex": "W_{\\perp} = 22.1\\,\\mathrm{N}",
+                "note": "Into the slope, perpendicular to the surface. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "Two perpendicular components of one force are 5.0 N and 12 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the size of the force.",
+            "steps": [
+              {
+                "tex": "F = \\sqrt{5.0^{2} + 12^{2}}",
+                "note": "Perpendicular components rebuild the original force by Pythagoras."
+              },
+              {
+                "tex": "F = 13\\,\\mathrm{N}",
+                "note": "This is the size. The direction is in (b)."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the angle between the force and the 5.0 N component.",
+            "steps": [
+              {
+                "tex": "\\tan\\theta = \\dfrac{12}{5.0}",
+                "note": "The 12 N component is opposite the angle next to the 5.0 N component."
+              },
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{12}{5.0}\\right)",
+                "note": "The angle is acute."
+              },
+              {
+                "tex": "\\theta = 67.4^\\circ",
+                "note": "3 s.f. The 5.0 N component is the adjacent side, not the hypotenuse."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A cable is at 40° to the vertical. The tension is 90 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = F\\cos 40^{\\circ}",
+                "note": "The given angle is with the vertical, so the vertical side is adjacent."
+              },
+              {
+                "tex": "F_y = 90\\cos 40^{\\circ}",
+                "note": "Do not assume that cosine always means horizontal."
+              },
+              {
+                "tex": "F_y = 68.9\\,\\mathrm{N}",
+                "note": "Vertical. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Explain why using 90 cos 40° for the horizontal component would be wrong.",
+            "steps": [
+              {
+                "tex": "F_x = F\\sin 40^{\\circ}",
+                "note": "The horizontal side is opposite the angle with the vertical."
+              },
+              {
+                "tex": "F_x = 57.9\\,\\mathrm{N}",
+                "note": "Horizontal. 90 cos 40° is the vertical component already found, so reusing it would swap the two sides."
+              },
+              {
+                "tex": "\\text{cosine is the adjacent side}",
+                "note": "The rule follows the angle you were given. It does not follow a fixed axis."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A force of 150 N acts at 22° to the horizontal. A student uses sine for the horizontal component."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = 150\\cos 22^{\\circ}",
+                "note": "The angle is with the horizontal, so the horizontal component is adjacent."
+              },
+              {
+                "tex": "F_x = 139\\,\\mathrm{N}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "State the value the student gets and explain why it is the vertical component instead.",
+            "steps": [
+              {
+                "tex": "150\\sin 22^{\\circ}",
+                "note": "Sine gives the side opposite the angle with the horizontal."
+              },
+              {
+                "tex": "F_y = 56.2\\,\\mathrm{N}",
+                "note": "This is the vertical component. The student labelled a true component with the wrong direction."
+              },
+              {
+                "tex": "\\text{opposite the horizontal angle}",
+                "note": "The value is not meaningless. It is the other component of the same force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A 50 N force acts at 36.9° to the horizontal."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Show that the vertical component is 30 N.",
+            "steps": [
+              {
+                "tex": "F_y = F\\sin 36.9^{\\circ}",
+                "note": "The angle is with the horizontal, so the vertical component is opposite."
+              },
+              {
+                "tex": "F_y = 50\\sin 36.9^{\\circ}",
+                "note": "Substitute before rounding."
+              },
+              {
+                "tex": "F_y = 30.0\\,\\mathrm{N}",
+                "note": "Vertical. 30.0 N agrees with 30 N to 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = 50\\cos 36.9^{\\circ}",
+                "note": "Adjacent to the same angle. A 3-4-5 triangle is the check: 30 N and 40 N."
+              },
+              {
+                "tex": "F_x = 40.0\\,\\mathrm{N}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Swaps sine and cosine.",
         "fix": "Cosine goes with the side next to the angle you were given."
       },
@@ -81,6 +419,344 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A rope is at 15° to the horizontal. The tension is 36 N. Find the two components of this one force."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = F\\cos 15^{\\circ}",
+                "note": "The angle is next to the horizontal side, so use cosine."
+              },
+              {
+                "tex": "F_x = 36\\cos 15^{\\circ}",
+                "note": "36 times cos 15°. The answer is still in newtons."
+              },
+              {
+                "tex": "F_x = 34.8\\,\\mathrm{N}",
+                "note": "Horizontal. Given to 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = F\\sin 15^{\\circ}",
+                "note": "The vertical side is opposite the angle, so use sine."
+              },
+              {
+                "tex": "F_y = 36\\sin 15^{\\circ}",
+                "note": "36 times sin 15°. Do not use cosine here."
+              },
+              {
+                "tex": "F_y = 9.32\\,\\mathrm{N}",
+                "note": "Vertical. Also to 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A stay makes an angle of 55° with the horizontal. The tension is 70 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = 70\\cos 55^{\\circ}",
+                "note": "Cosine, because the horizontal side is next to the 55° angle."
+              },
+              {
+                "tex": "F_x = 40.2\\,\\mathrm{N}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = 70\\sin 55^{\\circ}",
+                "note": "Sine gives the vertical component. It is the larger one here."
+              },
+              {
+                "tex": "F_y = 57.3\\,\\mathrm{N}",
+                "note": "Vertical. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A 60 N force is above the horizontal. Its horizontal component is 30 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Determine the angle between the force and the horizontal.",
+            "steps": [
+              {
+                "tex": "\\cos\\theta = \\dfrac{F_x}{F} = \\dfrac{30}{60}",
+                "note": "Adjacent over hypotenuse is cosine. 30 divided by 60."
+              },
+              {
+                "tex": "\\cos\\theta = 0.50",
+                "note": "Cosine is 0.50. The angle is acute."
+              },
+              {
+                "tex": "\\theta = 60^\\circ",
+                "note": "The angle whose cosine is 0.50 is 60°."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = 60\\sin 60^{\\circ}",
+                "note": "Use sine of 60° with the 60 N force."
+              },
+              {
+                "tex": "F_y = 52.0\\,\\mathrm{N}",
+                "note": "Vertical. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A block of weight 25 N is on a smooth slope at 28° to the horizontal. Split the weight into a part down the slope and a part at right angles to the slope."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the component of the weight down the slope.",
+            "steps": [
+              {
+                "tex": "W_{\\parallel} = 25\\sin 28^{\\circ}",
+                "note": "Down the slope uses sine of the slope angle."
+              },
+              {
+                "tex": "W_{\\parallel} = 11.7\\,\\mathrm{N}",
+                "note": "Down the slope. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the component at right angles to the slope.",
+            "steps": [
+              {
+                "tex": "W_{\\perp} = 25\\cos 28^{\\circ}",
+                "note": "At right angles to the slope, use cosine."
+              },
+              {
+                "tex": "W_{\\perp} = 22.1\\,\\mathrm{N}",
+                "note": "Straight into the slope. 3 s.f."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "One force has been split into two perpendicular components, 5.0 N and 12 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the size of the force.",
+            "steps": [
+              {
+                "tex": "F = \\sqrt{5.0^{2} + 12^{2}}",
+                "note": "The two components are at right angles, so use Pythagoras."
+              },
+              {
+                "tex": "F = 13\\,\\mathrm{N}",
+                "note": "This is the size of the original force."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the angle between the force and the 5.0 N component.",
+            "steps": [
+              {
+                "tex": "\\tan\\theta = \\dfrac{12}{5.0}",
+                "note": "Opposite over adjacent is 12 divided by 5.0."
+              },
+              {
+                "tex": "\\theta = \\tan^{-1}\\left(\\dfrac{12}{5.0}\\right)",
+                "note": "Use tan inverse."
+              },
+              {
+                "tex": "\\theta = 67.4^\\circ",
+                "note": "3 s.f. This angle is next to the 5.0 N component."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 6,
+        "stemBlocks": [
+          "A cable is at 40° to the vertical. The tension is 90 N."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Calculate the vertical component.",
+            "steps": [
+              {
+                "tex": "F_y = F\\cos 40^{\\circ}",
+                "note": "The angle is next to the vertical, so the vertical component uses cosine."
+              },
+              {
+                "tex": "F_y = 90\\cos 40^{\\circ}",
+                "note": "90 times cos 40°. Cosine is not automatically the horizontal part."
+              },
+              {
+                "tex": "F_y = 68.9\\,\\mathrm{N}",
+                "note": "Vertical. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Explain why 90 cos 40° is not the horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = F\\sin 40^{\\circ}",
+                "note": "The horizontal side is across from the angle, so it uses sine."
+              },
+              {
+                "tex": "F_x = 57.9\\,\\mathrm{N}",
+                "note": "Horizontal. 90 cos 40° is the vertical component, not this one."
+              },
+              {
+                "tex": "\\text{cosine is the adjacent side}",
+                "note": "Cosine belongs to the side next to the angle you were given."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A force of 150 N acts at 22° to the horizontal. A student uses sine for the horizontal component."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the correct horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = 150\\cos 22^{\\circ}",
+                "note": "The angle is next to the horizontal, so use cosine."
+              },
+              {
+                "tex": "F_x = 139\\,\\mathrm{N}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "State the value the student gets, and explain why that value is the vertical component.",
+            "steps": [
+              {
+                "tex": "150\\sin 22^{\\circ}",
+                "note": "Sine gives the side across from the 22° angle."
+              },
+              {
+                "tex": "F_y = 56.2\\,\\mathrm{N}",
+                "note": "This is the vertical component. The arithmetic is the vertical one, with the wrong name."
+              },
+              {
+                "tex": "\\text{opposite the horizontal angle}",
+                "note": "The number is useful, but it is not the horizontal component."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 5,
+        "stemBlocks": [
+          "A 50 N force acts at 36.9° to the horizontal."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 3,
+            "ask": "Show that the vertical component is 30 N.",
+            "steps": [
+              {
+                "tex": "F_y = F\\sin 36.9^{\\circ}",
+                "note": "Vertical is opposite the angle, so use sine."
+              },
+              {
+                "tex": "F_y = 50\\sin 36.9^{\\circ}",
+                "note": "50 times sin 36.9°."
+              },
+              {
+                "tex": "F_y = 30.0\\,\\mathrm{N}",
+                "note": "Vertical. To 3 s.f. this is 30.0 N, which shows 30 N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the horizontal component.",
+            "steps": [
+              {
+                "tex": "F_x = 50\\cos 36.9^{\\circ}",
+                "note": "Use cosine for the horizontal side. 30 and 40 fit a 3-4-5 pattern."
+              },
+              {
+                "tex": "F_x = 40.0\\,\\mathrm{N}",
+                "note": "Horizontal. 3 s.f."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up sine and cosine.",
         "fix": "Cosine is the side next to the angle."

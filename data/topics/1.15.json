@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A force of 24 N acts at right angles to a spanner, 0.25 m from the nut. The force turns the nut clockwise."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the moment about the nut.",
+            "steps": [
+              {
+                "tex": "\\text{moment} = Fx = (24)(0.25)",
+                "note": "The force is already perpendicular to the line from the pivot."
+              },
+              {
+                "tex": "M = 6.0\\,\\mathrm{N\\,m}",
+                "note": "6.0 N m clockwise. A moment needs a sense as well as a size."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State why the sense of the moment must be given.",
+            "steps": [
+              {
+                "tex": "\\text{a moment is clockwise or anticlockwise}",
+                "note": "The size alone does not say which way the nut turns."
+              },
+              {
+                "tex": "\\text{here the sense is clockwise}",
+                "note": "The question states that the force turns the nut clockwise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The same 24 N force is 0.25 m from the nut, but it acts at 30° to the spanner rather than at right angles."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the perpendicular distance from the nut to the line of the force.",
+            "steps": [
+              {
+                "tex": "x = (0.25)\\sin 30^\\circ",
+                "note": "Only the perpendicular distance is used in the moment."
+              },
+              {
+                "tex": "x = 0.125\\,\\mathrm{m}",
+                "note": "0.125 m, because sin 30° is exactly 0.5."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the moment about the nut.",
+            "steps": [
+              {
+                "tex": "M = (24)(0.125)",
+                "note": "Use the perpendicular distance, not 0.25 m."
+              },
+              {
+                "tex": "M = 3.0\\,\\mathrm{N\\,m}",
+                "note": "Smaller than 6.0 N m because the force is not fully perpendicular."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A gate needs a moment of 40 N m about the hinge to start moving. The hand pushes at right angles to the gate."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force needed 0.80 m from the hinge.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{M}{x} = \\dfrac{40}{0.80}",
+                "note": "The push is perpendicular, so x is the distance from the hinge."
+              },
+              {
+                "tex": "F = 50\\,\\mathrm{N}",
+                "note": "At right angles to the gate."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the force needed 0.40 m from the hinge.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{40}{0.40}",
+                "note": "Halving the perpendicular distance doubles the force for the same moment."
+              },
+              {
+                "tex": "F = 100\\,\\mathrm{N}",
+                "note": "Still at right angles to the gate."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A child of weight 300 N sits on a see-saw, 1.5 m from the pivot. The child's weight acts vertically."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the moment of the child's weight about the pivot.",
+            "steps": [
+              {
+                "tex": "M = (300)(1.5)",
+                "note": "The horizontal distance from the pivot to the vertical weight is 1.5 m."
+              },
+              {
+                "tex": "M = 450\\,\\mathrm{N\\,m}",
+                "note": "The sense is the way the child turns the see-saw."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the moment if the child sits on the pivot.",
+            "steps": [
+              {
+                "tex": "x = 0",
+                "note": "The line of the weight passes through the pivot."
+              },
+              {
+                "tex": "M = 0\\,\\mathrm{N\\,m}",
+                "note": "A force through the pivot has no moment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A trapdoor of weight 80 N is horizontal. Its centre of gravity is 0.40 m horizontally from the hinge. The weight acts vertically."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the moment of the weight about the hinge.",
+            "steps": [
+              {
+                "tex": "M = (80)(0.40)",
+                "note": "The perpendicular distance from the hinge to the vertical weight is 0.40 m."
+              },
+              {
+                "tex": "M = 32\\,\\mathrm{N\\,m}",
+                "note": "This moment tends to close, or open, the trapdoor depending on which side is hinged. The size is 32 N m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why a force whose line passes through the hinge adds no moment.",
+            "steps": [
+              {
+                "tex": "x = 0",
+                "note": "The perpendicular distance from the hinge to that line is zero."
+              },
+              {
+                "tex": "M = F \\times 0 = 0",
+                "note": "No perpendicular distance means no moment, however large the force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wheel nut needs a moment of 45 N m. A mechanic can push with 150 N at right angles to the wrench."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the minimum length of the wrench.",
+            "steps": [
+              {
+                "tex": "x = \\dfrac{M}{F} = \\dfrac{45}{150}",
+                "note": "The push is perpendicular, so the wrench length is the perpendicular distance."
+              },
+              {
+                "tex": "x = 0.30\\,\\mathrm{m}",
+                "note": "0.30 m from the nut to the hand."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why a longer wrench makes the job easier.",
+            "steps": [
+              {
+                "tex": "M = Fx",
+                "note": "For a required moment, a larger perpendicular distance needs a smaller force."
+              },
+              {
+                "tex": "\\text{the mechanic's 150 N then gives more than } 45\\,\\mathrm{N\\,m}",
+                "note": "Any extra length increases the moment if the force stays 150 N and stays perpendicular."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A rod is pivoted at one end. A force of 10 N acts upwards at right angles, 0.60 m from the pivot, turning the rod anticlockwise. A force of 8.0 N acts downwards at right angles, 0.50 m from the pivot, turning the rod clockwise."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate each moment.",
+            "steps": [
+              {
+                "tex": "M_1 = (10)(0.60) = 6.0\\,\\mathrm{N\\,m\\ anticlockwise}",
+                "note": "Perpendicular distance 0.60 m."
+              },
+              {
+                "tex": "M_2 = (8.0)(0.50) = 4.0\\,\\mathrm{N\\,m\\ clockwise}",
+                "note": "Perpendicular distance 0.50 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the resultant moment.",
+            "steps": [
+              {
+                "tex": "M = 6.0 - 4.0",
+                "note": "Take anticlockwise as positive, then subtract the clockwise moment."
+              },
+              {
+                "tex": "M = 2.0\\,\\mathrm{N\\,m}",
+                "note": "2.0 N m anticlockwise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force of 36 N acts at the end of a rod of length 0.40 m. The force is parallel to the rod and directed towards the pivot at the other end."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the moment of this force about the pivot.",
+            "steps": [
+              {
+                "tex": "x = 0",
+                "note": "The line of action passes through the pivot."
+              },
+              {
+                "tex": "M = 0\\,\\mathrm{N\\,m}",
+                "note": "The moment is zero."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why 36 × 0.40 is not the moment.",
+            "steps": [
+              {
+                "tex": "0.40\\,\\mathrm{m\\ is\\ not\\ perpendicular\\ to\\ the\\ force}",
+                "note": "That distance is along the force, not the gap between the pivot and the force's line."
+              },
+              {
+                "tex": "M = F \\times 0 = 0",
+                "note": "Using 14.4 N m would invent a perpendicular distance that is not there."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force of 24 N acts at right angles to a spanner, 0.25 m from the nut. The force turns the nut clockwise."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the moment about the nut.",
+            "steps": [
+              {
+                "tex": "\\text{moment} = Fx = (24)(0.25)",
+                "note": "The force is already at right angles to the spanner."
+              },
+              {
+                "tex": "M = 6.0\\,\\mathrm{N\\,m}",
+                "note": "6.0 N m clockwise. Say which way it turns."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State why you must say which way the moment turns.",
+            "steps": [
+              {
+                "tex": "\\text{a moment is clockwise or anticlockwise}",
+                "note": "The size alone does not say which way the nut turns."
+              },
+              {
+                "tex": "\\text{here the sense is clockwise}",
+                "note": "The question says the force turns the nut clockwise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The same 24 N force is 0.25 m from the nut, but it acts at 30° to the spanner, not at right angles."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the perpendicular distance from the nut to the line of the force.",
+            "steps": [
+              {
+                "tex": "x = (0.25)\\sin 30^\\circ",
+                "note": "Only the distance straight across to the force's line is used."
+              },
+              {
+                "tex": "x = 0.125\\,\\mathrm{m}",
+                "note": "0.125 m, because sin 30° is 0.5."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the moment about the nut.",
+            "steps": [
+              {
+                "tex": "M = (24)(0.125)",
+                "note": "Use 0.125 m, not the 0.25 m along the spanner."
+              },
+              {
+                "tex": "M = 3.0\\,\\mathrm{N\\,m}",
+                "note": "Smaller than 6.0 N m because the force is slanted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A gate needs a moment of 40 N m about the hinge to start moving. The hand pushes at right angles to the gate."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the force needed 0.80 m from the hinge.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{M}{x} = \\dfrac{40}{0.80}",
+                "note": "The push is at right angles, so x is the distance from the hinge."
+              },
+              {
+                "tex": "F = 50\\,\\mathrm{N}",
+                "note": "At right angles to the gate."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the force needed 0.40 m from the hinge.",
+            "steps": [
+              {
+                "tex": "F = \\dfrac{40}{0.40}",
+                "note": "Half the distance means twice the force for the same moment."
+              },
+              {
+                "tex": "F = 100\\,\\mathrm{N}",
+                "note": "Still at right angles to the gate."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A child of weight 300 N sits on a see-saw, 1.5 m from the pivot. The child's weight acts straight down."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the moment of the child's weight about the pivot.",
+            "steps": [
+              {
+                "tex": "M = (300)(1.5)",
+                "note": "The sideways distance from the pivot to the downward weight is 1.5 m."
+              },
+              {
+                "tex": "M = 450\\,\\mathrm{N\\,m}",
+                "note": "Say which way the child turns the see-saw."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the moment if the child sits on the pivot.",
+            "steps": [
+              {
+                "tex": "x = 0",
+                "note": "The weight's line goes through the pivot."
+              },
+              {
+                "tex": "M = 0\\,\\mathrm{N\\,m}",
+                "note": "A force through the pivot has no turning effect."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A trapdoor of weight 80 N is horizontal. Its centre of gravity is 0.40 m sideways from the hinge. The weight acts straight down."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the moment of the weight about the hinge.",
+            "steps": [
+              {
+                "tex": "M = (80)(0.40)",
+                "note": "The straight-across distance from the hinge to the downward weight is 0.40 m."
+              },
+              {
+                "tex": "M = 32\\,\\mathrm{N\\,m}",
+                "note": "The size is 32 N m. It tries to turn the trapdoor about the hinge."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "Explain why a force aimed straight through the hinge adds no moment.",
+            "steps": [
+              {
+                "tex": "x = 0",
+                "note": "There is no sideways gap between the hinge and the force's line."
+              },
+              {
+                "tex": "M = F \\times 0 = 0",
+                "note": "No gap means no turning effect, however large the force."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A wheel nut needs a moment of 45 N m. A mechanic can push with 150 N at right angles to the wrench."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the shortest wrench that will do.",
+            "steps": [
+              {
+                "tex": "x = \\dfrac{M}{F} = \\dfrac{45}{150}",
+                "note": "The push is at right angles, so the wrench length is the distance that matters."
+              },
+              {
+                "tex": "x = 0.30\\,\\mathrm{m}",
+                "note": "0.30 m from the nut to the hand."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why a longer wrench makes the job easier.",
+            "steps": [
+              {
+                "tex": "M = Fx",
+                "note": "For the same turning effect, a longer handle needs a smaller push."
+              },
+              {
+                "tex": "\\text{the mechanic's 150 N then gives more than } 45\\,\\mathrm{N\\,m}",
+                "note": "Extra length gives a bigger moment if the push stays 150 N and at right angles."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A rod is pivoted at one end. A force of 10 N acts upwards at right angles, 0.60 m from the pivot, turning the rod anticlockwise. A force of 8.0 N acts downwards at right angles, 0.50 m from the pivot, turning the rod clockwise."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate each moment.",
+            "steps": [
+              {
+                "tex": "M_1 = (10)(0.60) = 6.0\\,\\mathrm{N\\,m\\ anticlockwise}",
+                "note": "The distance at right angles is 0.60 m."
+              },
+              {
+                "tex": "M_2 = (8.0)(0.50) = 4.0\\,\\mathrm{N\\,m\\ clockwise}",
+                "note": "The distance at right angles is 0.50 m."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the overall moment.",
+            "steps": [
+              {
+                "tex": "M = 6.0 - 4.0",
+                "note": "Anticlockwise is larger, so subtract the clockwise moment."
+              },
+              {
+                "tex": "M = 2.0\\,\\mathrm{N\\,m}",
+                "note": "2.0 N m anticlockwise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A force of 36 N acts at the end of a rod of length 0.40 m. The force is along the rod, towards the pivot at the other end."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the moment of this force about the pivot.",
+            "steps": [
+              {
+                "tex": "x = 0",
+                "note": "The force's line goes straight through the pivot."
+              },
+              {
+                "tex": "M = 0\\,\\mathrm{N\\,m}",
+                "note": "The moment is zero."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why 36 × 0.40 is not the moment.",
+            "steps": [
+              {
+                "tex": "0.40\\,\\mathrm{m\\ is\\ not\\ perpendicular\\ to\\ the\\ force}",
+                "note": "That distance is along the force, not the gap to the force's line."
+              },
+              {
+                "tex": "M = F \\times 0 = 0",
+                "note": "14.4 N m would pretend there is a gap that is not there."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

@@ -18,6 +18,320 @@
     ],
     "examples": [
       {
+        "marks": 4,
+        "stemBlocks": [
+          "Trolley A, mass 1.0 kg, moves at 6.0 m s⁻¹ to the right and sticks to trolley B, mass 2.0 kg, which was at rest. Friction is negligible during the collision. Take right as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the collision.",
+            "steps": [
+              {
+                "tex": "p = (1.0)(6.0) + (2.0)(0)",
+                "note": "B is at rest, so only A contributes."
+              },
+              {
+                "tex": "p = 6.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the common velocity after the collision.",
+            "steps": [
+              {
+                "tex": "(1.0 + 2.0)v = 6.0",
+                "note": "They stick, so one velocity multiplies the total mass. No external resultant force acts along the track."
+              },
+              {
+                "tex": "v = 2.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A bullet of mass 0.050 kg travelling at 200 m s⁻¹ embeds in a block of mass 1.95 kg. The block was at rest on a smooth horizontal surface."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the impact.",
+            "steps": [
+              {
+                "tex": "p = (0.050)(200) + 0",
+                "note": "The block is at rest."
+              },
+              {
+                "tex": "p = 10\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "In the direction of the bullet."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the common speed after the bullet embeds.",
+            "steps": [
+              {
+                "tex": "(0.050 + 1.95)v = 10",
+                "note": "Total mass is 2.00 kg. Momentum is conserved along the surface."
+              },
+              {
+                "tex": "v = 5.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the bullet's original direction."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two skaters are at rest on ice and then push apart. The 50 kg skater moves at 1.2 m s⁻¹ east. The other skater has mass 40 kg. Ignore friction. Take east as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the total momentum before they push apart.",
+            "steps": [
+              {
+                "tex": "p = 0",
+                "note": "Both skaters are at rest, so the total momentum is zero."
+              },
+              {
+                "tex": "\\text{no external horizontal force}",
+                "note": "The pushes are internal to the two-skater system."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the velocity of the 40 kg skater.",
+            "steps": [
+              {
+                "tex": "(50)(1.2) + (40)v = 0",
+                "note": "Total momentum stays zero."
+              },
+              {
+                "tex": "v = -\\dfrac{60}{40}",
+                "note": "The negative sign is west."
+              },
+              {
+                "tex": "v = -1.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "1.5 m s⁻¹ west."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 2.0 kg trolley moving at 4.0 m s⁻¹ to the right collides with a 2.0 kg trolley moving at 1.0 m s⁻¹ to the right. They do not stick. After the collision the first trolley moves at 1.5 m s⁻¹ to the right. Friction is negligible. Take right as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the collision.",
+            "steps": [
+              {
+                "tex": "p = (2.0)(4.0) + (2.0)(1.0)",
+                "note": "Both velocities are to the right, so both are positive."
+              },
+              {
+                "tex": "p = 10\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Determine the velocity of the second trolley after the collision.",
+            "steps": [
+              {
+                "tex": "(2.0)(1.5) + (2.0)v = 10",
+                "note": "Total momentum after equals total momentum before."
+              },
+              {
+                "tex": "v = 3.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A trolley of mass 3.0 kg moving at 2.0 m s⁻¹ hits a wall and rebounds at 1.0 m s⁻¹. Take the original direction as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the change in momentum of the trolley.",
+            "steps": [
+              {
+                "tex": "\\Delta p = m(v - u) = (3.0)(-1.0 - 2.0)",
+                "note": "The rebound velocity is negative."
+              },
+              {
+                "tex": "\\Delta p = -9.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "9.0 kg m s⁻¹ away from the original direction, so towards the wall's push."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the momentum of the trolley alone is not conserved.",
+            "steps": [
+              {
+                "tex": "\\text{the wall exerts an external force}",
+                "note": "Conservation applies to a system with no external resultant force along that line."
+              },
+              {
+                "tex": "\\Delta p_{\\text{trolley}} \\neq 0",
+                "note": "The wall's momentum changes by the opposite amount. The trolley by itself is not an isolated system."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object of mass 0.80 kg moving at 5.0 m s⁻¹ to the right meets an object of mass 0.20 kg moving at 1.0 m s⁻¹ to the left. They stick together. Take right as positive. External forces along the line are negligible."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the collision.",
+            "steps": [
+              {
+                "tex": "p = (0.80)(5.0) + (0.20)(-1.0)",
+                "note": "The leftward velocity is negative."
+              },
+              {
+                "tex": "p = 3.8\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the common velocity.",
+            "steps": [
+              {
+                "tex": "(1.00)v = 3.8",
+                "note": "The total mass is 1.00 kg."
+              },
+              {
+                "tex": "v = 3.8\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person of mass 60 kg stands on a stationary trolley of mass 40 kg. The trolley is free to roll on a level track. The person then walks at 1.0 m s⁻¹ to the right relative to the ground. No external horizontal force acts. Take right as positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the total momentum of the person and the trolley.",
+            "steps": [
+              {
+                "tex": "p = 0",
+                "note": "They started at rest, and no external horizontal force acts."
+              },
+              {
+                "tex": "\\text{the total stays zero}",
+                "note": "Internal forces between the person and the trolley cannot change the total momentum."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the velocity of the trolley relative to the ground.",
+            "steps": [
+              {
+                "tex": "(60)(1.0) + (40)v = 0",
+                "note": "The person's velocity is already relative to the ground, as the question states."
+              },
+              {
+                "tex": "v = -\\dfrac{60}{40}",
+                "note": "The trolley must move left so the momenta cancel."
+              },
+              {
+                "tex": "v = -1.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "1.5 m s⁻¹ to the left."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Trolley A, mass 1.0 kg, moves at 6.0 m s⁻¹ and sticks to trolley B, mass 2.0 kg, which was at rest. A student says momentum was not conserved because the kinetic energy decreased."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy before and after the collision.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k,before}} = \\tfrac{1}{2}(1.0)(6.0)^{2} = 18\\,\\mathrm{J}",
+                "note": "Only A is moving before the collision."
+              },
+              {
+                "tex": "E_{\\mathrm{k,after}} = 6.0\\,\\mathrm{J}",
+                "note": "6.0 J. The common speed is 2.0 m s⁻¹ and the total mass is 3.0 kg."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain how momentum can be conserved when kinetic energy is not.",
+            "steps": [
+              {
+                "tex": "p_{\\text{before}} = p_{\\text{after}} = 6.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "No external resultant force acted along the track, so momentum is conserved."
+              },
+              {
+                "tex": "18\\,\\mathrm{J} - 6.0\\,\\mathrm{J} = 12\\,\\mathrm{J}",
+                "note": "The missing kinetic energy is transferred to the thermal store and to deformation. Energy is not destroyed, and momentum conservation does not require the kinetic energy to stay the same."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +380,320 @@
       }
     ],
     "examples": [
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Trolley A, mass 1.0 kg, moves at 6.0 m s⁻¹ to the right and sticks to trolley B, mass 2.0 kg, which was still. Friction is small enough to ignore during the collision. Right is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the collision.",
+            "steps": [
+              {
+                "tex": "p = (1.0)(6.0) + (2.0)(0)",
+                "note": "B is still, so only A has momentum."
+              },
+              {
+                "tex": "p = 6.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the shared velocity after the collision.",
+            "steps": [
+              {
+                "tex": "(1.0 + 2.0)v = 6.0",
+                "note": "They stick, so they share one velocity. Nothing outside pushes along the track."
+              },
+              {
+                "tex": "v = 2.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A bullet of mass 0.050 kg travelling at 200 m s⁻¹ sticks in a block of mass 1.95 kg. The block was still on a smooth flat surface."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the impact.",
+            "steps": [
+              {
+                "tex": "p = (0.050)(200) + 0",
+                "note": "The block is still."
+              },
+              {
+                "tex": "p = 10\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "In the direction of the bullet."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the shared speed after the bullet sticks in.",
+            "steps": [
+              {
+                "tex": "(0.050 + 1.95)v = 10",
+                "note": "The total mass is 2.00 kg. Momentum stays the same along the surface."
+              },
+              {
+                "tex": "v = 5.0\\,\\mathrm{m\\,s^{-1}}",
+                "note": "In the bullet's original direction."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Two skaters are still on ice and then push apart. The 50 kg skater moves at 1.2 m s⁻¹ east. The other skater has mass 40 kg. Ignore friction. East is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the total momentum before they push apart.",
+            "steps": [
+              {
+                "tex": "p = 0",
+                "note": "Both are still, so the total momentum is zero."
+              },
+              {
+                "tex": "\\text{no external horizontal force}",
+                "note": "The pushes are between the two skaters, so they stay inside the system."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the velocity of the 40 kg skater.",
+            "steps": [
+              {
+                "tex": "(50)(1.2) + (40)v = 0",
+                "note": "The momenta must still add to zero."
+              },
+              {
+                "tex": "v = -\\dfrac{60}{40}",
+                "note": "The minus sign means west."
+              },
+              {
+                "tex": "v = -1.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "1.5 m s⁻¹ west."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A 2.0 kg trolley moving at 4.0 m s⁻¹ to the right hits a 2.0 kg trolley moving at 1.0 m s⁻¹ to the right. They do not stick. Afterwards the first trolley moves at 1.5 m s⁻¹ to the right. Friction is small enough to ignore. Right is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the collision.",
+            "steps": [
+              {
+                "tex": "p = (2.0)(4.0) + (2.0)(1.0)",
+                "note": "Both are going right, so both momenta are positive."
+              },
+              {
+                "tex": "p = 10\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Determine the velocity of the second trolley after the collision.",
+            "steps": [
+              {
+                "tex": "(2.0)(1.5) + (2.0)v = 10",
+                "note": "The total afterwards equals the total before."
+              },
+              {
+                "tex": "v = 3.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A trolley of mass 3.0 kg moving at 2.0 m s⁻¹ hits a wall and bounces back at 1.0 m s⁻¹. The original direction is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the change in momentum of the trolley.",
+            "steps": [
+              {
+                "tex": "\\Delta p = m(v - u) = (3.0)(-1.0 - 2.0)",
+                "note": "The bounce-back velocity is negative."
+              },
+              {
+                "tex": "\\Delta p = -9.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "9.0 kg m s⁻¹ opposite the original direction."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the momentum of the trolley alone is not conserved.",
+            "steps": [
+              {
+                "tex": "\\text{the wall exerts an external force}",
+                "note": "The wall pushes the trolley, so an outside force acts."
+              },
+              {
+                "tex": "\\Delta p_{\\text{trolley}} \\neq 0",
+                "note": "The wall's momentum changes the other way. The trolley by itself is not a closed system."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "An object of mass 0.80 kg moving at 5.0 m s⁻¹ to the right meets an object of mass 0.20 kg moving at 1.0 m s⁻¹ to the left. They stick together. Right is positive. Outside forces along the line are small enough to ignore."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the total momentum before the collision.",
+            "steps": [
+              {
+                "tex": "p = (0.80)(5.0) + (0.20)(-1.0)",
+                "note": "The leftward velocity is negative."
+              },
+              {
+                "tex": "p = 3.8\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the shared velocity.",
+            "steps": [
+              {
+                "tex": "(1.00)v = 3.8",
+                "note": "The total mass is 1.00 kg."
+              },
+              {
+                "tex": "v = 3.8\\,\\mathrm{m\\,s^{-1}}",
+                "note": "To the right."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A person of mass 60 kg stands on a still trolley of mass 40 kg. The trolley can roll freely on a flat track. The person then walks at 1.0 m s⁻¹ to the right relative to the ground. No outside horizontal force acts. Right is positive."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the total momentum of the person and the trolley.",
+            "steps": [
+              {
+                "tex": "p = 0",
+                "note": "They started still, and nothing outside pushes along the track."
+              },
+              {
+                "tex": "\\text{the total stays zero}",
+                "note": "Pushes between the person and the trolley cannot change the total."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 3,
+            "ask": "Calculate the velocity of the trolley relative to the ground.",
+            "steps": [
+              {
+                "tex": "(60)(1.0) + (40)v = 0",
+                "note": "The person's 1.0 m s⁻¹ is already relative to the ground."
+              },
+              {
+                "tex": "v = -\\dfrac{60}{40}",
+                "note": "The trolley must roll left so the momenta cancel."
+              },
+              {
+                "tex": "v = -1.5\\,\\mathrm{m\\,s^{-1}}",
+                "note": "1.5 m s⁻¹ to the left."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "Trolley A, mass 1.0 kg, moves at 6.0 m s⁻¹ and sticks to trolley B, mass 2.0 kg, which was still. A student says momentum was not conserved because the kinetic energy went down."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the kinetic energy before and after the collision.",
+            "steps": [
+              {
+                "tex": "E_{\\mathrm{k,before}} = \\tfrac{1}{2}(1.0)(6.0)^{2} = 18\\,\\mathrm{J}",
+                "note": "Only A is moving beforehand."
+              },
+              {
+                "tex": "E_{\\mathrm{k,after}} = 6.0\\,\\mathrm{J}",
+                "note": "6.0 J. They move together at 2.0 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain how momentum can stay the same when kinetic energy does not.",
+            "steps": [
+              {
+                "tex": "p_{\\text{before}} = p_{\\text{after}} = 6.0\\,\\mathrm{kg\\,m\\,s^{-1}}",
+                "note": "Nothing outside pushed along the track, so the momentum stays the same."
+              },
+              {
+                "tex": "18\\,\\mathrm{J} - 6.0\\,\\mathrm{J} = 12\\,\\mathrm{J}",
+                "note": "12 J has gone to heating and bending. Energy is not destroyed. Momentum can stay the same even so."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

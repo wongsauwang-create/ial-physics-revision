@@ -18,6 +18,312 @@
     ],
     "examples": [
       {
+        "marks": 3,
+        "stemBlocks": [
+          "A sphere of radius 2.0 × 10⁻³ m moves at 0.050 m s⁻¹ through a liquid of viscosity 1.5 Pa s. The flow is slow and smooth."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi\\eta rv = 6\\pi(1.5)(2.0 \\times 10^{-3})(0.050)",
+                "note": "Stokes' law applies to this slow, smooth sphere."
+              },
+              {
+                "tex": "F = 2.8 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "2.8 × 10⁻³ N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the direction of the drag.",
+            "steps": [
+              {
+                "tex": "\\text{opposite to the velocity}",
+                "note": "Drag opposes the motion through the fluid."
+              },
+              {
+                "tex": "\\text{not in the direction of the weight}",
+                "note": "The direction follows the velocity, whichever way the sphere is moving."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The viscous drag on a sphere is 1.2 × 10⁻³ N. The radius is 1.0 × 10⁻³ m and the viscosity is 0.80 Pa s. Stokes' law applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{F}{6\\pi\\eta r}",
+                "note": "Rearrange Stokes' law."
+              },
+              {
+                "tex": "v = 0.080\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.080 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what happens to the drag if the speed doubles and the flow stays smooth.",
+            "steps": [
+              {
+                "tex": "F \\propto v",
+                "note": "In Stokes' law the drag is proportional to the speed."
+              },
+              {
+                "tex": "F \\rightarrow 2.4 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "The drag doubles. This is not true once the flow becomes turbulent."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A sphere falls through oil at terminal velocity. Its weight is 4.0 × 10⁻³ N and the upthrust is 1.0 × 10⁻³ N. The flow is laminar."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the resultant force.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "Terminal velocity means the acceleration is zero."
+              },
+              {
+                "tex": "F = 0\\,\\mathrm{N}",
+                "note": "The forces balance."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Deduce the viscous drag.",
+            "steps": [
+              {
+                "tex": "W = U + F",
+                "note": "Weight downwards equals upthrust plus drag, both upwards."
+              },
+              {
+                "tex": "F = 3.0 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "3.0 × 10⁻³ N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student uses F = 6πηrv for a football moving through the air at 20 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why Stokes' law does not apply.",
+            "steps": [
+              {
+                "tex": "\\text{the flow is fast and turbulent}",
+                "note": "Stokes' law is for a slow sphere in smooth flow."
+              },
+              {
+                "tex": "20\\,\\mathrm{m\\,s^{-1}}\\ \\text{is not a slow Stokes speed for a football}",
+                "note": "The drag on the football is not 6πηrv."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the two quantities, besides speed, that Stokes' law uses.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi\\eta rv",
+                "note": "The drag is proportional to the viscosity and to the radius."
+              },
+              {
+                "tex": "\\eta\\ \\text{and}\\ r",
+                "note": "Both must be known, and the flow must be slow and smooth."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A liquid has viscosity 0.10 Pa s. A sphere of radius 3.0 mm moves through it at 4.0 cm s⁻¹. The flow is slow and smooth."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the radius in metres and the speed in m s⁻¹.",
+            "steps": [
+              {
+                "tex": "r = 3.0 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "3.0 mm = 3.0 × 10⁻³ m."
+              },
+              {
+                "tex": "v = 0.040\\,\\mathrm{m\\,s^{-1}}",
+                "note": "4.0 cm s⁻¹ = 0.040 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(0.10)(3.0 \\times 10^{-3})(0.040)",
+                "note": "Use the converted radius and speed."
+              },
+              {
+                "tex": "F = 2.3 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "2.3 × 10⁻⁴ N, opposite to the velocity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "At terminal velocity, a sphere of radius 1.5 × 10⁻³ m has a viscous drag of 6.0 × 10⁻⁴ N in a liquid of viscosity 1.2 Pa s. Stokes' law applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the terminal velocity.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{F}{6\\pi\\eta r}",
+                "note": "The drag at terminal velocity is the value given."
+              },
+              {
+                "tex": "v = 0.018\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.018 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the acceleration is zero at this speed.",
+            "steps": [
+              {
+                "tex": "W = U + F",
+                "note": "Drag and upthrust together equal the weight."
+              },
+              {
+                "tex": "F_{\\text{resultant}} = 0",
+                "note": "Zero resultant force means zero acceleration."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two spheres have the same radius and the same speed in the same oil. One moves slowly in smooth flow. The other moves fast enough for the flow to be turbulent."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State for which sphere F = 6πηrv is valid.",
+            "steps": [
+              {
+                "tex": "\\text{only the slow sphere in smooth flow}",
+                "note": "Stokes' law needs laminar flow around a sphere."
+              },
+              {
+                "tex": "\\text{not the turbulent sphere}",
+                "note": "The fast sphere does not meet the conditions."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the difference in the drag.",
+            "steps": [
+              {
+                "tex": "F_{\\text{turbulent}} > 6\\pi\\eta rv",
+                "note": "Turbulent drag is larger than the Stokes value at the same speed."
+              },
+              {
+                "tex": "\\text{turbulent drag is not proportional to } v",
+                "note": "The linear Stokes relation has stopped applying."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A sphere of radius 1.0 mm moves at 2.0 cm s⁻¹ through a liquid of viscosity 2.0 Pa s. The flow is slow and smooth."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the viscous drag is 7.5 × 10⁻⁴ N.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(2.0)(1.0 \\times 10^{-3})(0.020)",
+                "note": "Radius 1.0 mm and speed 2.0 cm s⁻¹ have been converted."
+              },
+              {
+                "tex": "F = 7.5 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "7.5 × 10⁻⁴ N, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the drag if the viscosity is halved and nothing else changes.",
+            "steps": [
+              {
+                "tex": "F \\propto \\eta",
+                "note": "Stokes' law is proportional to the viscosity."
+              },
+              {
+                "tex": "F = 3.8 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "3.8 × 10⁻⁴ N, half of the original drag."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
         "wrong": "Mixes up the quantity on the axis with the slope.",
         "fix": "Read the axis first. The slope is the rate of change of that quantity."
       },
@@ -66,6 +372,312 @@
       }
     ],
     "examples": [
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A sphere of radius 2.0 × 10⁻³ m moves at 0.050 m s⁻¹ through a liquid of viscosity 1.5 Pa s. The flow is slow and smooth."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi\\eta rv = 6\\pi(1.5)(2.0 \\times 10^{-3})(0.050)",
+                "note": "Stokes' law applies to this slow, smooth sphere."
+              },
+              {
+                "tex": "F = 2.8 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "2.8 × 10⁻³ N."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the direction of the drag.",
+            "steps": [
+              {
+                "tex": "\\text{opposite to the velocity}",
+                "note": "Drag opposes the motion through the liquid."
+              },
+              {
+                "tex": "\\text{not in the direction of the weight}",
+                "note": "The direction follows the velocity, whichever way the sphere is moving."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "The viscous drag on a sphere is 1.2 × 10⁻³ N. The radius is 1.0 × 10⁻³ m and the viscosity is 0.80 Pa s. Stokes' law applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the speed.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{F}{6\\pi\\eta r}",
+                "note": "Rearrange Stokes' law."
+              },
+              {
+                "tex": "v = 0.080\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.080 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "State what happens to the drag if the speed doubles and the flow stays smooth.",
+            "steps": [
+              {
+                "tex": "F \\propto v",
+                "note": "In Stokes' law the drag is proportional to the speed."
+              },
+              {
+                "tex": "F \\rightarrow 2.4 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "The drag doubles. This stops being true if the flow becomes rough and swirling."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A sphere falls through oil at a steady final speed. Its weight is 4.0 × 10⁻³ N and the upthrust is 1.0 × 10⁻³ N. The flow is smooth."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State the leftover force.",
+            "steps": [
+              {
+                "tex": "a = 0",
+                "note": "A steady final speed means the acceleration is zero."
+              },
+              {
+                "tex": "F = 0\\,\\mathrm{N}",
+                "note": "The forces balance."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Deduce the viscous drag.",
+            "steps": [
+              {
+                "tex": "W = U + F",
+                "note": "The weight downwards equals the upthrust plus the drag, both upwards."
+              },
+              {
+                "tex": "F = 3.0 \\times 10^{-3}\\,\\mathrm{N}",
+                "note": "3.0 × 10⁻³ N upwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "A student uses F = 6πηrv for a football moving through the air at 20 m s⁻¹."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Explain why Stokes' law does not apply.",
+            "steps": [
+              {
+                "tex": "\\text{the flow is fast and turbulent}",
+                "note": "Stokes' law is for a slow sphere in smooth flow."
+              },
+              {
+                "tex": "20\\,\\mathrm{m\\,s^{-1}}\\ \\text{is not a slow Stokes speed for a football}",
+                "note": "The drag on the football is not given by that formula."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 1,
+            "ask": "State the two quantities, besides speed, that Stokes' law uses.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi\\eta rv",
+                "note": "The drag depends on the viscosity and the radius."
+              },
+              {
+                "tex": "\\eta\\ \\text{and}\\ r",
+                "note": "Both must be known, and the flow must be slow and smooth."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A liquid has viscosity 0.10 Pa s. A sphere of radius 3.0 mm moves through it at 4.0 cm s⁻¹. The flow is slow and smooth."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the radius in metres and the speed in m s⁻¹.",
+            "steps": [
+              {
+                "tex": "r = 3.0 \\times 10^{-3}\\,\\mathrm{m}",
+                "note": "3.0 mm = 3.0 × 10⁻³ m."
+              },
+              {
+                "tex": "v = 0.040\\,\\mathrm{m\\,s^{-1}}",
+                "note": "4.0 cm s⁻¹ = 0.040 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the viscous drag.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(0.10)(3.0 \\times 10^{-3})(0.040)",
+                "note": "Use the radius and speed in metres and metres per second."
+              },
+              {
+                "tex": "F = 2.3 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "2.3 × 10⁻⁴ N, against the motion."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "At its steady final speed, a sphere of radius 1.5 × 10⁻³ m has a viscous drag of 6.0 × 10⁻⁴ N in a liquid of viscosity 1.2 Pa s. Stokes' law applies."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Calculate the steady final speed.",
+            "steps": [
+              {
+                "tex": "v = \\dfrac{F}{6\\pi\\eta r}",
+                "note": "The drag at the steady speed is the value given."
+              },
+              {
+                "tex": "v = 0.018\\,\\mathrm{m\\,s^{-1}}",
+                "note": "0.018 m s⁻¹."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain why the acceleration is zero at this speed.",
+            "steps": [
+              {
+                "tex": "W = U + F",
+                "note": "Drag and upthrust together equal the weight."
+              },
+              {
+                "tex": "F_{\\text{resultant}} = 0",
+                "note": "No leftover force means no acceleration."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 3,
+        "stemBlocks": [
+          "Two spheres have the same radius and the same speed in the same oil. One moves slowly in smooth flow. The other moves fast enough for the flow to be swirling and rough."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 1,
+            "ask": "State for which sphere F = 6πηrv is valid.",
+            "steps": [
+              {
+                "tex": "\\text{only the slow sphere in smooth flow}",
+                "note": "Stokes' law needs smooth flow around a sphere."
+              },
+              {
+                "tex": "\\text{not the turbulent sphere}",
+                "note": "The fast sphere does not meet the conditions."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Explain the difference in the drag.",
+            "steps": [
+              {
+                "tex": "F_{\\text{turbulent}} > 6\\pi\\eta rv",
+                "note": "Rough, swirling flow gives a larger drag than the Stokes value at the same speed."
+              },
+              {
+                "tex": "\\text{turbulent drag is not proportional to } v",
+                "note": "The drag is no longer simply proportional to the speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "marks": 4,
+        "stemBlocks": [
+          "A sphere of radius 1.0 mm moves at 2.0 cm s⁻¹ through a liquid of viscosity 2.0 Pa s. The flow is slow and smooth."
+        ],
+        "parts": [
+          {
+            "n": "a",
+            "marks": 2,
+            "ask": "Show that the viscous drag is 7.5 × 10⁻⁴ N.",
+            "steps": [
+              {
+                "tex": "F = 6\\pi(2.0)(1.0 \\times 10^{-3})(0.020)",
+                "note": "The radius and the speed are in metres and metres per second."
+              },
+              {
+                "tex": "F = 7.5 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "7.5 × 10⁻⁴ N, as required."
+              }
+            ]
+          },
+          {
+            "n": "b",
+            "marks": 2,
+            "ask": "Calculate the drag if the viscosity is halved and nothing else changes.",
+            "steps": [
+              {
+                "tex": "F \\propto \\eta",
+                "note": "The drag is proportional to the viscosity."
+              },
+              {
+                "tex": "F = 3.8 \\times 10^{-4}\\,\\mathrm{N}",
+                "note": "3.8 × 10⁻⁴ N, half of the original drag."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mistakes": [
       {
         "wrong": "They mix up the height of a graph with its slope.",
         "fix": "Read the label on the axis first."

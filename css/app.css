@@ -435,9 +435,9 @@ button { cursor: pointer; }
 
 .diagram text { font-family: Literata, serif; }
 
-.formulas, .examples, .practice { margin: 0; padding: 0; list-style: none; }
+.formulas, .examples, .mistakes, .practice { margin: 0; padding: 0; list-style: none; }
 
-.formulas li, .examples li, .question {
+.formulas li, .examples li, .mistakes li, .question {
   padding: 12px 0;
   border-top: 1px solid var(--line);
 }
@@ -478,6 +478,21 @@ button { cursor: pointer; }
   padding: 10px 12px;
   border-left: 3px solid var(--cyan);
   background: rgba(62, 224, 200, 0.06);
+}
+
+.worked {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--gold);
+  background: rgba(245, 193, 90, 0.06);
+}
+
+.worked-label {
+  margin: 0 0 4px;
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .reveal, .reveal-all { margin-top: 8px; }
