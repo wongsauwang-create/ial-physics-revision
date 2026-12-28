@@ -1,0 +1,432 @@
+{
+  "blurb": "Stress is F/A. Strain is extension over original length.",
+  "sim": "wire",
+  "diagram": "wire",
+  "exam": {
+    "summary": [
+      "Stress is force divided by cross-sectional area. Strain is extension divided by the original length. Strain has no unit.",
+      "The Young modulus E is stress divided by strain, on the straight region. It is a property of the material.",
+      "In the strain formula, x is the original length. In F = kx, x is the extension. Do not mix them."
+    ],
+    "visualNote": "Drag to stretch the wire. The working uses the original length in the strain.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "\\text{stress} = F/A",
+        "note": "Pascals."
+      },
+      {
+        "kind": "Definition",
+        "expr": "\\text{strain} = \\Delta x / x",
+        "note": "x is the original length."
+      },
+      {
+        "kind": "Definition",
+        "expr": "E = \\text{stress}/\\text{strain}",
+        "note": "Young modulus, straight region."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Stress is how hard the force is pressed over the area.",
+      "Strain is the extra length compared with the length you started with.",
+      "The Young modulus belongs to the material, not to one particular wire."
+    ],
+    "visualNote": "Drag down. The extra length is compared with the length the wire had at the start.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\text{stress} = F/A",
+        "note": "Pascals."
+      },
+      {
+        "kind": "In words",
+        "expr": "\\text{strain} = \\Delta x / x",
+        "note": "x is the original length."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 2.00 m and diameter 0.40 mm carries a load of 20 N. The extension is 1.60 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 1.257e-07\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 1.592e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 1.600e-03/2.00 = 8.000e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 1.989e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 1.50 m and diameter 0.30 mm carries a load of 15 N. The extension is 1.20 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 7.069e-08\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 2.122e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 1.200e-03/1.50 = 8.000e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 2.653e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 2.50 m and diameter 0.50 mm carries a load of 30 N. The extension is 2.00 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 1.963e-07\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 1.528e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 2.000e-03/2.50 = 8.000e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 1.910e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 1.80 m and diameter 0.28 mm carries a load of 12 N. The extension is 1.10 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 6.158e-08\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 1.949e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 1.100e-03/1.80 = 6.111e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 3.189e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 3.00 m and diameter 0.60 mm carries a load of 40 N. The extension is 2.40 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 2.827e-07\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 1.415e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 2.400e-03/3.00 = 8.000e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 1.768e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 2.20 m and diameter 0.35 mm carries a load of 18 N. The extension is 1.50 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 9.621e-08\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 1.871e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 1.500e-03/2.20 = 6.818e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 2.744e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 1.60 m and diameter 0.25 mm carries a load of 10 N. The extension is 0.90 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 4.909e-08\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 2.037e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 9.000e-04/1.60 = 5.625e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 3.622e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wire of original length 2.40 m and diameter 0.45 mm carries a load of 25 N. The extension is 1.80 mm and the wire is still on the straight region. The diameter was measured with a micrometer along two perpendicular directions and averaged."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the stress and the strain.",
+          "steps": [
+            {
+              "tex": "A = \\pi r^2 = 1.590e-07\\,\\mathrm{m^2}",
+              "note": "Use the radius in metres, not the diameter in millimetres."
+            },
+            {
+              "tex": "\\text{stress} = F/A = 1.572e+08\\,\\mathrm{Pa}",
+              "note": "Force over cross-sectional area."
+            },
+            {
+              "tex": "\\text{strain} = 1.800e-03/2.40 = 7.500e-04",
+              "note": "Divide the extension by the original length. Strain has no unit."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the Young modulus.",
+          "steps": [
+            {
+              "tex": "E = 2.096e+11\\,\\mathrm{Pa}",
+              "note": "Stress divided by strain, on the straight region. This belongs to the material."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

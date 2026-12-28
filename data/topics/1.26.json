@@ -1,0 +1,417 @@
+{
+  "blurb": "Time a sphere falling through a marked distance in a viscous liquid.",
+  "sim": "fluids",
+  "diagram": "fluids",
+  "exam": {
+    "summary": [
+      "To investigate viscosity, time a small sphere over a measured distance after it has reached terminal velocity. Repeat and look for outliers.",
+      "The diameter is measured with a micrometer. The temperature matters because viscosity changes with temperature.",
+      "A graph of terminal velocity against a function of radius can be used with Stokes' law, if the flow is slow and smooth."
+    ],
+    "visualNote": "Use the fluids picture to see upthrust and drag changing together.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "F = 6\\pi\\eta rv",
+        "note": "Use terminal velocity, after the speed has become steady."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Drop a small ball in thick liquid and time it over a marked gap.",
+      "Do it several times. The liquid should stay at one temperature.",
+      "The ball must be going at a steady speed before you start the clock."
+    ],
+    "visualNote": "The ball speeds up until the upward pushes match its weight.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "F = 6\\pi\\eta rv",
+        "note": "Use terminal velocity, after the speed has become steady."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a aluminium block. The mass is 0.270 kg and the volume is 1.0e-04 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 2.700e+03\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It sinks.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a brass cylinder. The mass is 1.200 kg and the volume is 1.5e-04 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 8.000e+03\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It sinks.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a wood block. The mass is 0.080 kg and the volume is 1.0e-04 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 8.000e+02\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It floats.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a aluminium slab. The mass is 2.700 kg and the volume is 1.0e-03 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 2.700e+03\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It sinks.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a glass stopper. The mass is 0.500 kg and the volume is 2.0e-04 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 2.500e+03\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It sinks.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a steel mass. The mass is 3.900 kg and the volume is 5.0e-04 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 7.800e+03\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It sinks.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a plastic cube. The mass is 0.025 kg and the volume is 2.0e-05 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 1.250e+03\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It sinks.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student measures a copper block. The mass is 8.900 kg and the volume is 1.0e-03 m³. The balance was checked and the dimensions were measured twice."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the density.",
+          "steps": [
+            {
+              "tex": "\\rho = m/V",
+              "note": "Kilograms and cubic metres give kg m⁻³."
+            },
+            {
+              "tex": "\\rho = 8.900e+03\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Compare with water at about 1000 kg m⁻³."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State whether it sinks in water, with a reason.",
+          "steps": [
+            {
+              "tex": "\\text{compare the density with } 1000\\,\\mathrm{kg\\,m^{-3}}",
+              "note": "Average density less than the liquid means it can float."
+            },
+            {
+              "tex": "It sinks.",
+              "note": "This follows from the weight compared with the weight of liquid displaced."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
