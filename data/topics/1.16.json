@@ -1,0 +1,385 @@
+{
+  "blurb": "For balance, clockwise moments equal anticlockwise moments.",
+  "sim": "seesaw",
+  "diagram": "seesaw",
+  "exam": {
+    "summary": [
+      "The principle of moments says that for an object in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about that point.",
+      "The centre of gravity is the point where the whole weight may be taken to act.",
+      "An object topples if the line of action of the weight falls outside the base."
+    ],
+    "visualNote": "Drag a weight until the two moments match.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "\\sum \\text{clockwise moments} = \\sum \\text{anticlockwise moments}",
+        "note": "About the same point, for equilibrium."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "A see-saw balances when the turning effects match.",
+      "You can pretend the whole weight acts at one point, the centre of gravity.",
+      "If that point is outside the base, the object falls over."
+    ],
+    "visualNote": "Balance means the two turning effects are equal.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\sum \\text{clockwise moments} = \\sum \\text{anticlockwise moments}",
+        "note": "About the same point, for equilibrium."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spanner is used so that a force of 40 N acts at right angles to a line 0.30 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 40 \\times 0.30 = 12.00\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{12.00}{0.15} = 80\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A see-saw is used so that a force of 25 N acts at right angles to a line 0.80 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 25 \\times 0.80 = 20.00\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{20.00}{0.40} = 50\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A crowbar is used so that a force of 12 N acts at right angles to a line 1.50 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 12 \\times 1.50 = 18.00\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{18.00}{0.75} = 24\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wheel nut is used so that a force of 60 N acts at right angles to a line 0.25 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 60 \\times 0.25 = 15.00\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{15.00}{0.12} = 120\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A gate is used so that a force of 8 N acts at right angles to a line 2.00 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 8 \\times 2.00 = 16.00\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{16.00}{1.00} = 16\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trapdoor is used so that a force of 15 N acts at right angles to a line 0.45 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 15 \\times 0.45 = 6.75\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{6.75}{0.23} = 30\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A beam is used so that a force of 30 N acts at right angles to a line 0.70 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 30 \\times 0.70 = 21.00\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{21.00}{0.35} = 60\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A pedal is used so that a force of 50 N acts at right angles to a line 0.20 m from the pivot. The force stays perpendicular to that line. Take clockwise as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the moment.",
+          "steps": [
+            {
+              "tex": "\\text{moment} = Fx",
+              "note": "x is the perpendicular distance from the pivot, not the length of a slanted handle unless that is already perpendicular."
+            },
+            {
+              "tex": "\\text{moment} = 50 \\times 0.20 = 10.00\\,\\mathrm{N\\,m}",
+              "note": "State clockwise or anticlockwise."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the force needed at half this distance for the same moment.",
+          "steps": [
+            {
+              "tex": "F_2 = \\dfrac{10.00}{0.10} = 100\\,\\mathrm{N}",
+              "note": "Halving the distance doubles the force if the moment stays the same."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

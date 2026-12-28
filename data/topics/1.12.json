@@ -1,0 +1,417 @@
+{
+  "blurb": "Newton's third law is a pair on two different objects.",
+  "sim": "pair",
+  "diagram": "pair",
+  "exam": {
+    "summary": [
+      "When A exerts a force on B, B exerts a force on A. The forces are equal in size, opposite in direction, and of the same kind.",
+      "They act on different objects, so they never appear as a cancelling pair on one free-body diagram.",
+      "The two forces act for the same time."
+    ],
+    "visualNote": "Click to set the size of the push. Both forces change together.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "F_{\\text{on A}} = -F_{\\text{on B}}",
+        "note": "Same size, opposite direction, different objects."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "If you push a wall, the wall pushes you just as hard.",
+      "The two pushes are on different things, so they do not cancel on you.",
+      "They happen at the same time."
+    ],
+    "visualNote": "A harder push one way is matched by an equal push the other way.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "F_{\\text{on A}} = -F_{\\text{on B}}",
+        "note": "Same size, opposite direction, different objects."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, skater A exerts a force of 40 N on skater B. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "skater B\\ \\text{exerts}\\ 40\\,\\mathrm{N}\\ \\text{on}\\ skater A",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, a book exerts a force of 12 N on a table. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "a table\\ \\text{exerts}\\ 12\\,\\mathrm{N}\\ \\text{on}\\ a book",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, a foot exerts a force of 80 N on the ground. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "the ground\\ \\text{exerts}\\ 80\\,\\mathrm{N}\\ \\text{on}\\ a foot",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, a magnet exerts a force of 6 N on an iron nail. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "an iron nail\\ \\text{exerts}\\ 6\\,\\mathrm{N}\\ \\text{on}\\ a magnet",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, car A exerts a force of 25 N on car B. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "car B\\ \\text{exerts}\\ 25\\,\\mathrm{N}\\ \\text{on}\\ car A",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, an electron exerts a force of 3 N on another electron. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "another electron\\ \\text{exerts}\\ 3\\,\\mathrm{N}\\ \\text{on}\\ an electron",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, a racket exerts a force of 100 N on a ball. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "a ball\\ \\text{exerts}\\ 100\\,\\mathrm{N}\\ \\text{on}\\ a racket",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "During a contact, a swimmer's hand exerts a force of 15 N on the water. The question is about Newton's third law, not about which object then accelerates more."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State the third-law partner.",
+          "steps": [
+            {
+              "tex": "the water\\ \\text{exerts}\\ 15\\,\\mathrm{N}\\ \\text{on}\\ a swimmer's hand",
+              "note": "Same size, opposite direction, same kind of force."
+            },
+            {
+              "tex": "\\text{the forces are on different objects}",
+              "note": "They do not both get drawn on one free-body diagram."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the two objects need not have the same acceleration.",
+          "steps": [
+            {
+              "tex": "a = F/m",
+              "note": "The forces are equal, but the masses may differ."
+            },
+            {
+              "tex": "\\text{larger mass means smaller acceleration}",
+              "note": "The third law does not say the accelerations are equal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

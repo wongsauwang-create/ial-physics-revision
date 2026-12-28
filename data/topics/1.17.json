@@ -1,0 +1,427 @@
+{
+  "blurb": "Work done by a force is force times distance moved in the direction of the force.",
+  "sim": "energy",
+  "diagram": "energy",
+  "exam": {
+    "summary": [
+      "When a force F moves its point of application a distance s in the direction of the force, the work done is W = Fs.",
+      "If the force is at an angle θ to the displacement, use the component of the force along the displacement, F cos θ.",
+      "Work is a scalar, measured in joules."
+    ],
+    "visualNote": "Drag the height in the energy picture, and use W = Fs when the force and the distance are parallel.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "W = Fs",
+        "note": "Force parallel to the displacement."
+      },
+      {
+        "kind": "Derived",
+        "expr": "W = Fs\\cos\\theta",
+        "note": "If the force is at an angle to the displacement."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Work is a push times how far it moves.",
+      "If the push is sideways to the movement, that push does no work.",
+      "The answer is in joules."
+    ],
+    "visualNote": "Work is push times distance, when they point the same way.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "W = Fs",
+        "note": "Force parallel to the displacement."
+      },
+      {
+        "kind": "In words",
+        "expr": "W = Fs\\cos\\theta",
+        "note": "If the force is at an angle to the displacement."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 50 N moves a crate 4 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 50 \\times 4 = 200\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 120 N moves a trolley 2.5 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 120 \\times 2.5 = 300\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 8 N moves a roller 15 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 8 \\times 15 = 120\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 200 N moves a lift cage 0.8 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 200 \\times 0.8 = 160\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 30 N moves a sledge 6 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 30 \\times 6 = 180\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 75 N moves a box 3 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 75 \\times 3 = 225\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 18 N moves a bicycle 10 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 18 \\times 10 = 180\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A steady force of 400 N moves a hoist 1.2 m in the direction of the force along a straight level floor. The speed is constant, so friction cancels this force and the resultant is zero. The question asks for the work done by this one force, not for the change in kinetic energy."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the work done by the force.",
+          "steps": [
+            {
+              "tex": "W = Fs",
+              "note": "The force is parallel to the displacement."
+            },
+            {
+              "tex": "W = 400 \\times 1.2 = 480\\,\\mathrm{J}",
+              "note": "One joule is one newton metre."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why the kinetic energy stays the same.",
+          "steps": [
+            {
+              "tex": "\\text{resultant force} = 0",
+              "note": "Constant speed means the forces are balanced."
+            },
+            {
+              "tex": "\\text{work against friction transfers energy to the thermal store}",
+              "note": "Energy moves, but not into a faster motion."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "blurb": "Momentum is mass times velocity.",
+  "sim": "carts",
+  "diagram": "carts",
+  "exam": {
+    "summary": [
+      "Momentum p = mv is a vector. Its direction is the direction of the velocity.",
+      "The unit is kg m s⁻¹, which is the same as the newton second.",
+      "A stationary object has zero momentum, whatever its mass."
+    ],
+    "visualNote": "Click to run the carts. Before the hit, only the moving cart has momentum.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "p = mv",
+        "note": "Vector, in the direction of v."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Momentum is how much mass is moving, and how fast, and which way.",
+      "Stopped means no momentum.",
+      "A heavier object at the same speed has more momentum."
+    ],
+    "visualNote": "The moving cart carries the momentum. The still cart has none yet.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "p = mv",
+        "note": "Vector, in the direction of v."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 2 kg moves at 3 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 2 \\times 3 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 0.5 kg moves at 8 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 0.5 \\times 8 = 4.00\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 1.5 kg moves at 4 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 1.5 \\times 4 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 3 kg moves at 2 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 3 \\times 2 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 0.8 kg moves at 6 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 0.8 \\times 6 = 4.80\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 4 kg moves at 1.5 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 4 \\times 1.5 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 1 kg moves at 10 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 1 \\times 10 = 10.00\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 2.5 kg moves at 2 m s⁻¹ to the right on a level track. A second identical trolley is at rest. This part asks only for the momentum of the moving trolley before any collision."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the momentum.",
+          "steps": [
+            {
+              "tex": "p = mv",
+              "note": "Momentum is a vector in the direction of the velocity."
+            },
+            {
+              "tex": "p = 2.5 \\times 2 = 5.00\\,\\mathrm{kg\\,m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "A trolley at rest would have zero momentum."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the momentum after it stops against a fixed buffer, and where the momentum went.",
+          "steps": [
+            {
+              "tex": "p = 0",
+              "note": "It is no longer moving."
+            },
+            {
+              "tex": "\\text{the buffer and the Earth take the momentum}",
+              "note": "An outside force acted, so the trolley's momentum does not have to stay the same."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

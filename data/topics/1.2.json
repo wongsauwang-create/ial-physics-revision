@@ -1,0 +1,454 @@
+{
+  "blurb": "Read a motion graph by naming the axes before you read a slope or an area.",
+  "sim": "graphs",
+  "diagram": "graphs",
+  "exam": {
+    "summary": [
+      "A displacement-time graph plots position against time. Its slope is velocity. A straight line means constant velocity. A curve means the velocity is changing. The steepness at an instant is the velocity then, found from the tangent, not from a chord that cuts the curve.",
+      "A velocity-time graph plots velocity against time. Its slope is acceleration. A horizontal line means constant velocity, so the acceleration is zero. The area between the line and the time axis is the displacement. Area under the axis is negative displacement.",
+      "Do not mix the two graphs up. A horizontal line on a displacement-time graph means the object is still. A horizontal line on a velocity-time graph means it is moving at a steady speed."
+    ],
+    "visualNote": "Drag the corner of the graph. The gold region is distance. The slope of the first part is acceleration.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "v = \\text{slope of an } s\\text{-}t \\text{ graph}",
+        "note": "Use a tangent if the line is curved."
+      },
+      {
+        "kind": "Definition",
+        "expr": "a = \\text{slope of a } v\\text{-}t \\text{ graph}",
+        "note": "A negative slope means the object is slowing down if velocity is still positive."
+      },
+      {
+        "kind": "Definition",
+        "expr": "s = \\text{area under a } v\\text{-}t \\text{ graph}",
+        "note": "Count area below the time axis as negative displacement."
+      },
+      {
+        "kind": "Derived",
+        "expr": "\\text{average } v = \\dfrac{\\text{total } s}{\\text{total } t}",
+        "note": "This is not the same as the velocity at one instant."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Says a horizontal line on a velocity-time graph means the object is stationary.",
+        "fix": "The velocity is constant and not necessarily zero. Stationary would be a line on the time axis itself."
+      },
+      {
+        "wrong": "Finds the velocity on a curved displacement-time graph from a chord across the whole curve.",
+        "fix": "A chord gives the average velocity over that time. The instantaneous velocity is the slope of the tangent."
+      },
+      {
+        "wrong": "Gives the area under a displacement-time graph as the distance.",
+        "fix": "Area under a displacement-time graph is not a standard quantity. Distance comes from the area under a velocity-time graph."
+      },
+      {
+        "wrong": "Reads a negative slope on a velocity-time graph as a negative velocity.",
+        "fix": "The slope is the acceleration. The velocity is still whatever the graph reads on the velocity axis."
+      },
+      {
+        "wrong": "Forgets that area below the axis cancels forward displacement.",
+        "fix": "A triangle below the axis is displacement in the opposite direction. Subtract it, or add it as a negative area."
+      },
+      {
+        "wrong": "Uses the same scale for time on both axes when the graph is a sketch with no numbers.",
+        "fix": "A sketch without a scale cannot give a numerical slope. Say what the shape means, and do not invent a gradient."
+      },
+      {
+        "wrong": "Calls a steeper displacement-time line a larger acceleration.",
+        "fix": "A steeper straight displacement-time line means a larger constant velocity, not a larger acceleration. Acceleration would curve the line."
+      },
+      {
+        "wrong": "Joins plotted points with a ruler when they clearly curve.",
+        "fix": "Follow the trend the points show. A curve needs a smooth curve, and the tangent is then the way to the slope."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "First read the labels on the axes. They tell you which graph you have.",
+      "On a position-time picture, the slope is how fast the position is changing. A flat line means the object is staying in one place.",
+      "On a speed-time picture, the slope is how fast the speed is changing. A flat line means the speed is steady, not that the object has stopped. The space under that line is the distance."
+    ],
+    "visualNote": "Drag the corner. A steeper first line means the speed grows faster. The gold space is how far the object went.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\text{slope of position against time} = \\text{velocity}",
+        "note": "Steeper means faster."
+      },
+      {
+        "kind": "In words",
+        "expr": "\\text{slope of velocity against time} = \\text{acceleration}",
+        "note": "A flat velocity line means no speeding up."
+      },
+      {
+        "kind": "In words",
+        "expr": "\\text{space under a velocity graph} = \\text{displacement}",
+        "note": "Below the axis, the object went backwards."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They say a flat speed-time line means the object has stopped.",
+        "fix": "Flat and above the axis means the speed is steady. Stopped would be on the axis."
+      },
+      {
+        "wrong": "They draw a straight cut across a bend and call it the speed at that moment.",
+        "fix": "That cut is the average. The speed at one moment is the slope of the line that just touches the curve."
+      },
+      {
+        "wrong": "They shade under a position-time graph and call the shade the distance.",
+        "fix": "Distance comes from the space under a speed-time graph."
+      },
+      {
+        "wrong": "They see the line going down and say the object is going backwards.",
+        "fix": "A line going down on a speed-time graph means the object is slowing. It is going backwards only if the line crosses below the axis."
+      },
+      {
+        "wrong": "They add a backwards bit as if it were more forwards distance.",
+        "fix": "Backwards undoes some of the forwards movement. Take it away."
+      },
+      {
+        "wrong": "They invent numbers for a sketch that has no scale.",
+        "fix": "Say what the shape means. Do not pretend there is a gradient."
+      },
+      {
+        "wrong": "They say a steeper straight position-time line means the object is speeding up.",
+        "fix": "A straight line means steady speed. Steeper means a bigger steady speed."
+      },
+      {
+        "wrong": "They join a curve with a ruler.",
+        "fix": "A curve should stay a curve."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A coach films a bus on a straight test track. The velocity-time graph is a straight line from rest to 12 m s⁻¹ in 6.0 s, then a horizontal line for 10 s, then a straight line back to rest in 4.0 s. The bus does not reverse."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "State what the horizontal section shows about the motion.",
+          "steps": [
+            {
+              "tex": "a = 0",
+              "note": "The slope of a velocity-time graph is acceleration. A horizontal line has zero slope."
+            },
+            {
+              "tex": "v = 12\\,\\mathrm{m\\,s^{-1}}\\ \\text{constant}",
+              "note": "The bus is still moving. It is not stationary. Stationary would be v = 0."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the total displacement.",
+          "steps": [
+            {
+              "tex": "s_1 = \\tfrac{1}{2}\\times 6.0\\times 12 = 36\\,\\mathrm{m}",
+              "note": "The first area is a triangle. A triangle is half the surrounding rectangle."
+            },
+            {
+              "tex": "s_2 = 12\\times 10 = 120\\,\\mathrm{m}",
+              "note": "The middle area is a rectangle because the velocity is constant."
+            },
+            {
+              "tex": "s_3 = \\tfrac{1}{2}\\times 4.0\\times 12 = 24\\,\\mathrm{m}",
+              "note": "The slowing-down section is another triangle."
+            },
+            {
+              "tex": "s = 36 + 120 + 24 = 180\\,\\mathrm{m}",
+              "note": "All three areas are above the axis, so the displacements add."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student's displacement-time graph for a toy car is a straight line through the origin, reaching 4.0 m at 5.0 s. She then says the car has a constant acceleration because the line is straight."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the velocity.",
+          "steps": [
+            {
+              "tex": "v = \\text{slope} = \\dfrac{4.0 - 0}{5.0 - 0}",
+              "note": "On a displacement-time graph the slope is velocity, not acceleration."
+            },
+            {
+              "tex": "v = 0.80\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The line is straight, so this velocity is constant for the whole 5.0 s."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why her statement about acceleration is wrong.",
+          "steps": [
+            {
+              "tex": "\\text{straight } s\\text{-}t \\Rightarrow \\text{constant } v",
+              "note": "A straight displacement-time line means the position changes at a steady rate."
+            },
+            {
+              "tex": "a = 0",
+              "note": "If the velocity is not changing, the acceleration is zero. A constant acceleration would make this graph curve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A velocity-time graph for a lift shows +2.0 m s⁻¹ for 5.0 s, then a change to −2.0 m s⁻¹ over the next 4.0 s, then −2.0 m s⁻¹ for 5.0 s. Upwards is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Describe the motion in the middle 4.0 s.",
+          "steps": [
+            {
+              "tex": "a = \\dfrac{-2.0 - 2.0}{4.0} = -1.0\\,\\mathrm{m\\,s^{-2}}",
+              "note": "The slope is negative, so the acceleration is downwards."
+            },
+            {
+              "tex": "\\text{the lift slows, stops, then goes down}",
+              "note": "The line crosses the time axis. Crossing zero is the moment the lift is instantaneously at rest."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the displacement over the whole 14 s.",
+          "steps": [
+            {
+              "tex": "s_{\\text{up}} = 2.0\\times 5.0 = 10\\,\\mathrm{m}",
+              "note": "Rectangle above the axis."
+            },
+            {
+              "tex": "s_{\\text{middle}} = \\tfrac{1}{2}(2.0)(2.0) - \\tfrac{1}{2}(2.0)(2.0) = 0",
+              "note": "The triangle above the axis and the triangle below it have the same area, so they cancel."
+            },
+            {
+              "tex": "s_{\\text{down}} = -2.0\\times 5.0 = -10\\,\\mathrm{m}",
+              "note": "Below the axis, so the displacement is negative."
+            },
+            {
+              "tex": "s = 10 + 0 - 10 = 0",
+              "note": "The lift ends where it started."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A cyclist’s displacement-time graph is curved. At t = 8.0 s the tangent touches the curve and passes through (4.0 s, 6.0 m) and (12.0 s, 18.0 m)."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the velocity at 8.0 s.",
+          "steps": [
+            {
+              "tex": "v = \\text{slope of the tangent}",
+              "note": "A chord would give an average. The question asks for one instant, so use the tangent."
+            },
+            {
+              "tex": "v = \\dfrac{18.0 - 6.0}{12.0 - 4.0}",
+              "note": "Use two points on the tangent, not two points on the curve unless they both lie on that tangent."
+            },
+            {
+              "tex": "v = \\dfrac{12.0}{8.0} = 1.5\\,\\mathrm{m\\,s^{-1}}",
+              "note": "In the positive direction of displacement."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 1,
+          "ask": "State what a steeper tangent at a later time would mean.",
+          "steps": [
+            {
+              "tex": "\\text{a larger velocity}",
+              "note": "Steeper displacement-time tangent means a greater rate of change of displacement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A teacher sketches a velocity-time graph with no scales. It rises in a straight line, runs flat, then falls in a straight line to the axis. A student writes a = 2.5 m s⁻² on the first section."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Explain why the numerical value cannot be found from this sketch.",
+          "steps": [
+            {
+              "tex": "\\text{no scale on either axis}",
+              "note": "Slope is rise over run. Without numbers on velocity or time there is no rise and no run."
+            },
+            {
+              "tex": "\\text{the shape only shows } a > 0",
+              "note": "A straight rise means constant positive acceleration, but not a particular size."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what each of the three sections shows.",
+          "steps": [
+            {
+              "tex": "\\text{rise: constant } a,\\ \\text{flat: } a = 0,\\ \\text{fall: constant negative } a",
+              "note": "Name the quantity on the vertical axis first, so you do not call the flat section 'stationary'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A runner's velocity-time graph is a triangle. She starts from rest, reaches 6.0 m s⁻¹ after 4.0 s, and is at rest again after a further 8.0 s."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the acceleration in the first 4.0 s.",
+          "steps": [
+            {
+              "tex": "a = \\dfrac{6.0 - 0}{4.0}",
+              "note": "Slope of the first side of the triangle."
+            },
+            {
+              "tex": "a = 1.5\\,\\mathrm{m\\,s^{-2}}",
+              "note": "Positive, so she is speeding up."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the displacement for the whole run.",
+          "steps": [
+            {
+              "tex": "s = \\tfrac{1}{2}\\times 12.0\\times 6.0",
+              "note": "The base of the triangle is 4.0 + 8.0 = 12.0 s and the height is 6.0 m s⁻¹."
+            },
+            {
+              "tex": "s = 36\\,\\mathrm{m}",
+              "note": "Area of a triangle is half base times height."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "On a displacement-time graph an object moves from s = 2.0 m at t = 0 to s = −4.0 m at t = 3.0 s in a straight line."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the velocity.",
+          "steps": [
+            {
+              "tex": "v = \\dfrac{-4.0 - 2.0}{3.0 - 0}",
+              "note": "Change in displacement divided by change in time. Keep the signs."
+            },
+            {
+              "tex": "v = -2.0\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Negative means the object is moving in the negative direction the whole time."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State the distance travelled.",
+          "steps": [
+            {
+              "tex": "\\text{distance} = 6.0\\,\\mathrm{m}",
+              "note": "Distance is the size of the change. The object passed through zero and went 6.0 m altogether."
+            },
+            {
+              "tex": "\\text{displacement} = -6.0\\,\\mathrm{m}",
+              "note": "Displacement keeps the sign. Distance does not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A velocity-time line goes from 8.0 m s⁻¹ to 2.0 m s⁻¹ in 3.0 s, in a straight line, and stays positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "a = \\dfrac{2.0 - 8.0}{3.0}",
+              "note": "Final minus initial, then divide by time."
+            },
+            {
+              "tex": "a = -2.0\\,\\mathrm{m\\,s^{-2}}",
+              "note": "The object is still going forwards, but it is slowing down."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the displacement in those 3.0 s.",
+          "steps": [
+            {
+              "tex": "s = \\tfrac{1}{2}(8.0 + 2.0)(3.0)",
+              "note": "The area is a trapezium: average height times width."
+            },
+            {
+              "tex": "s = 15\\,\\mathrm{m}",
+              "note": "Average velocity is 5.0 m s⁻¹, times 3.0 s."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

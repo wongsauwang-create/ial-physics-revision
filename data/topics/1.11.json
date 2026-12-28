@@ -1,0 +1,395 @@
+{
+  "blurb": "Released from rest means u = 0. g is 9.81 m s⁻².",
+  "sim": "freefall",
+  "diagram": "freefall",
+  "exam": {
+    "summary": [
+      "An object in free fall has a constant acceleration g if air resistance is ignored. Dropped means the initial velocity is zero.",
+      "Choose up or down as positive and keep g consistent with that choice.",
+      "The speed increases uniformly. The distance does not: it follows ½gt² from rest."
+    ],
+    "visualNote": "Click to drop the ball. The lines use u = 0 and g = 9.81.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "s = ut + \\tfrac{1}{2}at^2",
+        "note": "For free fall from rest, u = 0 and a = g."
+      },
+      {
+        "kind": "Booklet",
+        "expr": "v = u + at",
+        "note": "Speed grows uniformly."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "A dropped object starts still.",
+      "Its speed grows by the same amount each second.",
+      "The distance grows faster and faster."
+    ],
+    "visualNote": "Click to let the ball go. It starts with no speed.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "s = ut + \\tfrac{1}{2}at^2",
+        "note": "For free fall from rest, u = 0 and a = g."
+      },
+      {
+        "kind": "In words",
+        "expr": "v = u + at",
+        "note": "Speed grows uniformly."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 1.20 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 1.20}{9.81}} = 0.495\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 0.495 = 4.85\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 2.00 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 2.00}{9.81}} = 0.639\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 0.639 = 6.26\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 0.80 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 0.80}{9.81}} = 0.404\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 0.404 = 3.96\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 3.00 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 3.00}{9.81}} = 0.782\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 0.782 = 7.67\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 1.50 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 1.50}{9.81}} = 0.553\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 0.553 = 5.42\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 5.00 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 5.00}{9.81}} = 1.010\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 1.010 = 9.90\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 0.45 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 0.45}{9.81}} = 0.303\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 0.303 = 2.97\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A stone is released from rest at a height of 2.50 m above soft sand. Air resistance is ignored. Take downwards as positive and g = 9.81 m s⁻². The student uses a light gate at the sand to check the landing speed."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the time to reach the sand.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}gt^{2}",
+              "note": "Downwards is positive, so g is positive, and u is zero."
+            },
+            {
+              "tex": "t = \\sqrt{\\dfrac{2 \\times 2.50}{9.81}} = 0.714\\,\\mathrm{s}",
+              "note": "Square the time only after you have isolated it."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the landing speed.",
+          "steps": [
+            {
+              "tex": "v = gt = 9.81 \\times 0.714 = 7.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Downwards. Check with v² = 2gs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

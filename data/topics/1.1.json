@@ -1,0 +1,518 @@
+{
+  "blurb": "Constant acceleration in a straight line, from rest or with a start speed.",
+  "sim": "suvat",
+  "diagram": "suvat",
+  "exam": {
+    "summary": [
+      "The equations of motion are for a straight line when the acceleration does not change. If the acceleration changes, these equations do not apply to the whole journey. Split the journey into pieces, and use a fresh equation on each piece.",
+      "Choose a positive direction and keep it. A start from rest means u = 0. Write the symbol you are finding, then the equation, then substitute with units, then the answer with a unit.",
+      "There are five quantities: s, u, v, a and t. Each equation leaves one of them out. Pick the equation that leaves out the quantity you were not given and do not need."
+    ],
+    "visualNote": "Click the road to play. The same three lines of working describe that one journey.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "v = u + at",
+        "note": "v is the final velocity, u the initial velocity, a the acceleration, t the time. All in a straight line."
+      },
+      {
+        "kind": "Booklet",
+        "expr": "s = \\frac{(u + v)t}{2}",
+        "note": "s is the displacement along the chosen positive direction."
+      },
+      {
+        "kind": "Booklet",
+        "expr": "s = ut + \\tfrac{1}{2}at^{2}",
+        "note": "Use this when you know the start velocity, the acceleration and the time."
+      },
+      {
+        "kind": "Booklet",
+        "expr": "v^{2} = u^{2} + 2as",
+        "note": "Use this when the time is not given and not needed."
+      },
+      {
+        "kind": "Definition",
+        "expr": "a = \\dfrac{\\Delta v}{\\Delta t}",
+        "note": "Average acceleration. For these equations, a itself must be constant."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Uses v = u + at for a whole journey in which the car accelerates and then brakes.",
+        "fix": "The acceleration is not constant for the whole journey. Do the speeding-up part and the braking part separately."
+      },
+      {
+        "wrong": "A ball is dropped and the student puts u = 9.81.",
+        "fix": "Dropped means released from rest, so u = 0. 9.81 is the acceleration, g."
+      },
+      {
+        "wrong": "Takes upwards as positive, then substitutes g as +9.81.",
+        "fix": "If up is positive, acceleration is −9.81 because the pull of the Earth is downwards."
+      },
+      {
+        "wrong": "Writes s = 48 m for a car that went 30 m forward and 18 m back to the start.",
+        "fix": "Displacement is zero if it is back at the start. 48 m is the distance travelled, not s."
+      },
+      {
+        "wrong": "Squares only the velocity and not the whole bracket in v² = u² + 2as.",
+        "fix": "The square is on v and on u. 2as is not inside a bracket that you square."
+      },
+      {
+        "wrong": "Gives a velocity answer with no direction when the question asked for velocity.",
+        "fix": "Velocity is a vector. State the direction you chose as positive, or say forwards or backwards."
+      },
+      {
+        "wrong": "Uses s = ut + ½at² with t in minutes.",
+        "fix": "t is in seconds if a is in m s⁻² and s is in metres."
+      },
+      {
+        "wrong": "Rearranges v = u + at to a = v − u × t.",
+        "fix": "Divide by t only after the subtraction: a = (v − u) / t."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "These equations are for going in a straight line when the speeding-up stays the same.",
+      "If the object starts still, the start speed is zero. Pick forward as the positive direction and do not change your mind halfway through.",
+      "You have distance, two speeds, acceleration and time. Each equation ignores one of them. Use the equation that ignores the one you do not know."
+    ],
+    "visualNote": "Click the road. The rider starts still, then the speed grows by the same amount each second.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\text{end speed} = \\text{start speed} + \\text{acceleration} \\times \\text{time}",
+        "note": "The speed changes by the same amount every second."
+      },
+      {
+        "kind": "In words",
+        "expr": "\\text{distance} = \\text{start speed} \\times \\text{time} + \\tfrac{1}{2} \\times \\text{acceleration} \\times \\text{time}^{2}",
+        "note": "The extra half comes from the speed still changing."
+      },
+      {
+        "kind": "In words",
+        "expr": "(\\text{end speed})^{2} = (\\text{start speed})^{2} + 2 \\times \\text{acceleration} \\times \\text{distance}",
+        "note": "This one has no time in it."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They use one equation for a ride that speeds up and then slows down.",
+        "fix": "The speeding-up has to stay the same. Cut the ride into two pieces."
+      },
+      {
+        "wrong": "They think 9.81 is the start speed of a dropped ball.",
+        "fix": "A dropped ball starts still. 9.81 is how fast the speed grows each second."
+      },
+      {
+        "wrong": "They call up positive and then add 9.81.",
+        "fix": "Up is positive, so the Earth's pull is negative."
+      },
+      {
+        "wrong": "They say the person moved 48 m when they came back to the start.",
+        "fix": "Back at the start, the change of position is zero. 48 m is how much ground their feet covered."
+      },
+      {
+        "wrong": "They square the whole of u² + 2as again.",
+        "fix": "u is already squared. Do not square the whole line a second time."
+      },
+      {
+        "wrong": "They give a speed and forget to say which way.",
+        "fix": "Say forwards or backwards, matching the direction you called positive."
+      },
+      {
+        "wrong": "They leave the time in minutes.",
+        "fix": "Use seconds."
+      },
+      {
+        "wrong": "They subtract after multiplying by time.",
+        "fix": "Subtract the speeds first, then divide by the time."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A delivery rider leaves a set of traffic lights from rest on a straight, level road. For 8.0 s she accelerates at a steady 1.4 m s⁻². She then keeps that speed for a further 20 s. Take the direction of travel as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate her speed at the end of the 8.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The time and the acceleration are both known, and the start speed is known. Time is not missing, so this equation fits."
+            },
+            {
+              "tex": "u = 0",
+              "note": "She starts from rest at the lights."
+            },
+            {
+              "tex": "v = 0 + (1.4)(8.0)",
+              "note": "Put the acceleration and the time in with their units already in SI."
+            },
+            {
+              "tex": "v = 11\\,\\mathrm{m\\,s^{-1}}",
+              "note": "About 25 miles per hour, forwards. Two significant figures match the data."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the distance she travels during the 8.0 s of acceleration.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}at^{2}",
+              "note": "Final speed is not required in this equation, and we already know u, a and t."
+            },
+            {
+              "tex": "s = 0 + \\tfrac{1}{2}(1.4)(8.0)^{2}",
+              "note": "The ut term is zero because she started from rest."
+            },
+            {
+              "tex": "s = 45\\,\\mathrm{m}",
+              "note": "Square the time before you multiply. 8 squared is 64, not 16."
+            }
+          ]
+        },
+        {
+          "n": "c",
+          "marks": 2,
+          "ask": "Calculate the total distance she travels in the whole 28 s.",
+          "steps": [
+            {
+              "tex": "s_{\\text{steady}} = vt = (11)(20) = 220\\,\\mathrm{m}",
+              "note": "After 8.0 s the acceleration is zero, so the constant-acceleration equations are not used again. Distance is just speed times time."
+            },
+            {
+              "tex": "s_{\\text{total}} = 45 + 220 = 270\\,\\mathrm{m}",
+              "note": "Add the two pieces. Do not put 28 s into ½at²."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A tram approaches a platform at 14 m s⁻¹. The driver applies a constant braking force and the tram stops in 56 m. The track is straight."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration of the tram while it is braking.",
+          "steps": [
+            {
+              "tex": "v^{2} = u^{2} + 2as",
+              "note": "The stopping time is not given, so choose the equation with no t."
+            },
+            {
+              "tex": "0 = 14^{2} + 2a(56)",
+              "note": "The final velocity is zero because the tram stops. Forwards is positive, so the acceleration will come out negative."
+            },
+            {
+              "tex": "2a(56) = -196",
+              "note": "Move the squared start speed to the other side."
+            },
+            {
+              "tex": "a = \\dfrac{-196}{112} = -1.8\\,\\mathrm{m\\,s^{-2}}",
+              "note": "The minus sign means the acceleration is opposite to the motion: the tram is slowing down."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the time taken to stop.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "Now the acceleration is known, and time is the unknown."
+            },
+            {
+              "tex": "0 = 14 + (-1.8)t",
+              "note": "Keep the sign of a."
+            },
+            {
+              "tex": "t = \\dfrac{14}{1.8} = 7.8\\,\\mathrm{s}",
+              "note": "Time is positive. A negative time would mean the algebra has the wrong way round."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A student throws a ball vertically upwards at 12 m s⁻¹ from her hand. She catches it again at the same height. Take upwards as positive and use g = 9.81 m s⁻². Ignore air resistance."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the velocity of the ball when it returns to her hand.",
+          "steps": [
+            {
+              "tex": "v^{2} = u^{2} + 2as",
+              "note": "The displacement for the whole throw and catch is zero, because the ball is back at the hand."
+            },
+            {
+              "tex": "v^{2} = 12^{2} + 2(-9.81)(0)",
+              "note": "Up is positive, so the acceleration is negative."
+            },
+            {
+              "tex": "v = -12\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same size as the throw, but downwards. The negative sign is the direction."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the greatest height of the ball above her hand.",
+          "steps": [
+            {
+              "tex": "v = 0\\ \\text{at the top}",
+              "note": "The ball is instantaneously at rest at the highest point. It has not started coming down yet."
+            },
+            {
+              "tex": "0 = 12^{2} + 2(-9.81)s",
+              "note": "Use the upward journey only."
+            },
+            {
+              "tex": "s = \\dfrac{144}{19.62} = 7.3\\,\\mathrm{m}",
+              "note": "Height is a magnitude, so the positive value is the height above the hand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A car joins a motorway. It passes a marker at 18 m s⁻¹ and, 12 s later, passes a second marker 300 m further along the same straight lane. The acceleration is constant."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "s = ut + \\tfrac{1}{2}at^{2}",
+              "note": "s, u and t are known. v is not given, and this equation does not need it."
+            },
+            {
+              "tex": "300 = (18)(12) + \\tfrac{1}{2}a(12)^{2}",
+              "note": "Substitute before rearranging, so a sign error is easier to see."
+            },
+            {
+              "tex": "300 = 216 + 72a",
+              "note": "Half of 144 is 72, which multiplies a."
+            },
+            {
+              "tex": "a = \\dfrac{84}{72} = 1.2\\,\\mathrm{m\\,s^{-2}}",
+              "note": "Positive, so the car is speeding up in the direction of travel."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the speed at the second marker.",
+          "steps": [
+            {
+              "tex": "v = u + at = 18 + (1.2)(12)",
+              "note": "Same positive direction as in part (a)."
+            },
+            {
+              "tex": "v = 32\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Faster than 18, which matches a positive acceleration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "An engineer tests a lift. The lift starts from rest and moves upwards with a constant acceleration of 0.80 m s⁻² for 3.0 s. It then moves at constant velocity for 6.0 s. Take upwards as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the velocity at the end of the acceleration.",
+          "steps": [
+            {
+              "tex": "v = 0 + (0.80)(3.0)",
+              "note": "Starts from rest."
+            },
+            {
+              "tex": "v = 2.4\\,\\mathrm{m\\,s^{-1}}\\ \\text{upwards}",
+              "note": "State the direction because velocity was asked for."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the displacement of the lift from its start after the full 9.0 s.",
+          "steps": [
+            {
+              "tex": "s_1 = \\tfrac{1}{2}(0.80)(3.0)^{2} = 3.6\\,\\mathrm{m}",
+              "note": "Upwards during the acceleration."
+            },
+            {
+              "tex": "s_2 = (2.4)(6.0) = 14.4\\,\\mathrm{m}",
+              "note": "Constant velocity, so no ½at² term."
+            },
+            {
+              "tex": "s = 3.6 + 14.4 = 18\\,\\mathrm{m}\\ \\text{upwards}",
+              "note": "Both pieces are in the positive direction, so they add."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A hockey ball slides across level ice at 8.0 m s⁻¹. The ice gives it a constant acceleration of −0.40 m s⁻². The player wants to know if the ball will travel 70 m before it stops."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the distance the ball travels before it stops.",
+          "steps": [
+            {
+              "tex": "v = 0",
+              "note": "Stopping means the final velocity is zero, not that the acceleration is zero."
+            },
+            {
+              "tex": "0 = 8.0^{2} + 2(-0.40)s",
+              "note": "The negative acceleration is the slowing down."
+            },
+            {
+              "tex": "s = \\dfrac{64}{0.80} = 80\\,\\mathrm{m}",
+              "note": "It travels 80 m, which is more than 70 m, so it does get there."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Explain why a student who uses s = ut for the whole slide gets the wrong distance.",
+          "steps": [
+            {
+              "tex": "s = ut\\ \\text{needs constant velocity}",
+              "note": "The ball is slowing down the whole way, so the velocity is not 8.0 m s⁻¹ for the whole slide."
+            },
+            {
+              "tex": "\\text{that product is too large}",
+              "note": "Using the start speed for the whole time counts distance the ball never travels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A rocket sled on a straight rail starts from rest. After travelling 200 m its speed is 40 m s⁻¹. The acceleration is constant. The timing equipment fails, so the time is not recorded."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "v^{2} = u^{2} + 2as",
+              "note": "Time is unknown and not asked for yet."
+            },
+            {
+              "tex": "40^{2} = 0 + 2a(200)",
+              "note": "Starts from rest."
+            },
+            {
+              "tex": "a = \\dfrac{1600}{400} = 4.0\\,\\mathrm{m\\,s^{-2}}",
+              "note": "Along the rail, in the direction of travel."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the time taken.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "Acceleration is now known."
+            },
+            {
+              "tex": "t = \\dfrac{40}{4.0} = 10\\,\\mathrm{s}",
+              "note": "Check: average speed is 20 m s⁻¹, and 20 × 10 = 200 m, which matches the distance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Two students analyse the same ticker tape for a trolley on a ramp. The tape shows equal time gaps of 0.020 s. Five successive gaps measure 1.2 cm, 1.6 cm, 2.0 cm, 2.4 cm and 2.8 cm. The ramp is straight and the acceleration looks constant."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the average velocity during the first gap and during the fifth gap.",
+          "steps": [
+            {
+              "tex": "v_1 = \\dfrac{0.012}{0.020} = 0.60\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Change centimetres to metres before dividing."
+            },
+            {
+              "tex": "v_5 = \\dfrac{0.028}{0.020} = 1.4\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Each gap is the distance in the same 0.020 s, so a longer gap means a higher average speed."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "\\Delta t = 4 \\times 0.020 = 0.080\\,\\mathrm{s}",
+              "note": "From the middle of the first gap to the middle of the fifth gap is four intervals."
+            },
+            {
+              "tex": "a = \\dfrac{1.4 - 0.60}{0.080}",
+              "note": "Change in average velocity over that time."
+            },
+            {
+              "tex": "a = 10\\,\\mathrm{m\\,s^{-2}}",
+              "note": "Down the ramp. Two significant figures is enough for these tape lengths."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

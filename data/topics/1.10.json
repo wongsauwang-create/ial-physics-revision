@@ -1,0 +1,422 @@
+{
+  "blurb": "Weight is mg. Mass is not.",
+  "sim": "newton",
+  "diagram": "newton",
+  "exam": {
+    "summary": [
+      "Mass measures how much matter is in an object. It does not depend on where the object is. Weight is the gravitational force on that mass, W = mg, and it does depend on the gravitational field strength.",
+      "On Earth, g is 9.81 N kg⁻¹ unless a question tells you to use another value. Weight is a vector, downwards. Mass is a scalar.",
+      "A balance that is calibrated in kilograms is using the local weight to infer the mass. The reading in kilograms is still a mass."
+    ],
+    "visualNote": "Drag to change the force. For weight questions, remember the force is mg.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "W = mg",
+        "note": "g is the gravitational field strength."
+      },
+      {
+        "kind": "Definition",
+        "expr": "g = 9.81\\,\\mathrm{N\\,kg^{-1}}\\ \\text{on Earth}",
+        "note": "Use this unless the question gives another value."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Uses the original length where the extension is required.",
+        "fix": "Read the symbol in the equation. In F = kx, x is the extension."
+      },
+      {
+        "wrong": "Drops the unit, or mixes cm with m.",
+        "fix": "Convert to SI before you substitute, and put the unit on the answer."
+      },
+      {
+        "wrong": "Uses a vector equation but never states a direction.",
+        "fix": "Say which way is positive, then interpret the sign."
+      },
+      {
+        "wrong": "Applies one equation across a journey where the acceleration changes.",
+        "fix": "Split the journey. Each piece needs its own acceleration."
+      },
+      {
+        "wrong": "Quotes a formula that is not on the data booklet as if it were.",
+        "fix": "Start from a booklet line and show the rearrangement. Mark derived lines as derived."
+      },
+      {
+        "wrong": "Adds quantities that point in different directions as ordinary numbers.",
+        "fix": "Only scalars, or vectors that point the same way, add like that."
+      },
+      {
+        "wrong": "Forgets that efficiency is useful divided by total, and can exceed 1 in a wrong calculation.",
+        "fix": "If the answer is bigger than 1, the fraction is upside down."
+      },
+      {
+        "wrong": "Uses g = 10 without being told to.",
+        "fix": "Use 9.81 unless the question says otherwise."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Mass is how much stuff. It stays the same if you go to the Moon.",
+      "Weight is the pull of the planet. It gets smaller if g is smaller.",
+      "Weight points down. Mass does not point anywhere."
+    ],
+    "visualNote": "The pull downwards is the weight. The amount of stuff is the mass.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\text{weight} = \\text{mass} \\times g",
+        "note": "Weight is a force."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They use the whole length instead of the extra length.",
+        "fix": "Use only the extra bit when the equation says extension."
+      },
+      {
+        "wrong": "They mix centimetres and metres.",
+        "fix": "Change to metres first."
+      },
+      {
+        "wrong": "They forget to say which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use one sum for a ride that changes.",
+        "fix": "Cut the ride into pieces."
+      },
+      {
+        "wrong": "They invent a formula.",
+        "fix": "Start from the formula you were given and show the steps."
+      },
+      {
+        "wrong": "They add arrows that point different ways as plain numbers.",
+        "fix": "Same way: add. Opposite ways: subtract. Right angles: use Pythagoras."
+      },
+      {
+        "wrong": "They get an efficiency bigger than 1.",
+        "fix": "The useful amount cannot be more than the total."
+      },
+      {
+        "wrong": "They use 10 for g when they were not told to.",
+        "fix": "Use 9.81."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 50 kg is weighed on Earth. Take g = 9.81 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 50 \\times 9.81 = 490.50\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 50 kg is weighed on the Moon. Take g = 1.6 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 50 \\times 1.6 = 80.00\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 2.5 kg is weighed on Earth. Take g = 9.81 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 2.5 \\times 9.81 = 24.53\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 80 kg is weighed on Earth. Take g = 9.81 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 80 \\times 9.81 = 784.80\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 12 kg is weighed on Mars, where g is 3.7. Take g = 3.7 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 12 \\times 3.7 = 44.40\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 0.2 kg is weighed on Earth. Take g = 9.81 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 0.2 \\times 9.81 = 1.96\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 70 kg is weighed on Earth. Take g = 9.81 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 70 \\times 9.81 = 686.70\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "An object of mass 1.0 kg is weighed on a planet where g is 15. Take g = 15 N kg⁻¹. The mass does not change when the object is moved to a different planet. Only the gravitational field strength changes."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the weight.",
+          "steps": [
+            {
+              "tex": "W = mg",
+              "note": "Weight is a force. Mass is not."
+            },
+            {
+              "tex": "W = 1.0 \\times 15 = 15.00\\,\\mathrm{N}",
+              "note": "Downwards, towards the centre of the planet."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "State what stays the same if the object is taken somewhere with a different g.",
+          "steps": [
+            {
+              "tex": "\\text{the mass stays the same}",
+              "note": "Mass is the amount of matter. It is a scalar and does not depend on g."
+            },
+            {
+              "tex": "\\text{the weight changes}",
+              "note": "Weight is mg, so a different field strength means a different weight."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

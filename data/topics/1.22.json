@@ -1,0 +1,417 @@
+{
+  "blurb": "Efficiency is useful output divided by total input.",
+  "sim": "power",
+  "diagram": "power",
+  "exam": {
+    "summary": [
+      "Efficiency can be written for energy or for power, because the time cancels if the powers are steady.",
+      "It is a ratio. It has no unit. It cannot be greater than 1, or 100 percent.",
+      "A wasted thermal store is part of the input and is not useful."
+    ],
+    "visualNote": "The motor in the simulation wastes 60 J each second. Efficiency stays 0.80.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "\\text{efficiency} = \\dfrac{\\text{useful}}{\\text{total}}",
+        "note": "No unit. Cannot exceed 1."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Efficiency asks what fraction was useful.",
+      "It cannot be more than all of it.",
+      "Heat that you did not want still counts in the total."
+    ],
+    "visualNote": "Some of the energy is not useful. That keeps the fraction below one.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\text{efficiency} = \\dfrac{\\text{useful}}{\\text{total}}",
+        "note": "No unit. Cannot exceed 1."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A winch exerts a steady force of 400 N and moves its load at 0.5 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 400 \\times 0.5 = 200\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 200/0.80 = 250\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A tug exerts a steady force of 150 N and moves its load at 2 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 150 \\times 2 = 300\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 300/0.80 = 375\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A lift exerts a steady force of 80 N and moves its load at 1.2 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 80 \\times 1.2 = 96\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 96/0.80 = 120\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A crane exerts a steady force of 1000 N and moves its load at 0.3 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 1000 \\times 0.3 = 300\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 300/0.80 = 375\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A cyclist exerts a steady force of 60 N and moves its load at 4 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 60 \\times 4 = 240\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 240/0.80 = 300\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A hoist exerts a steady force of 250 N and moves its load at 0.8 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 250 \\times 0.8 = 200\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 200/0.80 = 250\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A conveyor exerts a steady force of 40 N and moves its load at 3 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 40 \\times 3 = 120\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 120/0.80 = 150\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A elevator exerts a steady force of 500 N and moves its load at 1 m s⁻¹ in the direction of the force. Twenty percent of the input power is wasted as a thermal store."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the useful power.",
+          "steps": [
+            {
+              "tex": "P = Fv",
+              "note": "Derived from P = E/t, because E = Fs and v = s/t."
+            },
+            {
+              "tex": "P = 500 \\times 1 = 500\\,\\mathrm{W}",
+              "note": "One watt is one joule per second."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the efficiency and the input power.",
+          "steps": [
+            {
+              "tex": "\\text{efficiency} = 0.80",
+              "note": "Useful divided by total. No unit, and not greater than 1."
+            },
+            {
+              "tex": "P_{\\mathrm{in}} = 500/0.80 = 625\\,\\mathrm{W}",
+              "note": "The wasted power is the other 20 percent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

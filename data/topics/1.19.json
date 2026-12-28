@@ -1,0 +1,417 @@
+{
+  "blurb": "The gravitational store changes by mgΔh.",
+  "sim": "energy",
+  "diagram": "energy",
+  "exam": {
+    "summary": [
+      "The booklet line is ΔE_grav = mgΔh. Δh is the change in height, not always the height above the floor.",
+      "Going up increases the gravitational store. Going down decreases it.",
+      "g is 9.81 N kg⁻¹ unless you are told otherwise."
+    ],
+    "visualNote": "Drag the mass up and down. The gravitational store follows the height.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+        "note": "Δh is the change in height."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Lifting something stores energy.",
+      "The store depends on how far the height changed.",
+      "Lowering something gives that energy back."
+    ],
+    "visualNote": "Higher means a bigger gravitational store.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+        "note": "Δh is the change in height."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 2 kg is released from rest and falls 5 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 2 \\times 9.81 \\times 5 = 98.1\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 5} = 9.90\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 0.5 kg is released from rest and falls 8 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 0.5 \\times 9.81 \\times 8 = 39.2\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 8} = 12.53\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 70 kg is released from rest and falls 1.5 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 70 \\times 9.81 \\times 1.5 = 1030.1\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 1.5} = 5.42\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 3 kg is released from rest and falls 4 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 3 \\times 9.81 \\times 4 = 117.7\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 4} = 8.86\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 1.2 kg is released from rest and falls 10 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 1.2 \\times 9.81 \\times 10 = 117.7\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 10} = 14.01\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 0.2 kg is released from rest and falls 3 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 0.2 \\times 9.81 \\times 3 = 5.9\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 3} = 7.67\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 50 kg is released from rest and falls 2 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 50 \\times 9.81 \\times 2 = 981.0\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 2} = 6.26\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A mass of 4 kg is released from rest and falls 6 m. Air resistance is negligible. Take g = 9.81 N kg⁻¹. Gravitational potential energy is measured from the lower point."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the loss of gravitational potential energy.",
+          "steps": [
+            {
+              "tex": "\\Delta E_{\\mathrm{grav}} = mg\\Delta h",
+              "note": "Booklet line. Δh is the change in height."
+            },
+            {
+              "tex": "\\Delta E = 4 \\times 9.81 \\times 6 = 235.4\\,\\mathrm{J}",
+              "note": "The gravitational store decreases."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the speed at the bottom.",
+          "steps": [
+            {
+              "tex": "\\tfrac{1}{2}mv^{2} = \\Delta E_{\\mathrm{grav}}",
+              "note": "Nothing is wasted, so the kinetic store gains what the gravitational store loses."
+            },
+            {
+              "tex": "v = \\sqrt{2 \\times 9.81 \\times 6} = 10.85\\,\\mathrm{m\\,s^{-1}}",
+              "note": "The mass cancels. Do not forget the square root."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

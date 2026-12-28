@@ -1,0 +1,385 @@
+{
+  "blurb": "If no outside force acts, total momentum stays the same.",
+  "sim": "carts",
+  "diagram": "carts",
+  "exam": {
+    "summary": [
+      "In a collision or explosion along a straight line, the total momentum before equals the total momentum after, provided no external resultant force acts along that line.",
+      "Take a positive direction. A velocity the other way is negative.",
+      "If the objects stick, they share one velocity afterwards. The total mass then multiplies that velocity."
+    ],
+    "visualNote": "Click to run the collision. The total stays 6 kg m s⁻¹.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "\\sum p_{\\text{before}} = \\sum p_{\\text{after}}",
+        "note": "If no external resultant force acts along the line."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "When two things hit and nothing else pushes along the line, the total momentum stays the same.",
+      "Pick one direction as positive.",
+      "If they stick, they move off together."
+    ],
+    "visualNote": "After they stick, they share the momentum.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\sum p_{\\text{before}} = \\sum p_{\\text{after}}",
+        "note": "If no external resultant force acts along the line."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 2 kg, moves at 3 m s⁻¹ to the right and sticks to trolley B, mass 1 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 2 \\times 3 + 0 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(2 + 1)v = 6.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 2.00\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 1 kg, moves at 4 m s⁻¹ to the right and sticks to trolley B, mass 1 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 1 \\times 4 + 0 = 4.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(1 + 1)v = 4.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 2.00\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 3 kg, moves at 2 m s⁻¹ to the right and sticks to trolley B, mass 1 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 3 \\times 2 + 0 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(3 + 1)v = 6.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 1.50\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 2 kg, moves at 5 m s⁻¹ to the right and sticks to trolley B, mass 3 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 2 \\times 5 + 0 = 10.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(2 + 3)v = 10.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 2.00\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 1 kg, moves at 6 m s⁻¹ to the right and sticks to trolley B, mass 2 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 1 \\times 6 + 0 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(1 + 2)v = 6.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 2.00\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 4 kg, moves at 2 m s⁻¹ to the right and sticks to trolley B, mass 2 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 4 \\times 2 + 0 = 8.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(4 + 2)v = 8.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 1.33\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 1.5 kg, moves at 4 m s⁻¹ to the right and sticks to trolley B, mass 0.5 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 1.5 \\times 4 + 0 = 6.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(1.5 + 0.5)v = 6.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 3.00\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "Trolley A, mass 2 kg, moves at 4 m s⁻¹ to the right and sticks to trolley B, mass 2 kg, which was at rest. The track is level and friction is small enough to ignore during the short collision. Right is positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the total momentum before the collision.",
+          "steps": [
+            {
+              "tex": "p = 2 \\times 4 + 0 = 8.00\\,\\mathrm{kg\\,m\\,s^{-1}}",
+              "note": "The stationary trolley contributes nothing."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the common speed afterwards.",
+          "steps": [
+            {
+              "tex": "(2 + 2)v = 8.00",
+              "note": "They stick, so one velocity, and total momentum is unchanged."
+            },
+            {
+              "tex": "v = 2.00\\,\\mathrm{m\\,s^{-1}}\\ \\text{to the right}",
+              "note": "Slower than the first trolley, which is what you expect when mass has been added."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
