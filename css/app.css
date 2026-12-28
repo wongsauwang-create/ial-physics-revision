@@ -212,6 +212,30 @@ button { cursor: pointer; }
 
 .graph-stage, .graph-host, .graph-svg { width: 100%; height: 100%; }
 
+.graph-host { position: relative; }
+
+.label-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.graph-label {
+  position: absolute;
+  color: #d7e3ef;
+  font-size: 12px;
+  line-height: 1.25;
+  text-shadow: 0 1px 2px #0c1016;
+}
+
+.graph-label.unit {
+  font-family: Fraunces, serif;
+  font-size: 15px;
+  color: #f4f8fb;
+}
+
 .graph-stage {
   position: relative;
   background:
@@ -326,16 +350,19 @@ button { cursor: pointer; }
 
 .section-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
 
-.section-chips a {
+.section-chips a,
+.section-chips button {
   color: var(--muted);
   text-decoration: none;
+  background: transparent;
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 4px 10px;
   font-size: 14px;
 }
 
-.section-chips a:hover { color: var(--ink); border-color: var(--cyan); }
+.section-chips a:hover,
+.section-chips button:hover { color: var(--ink); border-color: var(--cyan); }
 
 .topic h2 {
   margin: 28px 0 10px;
@@ -346,6 +373,29 @@ button { cursor: pointer; }
 }
 
 .topic p { line-height: 1.55; }
+
+.topic .prose p + p { margin-top: 0.75em; }
+
+.step-list { display: grid; gap: 8px; margin-top: 8px; }
+
+.step {
+  display: grid;
+  grid-template-columns: minmax(160px, 1.05fr) minmax(160px, 1fr);
+  gap: 14px;
+  align-items: center;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+
+.step-note { margin: 0; color: var(--muted); }
+
+.part { margin: 10px 0; }
+
+.part-ask { margin: 0 0 4px; }
+
+@media (max-width: 720px) {
+  .step { grid-template-columns: 1fr; }
+}
 
 .pending, .film-pending, .practice-intro { color: var(--muted); }
 
