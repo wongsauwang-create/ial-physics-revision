@@ -1,0 +1,1384 @@
+{
+  "units": [
+    {
+      "id": "u1",
+      "code": "1",
+      "paper": "WPH11",
+      "name": "Mechanics and Materials",
+      "chapters": [
+        {
+          "id": "u1-motion",
+          "name": "Motion",
+          "topics": [
+            {
+              "id": "1.1",
+              "point": 1,
+              "name": "Equations of Motion"
+            },
+            {
+              "id": "1.2",
+              "point": 2,
+              "name": "Motion Graphs"
+            },
+            {
+              "id": "1.3",
+              "point": 3,
+              "name": "Slope and Area of Motion Graphs"
+            },
+            {
+              "id": "1.4",
+              "point": 4,
+              "name": "Scalars and Vectors"
+            },
+            {
+              "id": "1.5",
+              "point": 5,
+              "name": "Resolving Vectors"
+            },
+            {
+              "id": "1.6",
+              "point": 6,
+              "name": "Adding Vectors"
+            },
+            {
+              "id": "1.7",
+              "point": 7,
+              "name": "Components of Velocity"
+            },
+            {
+              "id": "1.8",
+              "point": 8,
+              "name": "Free-body Force Diagrams"
+            }
+          ]
+        },
+        {
+          "id": "u1-forces-and-momentum",
+          "name": "Forces and momentum",
+          "topics": [
+            {
+              "id": "1.9",
+              "point": 9,
+              "name": "Force and Acceleration"
+            },
+            {
+              "id": "1.10",
+              "point": 10,
+              "name": "Mass, Weight and Gravitational Field Strength"
+            },
+            {
+              "id": "1.11",
+              "point": 11,
+              "name": "Core Practical 1 Investigating the Acceleration of Freefall"
+            },
+            {
+              "id": "1.12",
+              "point": 12,
+              "name": "Newton's Third Law of Motion"
+            },
+            {
+              "id": "1.13",
+              "point": 13,
+              "name": "Momentum"
+            },
+            {
+              "id": "1.14",
+              "point": 14,
+              "name": "Conservation of Linear Momentum"
+            }
+          ]
+        },
+        {
+          "id": "u1-moments",
+          "name": "Moments",
+          "topics": [
+            {
+              "id": "1.15",
+              "point": 15,
+              "name": "Moments"
+            },
+            {
+              "id": "1.16",
+              "point": 16,
+              "name": "Centre of Gravity and The Principle of Moments"
+            }
+          ]
+        },
+        {
+          "id": "u1-work-energy-and-power",
+          "name": "Work, energy and power",
+          "topics": [
+            {
+              "id": "1.17",
+              "point": 17,
+              "name": "Work"
+            },
+            {
+              "id": "1.18",
+              "point": 18,
+              "name": "Kinetic Energy"
+            },
+            {
+              "id": "1.19",
+              "point": 19,
+              "name": "Gravitational Potential Energy"
+            },
+            {
+              "id": "1.20",
+              "point": 20,
+              "name": "The Principle of Conservation of Energy"
+            },
+            {
+              "id": "1.21",
+              "point": 21,
+              "name": "Power"
+            },
+            {
+              "id": "1.22",
+              "point": 22,
+              "name": "Efficiency"
+            }
+          ]
+        },
+        {
+          "id": "u1-density-upthrust-and-viscous-drag",
+          "name": "Density, upthrust and viscous drag",
+          "topics": [
+            {
+              "id": "1.23",
+              "point": 23,
+              "name": "Density"
+            },
+            {
+              "id": "1.24",
+              "point": 24,
+              "name": "Upthrust"
+            },
+            {
+              "id": "1.25",
+              "point": 25,
+              "name": "Viscous Drag"
+            },
+            {
+              "id": "1.26",
+              "point": 26,
+              "name": "Core Practical 2 Investigating Viscosity"
+            }
+          ]
+        },
+        {
+          "id": "u1-stretching-materials",
+          "name": "Stretching materials",
+          "topics": [
+            {
+              "id": "1.27",
+              "point": 27,
+              "name": "Hooke's Law"
+            },
+            {
+              "id": "1.28",
+              "point": 28,
+              "name": "Stress, Strain and The Young Modulus"
+            },
+            {
+              "id": "1.29",
+              "point": 29,
+              "name": "Force-Extension Graphs"
+            },
+            {
+              "id": "1.30",
+              "point": 30,
+              "name": "Stress-Strain Graphs"
+            },
+            {
+              "id": "1.31",
+              "point": 31,
+              "name": "Core Practical 3 Investigating Young Modulus"
+            },
+            {
+              "id": "1.32",
+              "point": 32,
+              "name": "Elastic Strain Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "code": "2",
+      "paper": "WPH12",
+      "name": "Waves and Electricity",
+      "chapters": [
+        {
+          "id": "u2-transverse-and-longitudinal-waves",
+          "name": "Transverse and longitudinal waves",
+          "topics": [
+            {
+              "id": "2.1",
+              "point": 1,
+              "name": "Properties of Waves"
+            },
+            {
+              "id": "2.2",
+              "point": 2,
+              "name": "The Wave Equation"
+            },
+            {
+              "id": "2.3",
+              "point": 3,
+              "name": "Longitudinal Waves"
+            },
+            {
+              "id": "2.4",
+              "point": 4,
+              "name": "Transverse Waves"
+            },
+            {
+              "id": "2.5",
+              "point": 5,
+              "name": "Representing Waves on Graphs"
+            },
+            {
+              "id": "2.6",
+              "point": 6,
+              "name": "Core Practical 4 Investigating the Speed of Sound"
+            }
+          ]
+        },
+        {
+          "id": "u2-interference-and-stationary-waves",
+          "name": "Interference and stationary waves",
+          "topics": [
+            {
+              "id": "2.7",
+              "point": 7,
+              "name": "Interference and Superposition of Waves"
+            },
+            {
+              "id": "2.8",
+              "point": 8,
+              "name": "Phase and Path Difference"
+            },
+            {
+              "id": "2.9",
+              "point": 9,
+              "name": "Stationary Waves"
+            },
+            {
+              "id": "2.10",
+              "point": 10,
+              "name": "Wave Speed on a Stretched String"
+            },
+            {
+              "id": "2.11",
+              "point": 11,
+              "name": "Core Practical 5 Investigating Stationary Waves"
+            }
+          ]
+        },
+        {
+          "id": "u2-refraction-reflection-and-polarisation",
+          "name": "Refraction, reflection and polarisation",
+          "topics": [
+            {
+              "id": "2.12",
+              "point": 12,
+              "name": "Equation for the Intensity of Radiation"
+            },
+            {
+              "id": "2.13",
+              "point": 13,
+              "name": "Refraction and Refractive Index"
+            },
+            {
+              "id": "2.14",
+              "point": 14,
+              "name": "Critical Angle"
+            },
+            {
+              "id": "2.15",
+              "point": 15,
+              "name": "Total Internal Reflection"
+            },
+            {
+              "id": "2.16",
+              "point": 16,
+              "name": "Measuring Refractive Index"
+            },
+            {
+              "id": "2.17",
+              "point": 17,
+              "name": "Plane Polarisation"
+            }
+          ]
+        },
+        {
+          "id": "u2-waves-electrons-and-photons",
+          "name": "Waves, electrons and photons",
+          "topics": [
+            {
+              "id": "2.18",
+              "point": 18,
+              "name": "Diffraction"
+            },
+            {
+              "id": "2.19",
+              "point": 19,
+              "name": "The Diffraction Grating Equation"
+            },
+            {
+              "id": "2.20",
+              "point": 20,
+              "name": "Core Practical 6 Investigating Diffraction Gratings"
+            },
+            {
+              "id": "2.21",
+              "point": 21,
+              "name": "The Wave Nature of Electrons"
+            },
+            {
+              "id": "2.22",
+              "point": 22,
+              "name": "The de Broglie Equation"
+            },
+            {
+              "id": "2.23",
+              "point": 23,
+              "name": "Transmission and Reflection of Waves"
+            },
+            {
+              "id": "2.24",
+              "point": 24,
+              "name": "Pulse-Echo Technique"
+            },
+            {
+              "id": "2.25",
+              "point": 25,
+              "name": "Wave-Particle Duality"
+            },
+            {
+              "id": "2.26",
+              "point": 26,
+              "name": "Energy of a Photon"
+            }
+          ]
+        },
+        {
+          "id": "u2-the-photoelectric-effect-and-atomic-spectra",
+          "name": "The photoelectric effect and atomic spectra",
+          "topics": [
+            {
+              "id": "2.27",
+              "point": 27,
+              "name": "The Photoelectric Effect"
+            },
+            {
+              "id": "2.28",
+              "point": 28,
+              "name": "The Photoelectric Equation"
+            },
+            {
+              "id": "2.29",
+              "point": 29,
+              "name": "The Electronvolt"
+            },
+            {
+              "id": "2.30",
+              "point": 30,
+              "name": "The Particle Nature of EM Radiation"
+            },
+            {
+              "id": "2.31",
+              "point": 31,
+              "name": "Atomic Line Spectra"
+            }
+          ]
+        },
+        {
+          "id": "u2-current-potential-difference-resistance-and-power",
+          "name": "Current, potential difference, resistance and power",
+          "topics": [
+            {
+              "id": "2.32",
+              "point": 32,
+              "name": "Electric Current"
+            },
+            {
+              "id": "2.33",
+              "point": 33,
+              "name": "Potential Difference"
+            },
+            {
+              "id": "2.34",
+              "point": 34,
+              "name": "Ohm's Law"
+            },
+            {
+              "id": "2.35",
+              "point": 35,
+              "name": "Charge Conservation in Circuits"
+            },
+            {
+              "id": "2.36",
+              "point": 36,
+              "name": "Energy Conservation in Circuits"
+            },
+            {
+              "id": "2.37",
+              "point": 37,
+              "name": "Resistance in Series and Parallel"
+            },
+            {
+              "id": "2.38",
+              "point": 38,
+              "name": "Electrical Power"
+            },
+            {
+              "id": "2.39",
+              "point": 39,
+              "name": "Current-Potential Difference Graphs"
+            }
+          ]
+        },
+        {
+          "id": "u2-resistance-resistivity-and-potential-dividers",
+          "name": "Resistance, resistivity and potential dividers",
+          "topics": [
+            {
+              "id": "2.40",
+              "point": 40,
+              "name": "Electrical Resistivity"
+            },
+            {
+              "id": "2.41",
+              "point": 41,
+              "name": "Core Practical 7 Investigating Resistivity"
+            },
+            {
+              "id": "2.42",
+              "point": 42,
+              "name": "Calculating Current and Drift Velocity"
+            },
+            {
+              "id": "2.43",
+              "point": 43,
+              "name": "Potential Difference and Conductor Length"
+            },
+            {
+              "id": "2.44",
+              "point": 44,
+              "name": "Potential Dividers"
+            },
+            {
+              "id": "2.45",
+              "point": 45,
+              "name": "Potential Dividers and Variable Resistance"
+            }
+          ]
+        },
+        {
+          "id": "u2-e-m-f-and-modelling-resistance",
+          "name": "E.m.f. and modelling resistance",
+          "topics": [
+            {
+              "id": "2.46",
+              "point": 46,
+              "name": "Electromotive Force"
+            },
+            {
+              "id": "2.47",
+              "point": 47,
+              "name": "Internal Resistance"
+            },
+            {
+              "id": "2.48",
+              "point": 48,
+              "name": "E.M.F. vs. Terminal Potential Difference"
+            },
+            {
+              "id": "2.49",
+              "point": 49,
+              "name": "Core Practical 8 Investigating E.M.F. and Internal Resistance"
+            },
+            {
+              "id": "2.50",
+              "point": 50,
+              "name": "Resistance and Temperature"
+            },
+            {
+              "id": "2.51",
+              "point": 51,
+              "name": "Resistance and Illumination"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "code": "3",
+      "paper": "WPH13",
+      "name": "Practical Skills in Physics I",
+      "chapters": [
+        {
+          "id": "u3-practical-skills-i-planning",
+          "name": "Planning",
+          "topics": [
+            {
+              "id": "3.1",
+              "point": 1,
+              "name": "Identifying Apparatus"
+            },
+            {
+              "id": "3.2",
+              "point": 2,
+              "name": "Range and Resolution of Instruments"
+            },
+            {
+              "id": "3.3",
+              "point": 3,
+              "name": "Calibrating Instruments"
+            },
+            {
+              "id": "3.4",
+              "point": 4,
+              "name": "Measuring Variables"
+            },
+            {
+              "id": "3.5",
+              "point": 5,
+              "name": "Control Variables and Fair Tests"
+            },
+            {
+              "id": "3.6",
+              "point": 6,
+              "name": "Repeat Readings"
+            },
+            {
+              "id": "3.7",
+              "point": 7,
+              "name": "Health and Safety"
+            },
+            {
+              "id": "3.8",
+              "point": 8,
+              "name": "Data Collection"
+            },
+            {
+              "id": "3.9",
+              "point": 9,
+              "name": "Uncertainty and Systematic Errors"
+            },
+            {
+              "id": "3.10",
+              "point": 10,
+              "name": "Wider Implications"
+            }
+          ]
+        },
+        {
+          "id": "u3-practical-skills-i-implementation-and-measurements",
+          "name": "Implementation and measurements",
+          "topics": [
+            {
+              "id": "3.11",
+              "point": 11,
+              "name": "Number of Readings"
+            },
+            {
+              "id": "3.12",
+              "point": 12,
+              "name": "Range of Measurements"
+            },
+            {
+              "id": "3.13",
+              "point": 13,
+              "name": "Significant Figures"
+            },
+            {
+              "id": "3.14",
+              "point": 14,
+              "name": "Anomalous Readings"
+            },
+            {
+              "id": "3.15",
+              "point": 15,
+              "name": "Using a Micrometer"
+            },
+            {
+              "id": "3.16",
+              "point": 16,
+              "name": "Evaluating Experiments"
+            }
+          ]
+        },
+        {
+          "id": "u3-practical-skills-i-processing-results",
+          "name": "Processing results",
+          "topics": [
+            {
+              "id": "3.17",
+              "point": 17,
+              "name": "Calculations using Experimental Data"
+            },
+            {
+              "id": "3.18",
+              "point": 18,
+              "name": "Plotting Graphs"
+            },
+            {
+              "id": "3.19",
+              "point": 19,
+              "name": "Using Units Correctly"
+            },
+            {
+              "id": "3.20",
+              "point": 20,
+              "name": "Identifying Graphical Relationships"
+            },
+            {
+              "id": "3.21",
+              "point": 21,
+              "name": "Interpreting Graphs"
+            },
+            {
+              "id": "3.22",
+              "point": 22,
+              "name": "Reducing Errors"
+            },
+            {
+              "id": "3.23",
+              "point": 23,
+              "name": "Suggesting Improvements"
+            },
+            {
+              "id": "3.24",
+              "point": 24,
+              "name": "Uncertainties"
+            },
+            {
+              "id": "3.25",
+              "point": 25,
+              "name": "Determining Uncertainty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "code": "4",
+      "paper": "WPH14",
+      "name": "Further Mechanics, Fields and Particles",
+      "chapters": [
+        {
+          "id": "u4-momentum-and-impulse",
+          "name": "Momentum and impulse",
+          "topics": [
+            {
+              "id": "4.1",
+              "point": 1,
+              "name": "Impulse"
+            },
+            {
+              "id": "4.2",
+              "point": 2,
+              "name": "Core Practical 9 Investigating Impulse"
+            },
+            {
+              "id": "4.3",
+              "point": 3,
+              "name": "Applying Conservation of Linear Momentum"
+            },
+            {
+              "id": "4.4",
+              "point": 4,
+              "name": "Core Practical 10 Investigating Collisions using ICT"
+            },
+            {
+              "id": "4.5",
+              "point": 5,
+              "name": "Elastic and Inelastic Collisions"
+            },
+            {
+              "id": "4.6",
+              "point": 6,
+              "name": "Energy-Momentum Relation"
+            }
+          ]
+        },
+        {
+          "id": "u4-circular-motion",
+          "name": "Circular motion",
+          "topics": [
+            {
+              "id": "4.7",
+              "point": 7,
+              "name": "Radians and Angular Displacement"
+            },
+            {
+              "id": "4.8",
+              "point": 8,
+              "name": "Angular Velocity"
+            },
+            {
+              "id": "4.9",
+              "point": 9,
+              "name": "Centripetal Acceleration"
+            },
+            {
+              "id": "4.10",
+              "point": 10,
+              "name": "Maintaining Circular Motion"
+            },
+            {
+              "id": "4.11",
+              "point": 11,
+              "name": "Centripetal Force"
+            }
+          ]
+        },
+        {
+          "id": "u4-electric-fields",
+          "name": "Electric fields",
+          "topics": [
+            {
+              "id": "4.12",
+              "point": 12,
+              "name": "Defining an Electric Field"
+            },
+            {
+              "id": "4.13",
+              "point": 13,
+              "name": "Electric Field Strength"
+            },
+            {
+              "id": "4.14",
+              "point": 14,
+              "name": "Electric Force between Two Charges"
+            },
+            {
+              "id": "4.15",
+              "point": 15,
+              "name": "Electric Field due to a Point Charge"
+            },
+            {
+              "id": "4.16",
+              "point": 16,
+              "name": "Electric Field and Potential"
+            },
+            {
+              "id": "4.17",
+              "point": 17,
+              "name": "Electric Field between Parallel Plates"
+            },
+            {
+              "id": "4.18",
+              "point": 18,
+              "name": "Electric Potential for a Radial Field"
+            },
+            {
+              "id": "4.19",
+              "point": 19,
+              "name": "Representing Radial and Uniform Electric Fields"
+            }
+          ]
+        },
+        {
+          "id": "u4-capacitance",
+          "name": "Capacitance",
+          "topics": [
+            {
+              "id": "4.20",
+              "point": 20,
+              "name": "Capacitance"
+            },
+            {
+              "id": "4.21",
+              "point": 21,
+              "name": "Energy Stored by a Capacitor"
+            },
+            {
+              "id": "4.22",
+              "point": 22,
+              "name": "Charge and Discharge Curves"
+            },
+            {
+              "id": "4.23",
+              "point": 23,
+              "name": "Core Practical 11 Investigating Capacitor Charge and Discharge"
+            },
+            {
+              "id": "4.24",
+              "point": 24,
+              "name": "Exponential Discharge in a Capacitor"
+            }
+          ]
+        },
+        {
+          "id": "u4-magnetic-fields",
+          "name": "Magnetic fields",
+          "topics": [
+            {
+              "id": "4.25",
+              "point": 25,
+              "name": "Magnetic Flux Density, Flux and Flux Linkage"
+            },
+            {
+              "id": "4.26",
+              "point": 26,
+              "name": "Magnetic Force on a Charged Particle"
+            },
+            {
+              "id": "4.27",
+              "point": 27,
+              "name": "Magnetic Force on a Current-Carrying Conductor"
+            },
+            {
+              "id": "4.28",
+              "point": 28,
+              "name": "Induced E.M.F in a Moving Coil"
+            },
+            {
+              "id": "4.29",
+              "point": 29,
+              "name": "Induced E.M.F between Linked Coils"
+            },
+            {
+              "id": "4.30",
+              "point": 30,
+              "name": "Faraday and Lenz's Law"
+            }
+          ]
+        },
+        {
+          "id": "u4-exploring-the-structure-of-matter",
+          "name": "Exploring the structure of matter",
+          "topics": [
+            {
+              "id": "4.31",
+              "point": 31,
+              "name": "Nucleon and Proton Number"
+            },
+            {
+              "id": "4.32",
+              "point": 32,
+              "name": "The Nuclear Model of the Atom"
+            },
+            {
+              "id": "4.33",
+              "point": 33,
+              "name": "Thermionic Emission"
+            },
+            {
+              "id": "4.34",
+              "point": 34,
+              "name": "Particle Accelerators and Detectors"
+            },
+            {
+              "id": "4.35",
+              "point": 35,
+              "name": "Radius of a Charged Particle in a Magnetic Field"
+            },
+            {
+              "id": "4.36",
+              "point": 36,
+              "name": "Interpreting Particle Tracks"
+            },
+            {
+              "id": "4.37",
+              "point": 37,
+              "name": "High Energy Particle Collisions"
+            },
+            {
+              "id": "4.38",
+              "point": 38,
+              "name": "Annihilation of Matter and Antimatter"
+            },
+            {
+              "id": "4.39",
+              "point": 39,
+              "name": "Unit Conversions for Energy and Mass"
+            },
+            {
+              "id": "4.40",
+              "point": 40,
+              "name": "Relativistic Situations"
+            }
+          ]
+        },
+        {
+          "id": "u4-particle-interactions-and-conservation",
+          "name": "Particle interactions and conservation",
+          "topics": [
+            {
+              "id": "4.41",
+              "point": 41,
+              "name": "The Standard Model"
+            },
+            {
+              "id": "4.42",
+              "point": 42,
+              "name": "Antimatter"
+            },
+            {
+              "id": "4.43",
+              "point": 43,
+              "name": "Conservation Laws in Particle Physics"
+            },
+            {
+              "id": "4.44",
+              "point": 44,
+              "name": "Particle Interaction Equations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "code": "5",
+      "paper": "WPH15",
+      "name": "Thermodynamics, Radiation, Oscillations and Cosmology",
+      "chapters": [
+        {
+          "id": "u5-thermal-energy-transfer",
+          "name": "Thermal energy transfer",
+          "topics": [
+            {
+              "id": "5.1",
+              "point": 1,
+              "name": "Specific Heat Capacity and Latent Heat"
+            },
+            {
+              "id": "5.2",
+              "point": 2,
+              "name": "Core Practical 12 Calibrating a Thermistor"
+            },
+            {
+              "id": "5.3",
+              "point": 3,
+              "name": "Core Practical 13 Investigating Specific Latent Heat"
+            }
+          ]
+        },
+        {
+          "id": "u5-kinetic-theory-and-ideal-gases",
+          "name": "Kinetic theory and ideal gases",
+          "topics": [
+            {
+              "id": "5.4",
+              "point": 4,
+              "name": "Internal Energy"
+            },
+            {
+              "id": "5.5",
+              "point": 5,
+              "name": "Temperature and Absolute Zero"
+            },
+            {
+              "id": "5.6",
+              "point": 6,
+              "name": "Ideal Gas Equation"
+            },
+            {
+              "id": "5.7",
+              "point": 7,
+              "name": "Core Practical 14 Investigating Gas Pressure and Volume"
+            },
+            {
+              "id": "5.8",
+              "point": 8,
+              "name": "Average Molecular Kinetic Energy"
+            }
+          ]
+        },
+        {
+          "id": "u5-nuclear-fusion-and-fission",
+          "name": "Nuclear fusion and fission",
+          "topics": [
+            {
+              "id": "5.9",
+              "point": 9,
+              "name": "Nuclear Binding Energy and Mass Deficit"
+            },
+            {
+              "id": "5.10",
+              "point": 10,
+              "name": "Atomic Mass Unit"
+            },
+            {
+              "id": "5.11",
+              "point": 11,
+              "name": "Binding Energy per Nucleon Graph"
+            },
+            {
+              "id": "5.12",
+              "point": 12,
+              "name": "Nuclear Fusion"
+            }
+          ]
+        },
+        {
+          "id": "u5-radioactivity-decay",
+          "name": "Radioactive decay",
+          "topics": [
+            {
+              "id": "5.13",
+              "point": 13,
+              "name": "Background Radiation"
+            },
+            {
+              "id": "5.14",
+              "point": 14,
+              "name": "Alpha, Beta and Gamma Radiation"
+            },
+            {
+              "id": "5.15",
+              "point": 15,
+              "name": "Nuclear Decay Equations"
+            },
+            {
+              "id": "5.16",
+              "point": 16,
+              "name": "Core Practical 15 Investigating Gamma Radiation Absorption"
+            },
+            {
+              "id": "5.17",
+              "point": 17,
+              "name": "The Random Nature of Nuclear Decay"
+            },
+            {
+              "id": "5.18",
+              "point": 18,
+              "name": "Equations for Nuclear Physics"
+            }
+          ]
+        },
+        {
+          "id": "u5-simple-harmonic-motion",
+          "name": "Simple harmonic motion",
+          "topics": [
+            {
+              "id": "5.19",
+              "point": 19,
+              "name": "Conditions for Simple Harmonic Motion"
+            },
+            {
+              "id": "5.20",
+              "point": 20,
+              "name": "Equations for Simple Harmonic Motion"
+            },
+            {
+              "id": "5.21",
+              "point": 21,
+              "name": "Period of Simple Harmonic Oscillators"
+            },
+            {
+              "id": "5.22",
+              "point": 22,
+              "name": "Displacement-Time Graph for an Oscillator"
+            },
+            {
+              "id": "5.23",
+              "point": 23,
+              "name": "Velocity-Time Graph for an Oscillator"
+            }
+          ]
+        },
+        {
+          "id": "u5-resonance",
+          "name": "Resonance",
+          "topics": [
+            {
+              "id": "5.24",
+              "point": 24,
+              "name": "Resonance"
+            },
+            {
+              "id": "5.25",
+              "point": 25,
+              "name": "Core Practical 16 Investigating Resonance"
+            },
+            {
+              "id": "5.26",
+              "point": 26,
+              "name": "Damped and Undamped Oscillating Systems"
+            },
+            {
+              "id": "5.27",
+              "point": 27,
+              "name": "Free and Forced Oscillations"
+            },
+            {
+              "id": "5.28",
+              "point": 28,
+              "name": "Resonance Graphs"
+            },
+            {
+              "id": "5.29",
+              "point": 29,
+              "name": "Damping and Plastic Deformation"
+            }
+          ]
+        },
+        {
+          "id": "u5-gravitational-fields",
+          "name": "Gravitational fields",
+          "topics": [
+            {
+              "id": "5.30",
+              "point": 30,
+              "name": "Gravitational Fields"
+            },
+            {
+              "id": "5.31",
+              "point": 31,
+              "name": "Gravitational Field Strength"
+            },
+            {
+              "id": "5.32",
+              "point": 32,
+              "name": "Newton’s Law of Universal Gravitation"
+            },
+            {
+              "id": "5.33",
+              "point": 33,
+              "name": "Gravitational Field due to a Point Mass"
+            },
+            {
+              "id": "5.34",
+              "point": 34,
+              "name": "Gravitational Potential for a Radial Field"
+            },
+            {
+              "id": "5.35",
+              "point": 35,
+              "name": "Comparing Electric and Gravitational Fields"
+            },
+            {
+              "id": "5.36",
+              "point": 36,
+              "name": "Orbital Motion"
+            }
+          ]
+        },
+        {
+          "id": "u5-black-body-radiation",
+          "name": "Black-body radiation",
+          "topics": [
+            {
+              "id": "5.37",
+              "point": 37,
+              "name": "Black Body Radiation"
+            },
+            {
+              "id": "5.38",
+              "point": 38,
+              "name": "Stefan-Boltzmann Law"
+            },
+            {
+              "id": "5.39",
+              "point": 39,
+              "name": "Wien’s Law"
+            }
+          ]
+        },
+        {
+          "id": "u5-astronomy",
+          "name": "Astronomy",
+          "topics": [
+            {
+              "id": "5.40",
+              "point": 40,
+              "name": "Inverse Square Law of Flux"
+            },
+            {
+              "id": "5.41",
+              "point": 41,
+              "name": "Parallax"
+            },
+            {
+              "id": "5.42",
+              "point": 42,
+              "name": "Standard Candles"
+            },
+            {
+              "id": "5.43",
+              "point": 43,
+              "name": "The Hertzsprung-Russell Diagram"
+            },
+            {
+              "id": "5.44",
+              "point": 44,
+              "name": "The Life Cycle of Stars"
+            }
+          ]
+        },
+        {
+          "id": "u5-cosmology",
+          "name": "Cosmology",
+          "topics": [
+            {
+              "id": "5.45",
+              "point": 45,
+              "name": "Doppler Shift"
+            },
+            {
+              "id": "5.46",
+              "point": 46,
+              "name": "Equations for Cosmology"
+            },
+            {
+              "id": "5.47",
+              "point": 47,
+              "name": "Cosmology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "code": "6",
+      "paper": "WPH16",
+      "name": "Practical Skills in Physics II",
+      "chapters": [
+        {
+          "id": "u6-practical-skills-ii-planning",
+          "name": "Planning",
+          "topics": [
+            {
+              "id": "6.1",
+              "point": 1,
+              "name": "Identifying Appropriate Apparatus"
+            },
+            {
+              "id": "6.2",
+              "point": 2,
+              "name": "Calibrating Instruments"
+            },
+            {
+              "id": "6.3",
+              "point": 3,
+              "name": "Measuring Variables"
+            },
+            {
+              "id": "6.4",
+              "point": 4,
+              "name": "Control Variables and Fair Tests"
+            },
+            {
+              "id": "6.5",
+              "point": 5,
+              "name": "Repeat Readings"
+            },
+            {
+              "id": "6.6",
+              "point": 6,
+              "name": "Health and Safety"
+            },
+            {
+              "id": "6.7",
+              "point": 7,
+              "name": "Data Collection"
+            }
+          ]
+        },
+        {
+          "id": "u6-practical-skills-ii-implementation-and-measurements",
+          "name": "Implementation and measurements",
+          "topics": [
+            {
+              "id": "6.8",
+              "point": 8,
+              "name": "Evaluating Experiments"
+            },
+            {
+              "id": "6.9",
+              "point": 9,
+              "name": "Number of Readings"
+            },
+            {
+              "id": "6.10",
+              "point": 10,
+              "name": "Range of Measurements"
+            },
+            {
+              "id": "6.11",
+              "point": 11,
+              "name": "Significant Figures"
+            },
+            {
+              "id": "6.12",
+              "point": 12,
+              "name": "Correcting Units"
+            },
+            {
+              "id": "6.13",
+              "point": 13,
+              "name": "Anomalous Readings"
+            }
+          ]
+        },
+        {
+          "id": "u6-practical-skills-ii-analysis",
+          "name": "Analysis",
+          "topics": [
+            {
+              "id": "6.14",
+              "point": 14,
+              "name": "Calculations using Experimental Data"
+            },
+            {
+              "id": "6.15",
+              "point": 15,
+              "name": "Plotting Graphs"
+            },
+            {
+              "id": "6.16",
+              "point": 16,
+              "name": "Using Units Correctly"
+            },
+            {
+              "id": "6.17",
+              "point": 17,
+              "name": "Trend and Patterns in Experimental Data"
+            },
+            {
+              "id": "6.18",
+              "point": 18,
+              "name": "Interpreting Graphs"
+            },
+            {
+              "id": "6.19",
+              "point": 19,
+              "name": "Precision and Accuracy"
+            },
+            {
+              "id": "6.20",
+              "point": 20,
+              "name": "Reducing Errors"
+            },
+            {
+              "id": "6.21",
+              "point": 21,
+              "name": "Suggesting Improvements"
+            },
+            {
+              "id": "6.22",
+              "point": 22,
+              "name": "Uncertainties"
+            },
+            {
+              "id": "6.23",
+              "point": 23,
+              "name": "Calculating Percentage Uncertainties"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

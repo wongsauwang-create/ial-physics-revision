@@ -1,0 +1,173 @@
+{
+  "blurb": "Force is proportional to extension, up to the limit of proportionality.",
+  "exam": {
+    "summary": "Up to the limit of proportionality, the force on a spring or wire is proportional to its extension. Stiffness k is the force per unit extension and equals the gradient of the straight region on a force–extension graph. The area under that graph is the elastic strain energy. The data booklet lists F = kx and E_el = ½Fx. Substituting F = kx produces E_el = ½kx², so that form is derived. The same two booklet lines apply in compression, and x is the change in length. Beyond the limit of proportionality the line bends and k is no longer constant. Stiffness belongs to the sample. The Young modulus belongs to the material.",
+    "visualNote": "k is the gradient. The gold triangle is the elastic strain energy. The length marked x is the extension, not the original length. This simulation stays inside the straight region.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "F = kx",
+        "note": "F is the tensile or compressive force (N), k is the stiffness (N m⁻¹), and x is the extension or compression (m)."
+      },
+      {
+        "kind": "Booklet",
+        "expr": "E_el = ½Fx",
+        "note": "Elastic strain energy in joules. It equals the area under the force–extension graph."
+      },
+      {
+        "kind": "Derived",
+        "expr": "E_el = ½kx²",
+        "note": "Replace F with kx in the booklet energy line. Use it only while the graph is straight."
+      },
+      {
+        "kind": "Definition",
+        "expr": "k = F / x",
+        "note": "Stiffness is the gradient of the straight region. Its unit is N m⁻¹."
+      },
+      {
+        "kind": "Definition",
+        "expr": "limit of proportionality",
+        "note": "The end of the straight region. Hooke's law applies up to there."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "A 0.20 m spring is pulled to 0.24 m by 4.0 N, so k = 4.0 / 0.20 = 20 N m⁻¹.",
+        "fix": "x is the extension, 0.040 m. k = 4.0 / 0.040 = 100 N m⁻¹."
+      },
+      {
+        "wrong": "The area under the force–extension graph is k, and the gradient is the energy.",
+        "fix": "The gradient of the straight region is k. The area is E_el."
+      },
+      {
+        "wrong": "At F = 3.2 N and x = 0.080 m the energy is Fx = 0.256 J.",
+        "fix": "The straight graph encloses a triangle. E_el = ½Fx = 0.128 J."
+      },
+      {
+        "wrong": "The graph has already curved, but E_el = ½kx² is still fine if k came from the start of the line.",
+        "fix": "Past the limit of proportionality, k is not constant. Find the energy from the area under the actual curve."
+      },
+      {
+        "wrong": "The gradient of this force–extension graph is the Young modulus.",
+        "fix": "That gradient is the stiffness of this sample. The Young modulus is read from a stress–strain graph and belongs to the material."
+      },
+      {
+        "wrong": "Hooke's law is only for stretching, so a compression has no k.",
+        "fix": "Compression follows F = kx until the limit of proportionality. x is the change in length."
+      },
+      {
+        "wrong": "x = 4.0 cm and k = 40, so F = 40 × 4.0 = 160 N.",
+        "fix": "Use metres. x = 0.040 m and F = 40 × 0.040 = 1.6 N."
+      },
+      {
+        "wrong": "k is the gradient between two points that are both past the limit of proportionality.",
+        "fix": "Both points have to lie on the straight region. A chord on the curve is not the stiffness."
+      }
+    ]
+  },
+  "simple": {
+    "summary": "A spring gets longer when you pull it. Pull a little, and it grows a little. Pull twice as hard, and it grows twice as much, while the spring is still being fair. That rule is Hooke's law. The letter k tells how hard the spring fights back. A big k is a stiff spring. A small k is a soft one. The extra length is called x. x is only the added bit, not the whole spring. Let go, and a fair spring returns. Pull too hard and the spring stays long. The straight-line picture then bends, and the rule has stopped. The energy stored is the triangle under that straight line: half of the pull times the extra length.",
+    "visualNote": "Move the sliders. A bigger pull makes a bigger stretch. The line stays straight. The gold triangle is the energy stored in the spring.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "pull = stiffness × extra length",
+        "note": "This is F = kx. F is the pull, k is how much the spring fights, and x is only the extra length."
+      },
+      {
+        "kind": "In words",
+        "expr": "stored energy = half × pull × extra length",
+        "note": "The space under the straight line is a triangle. A triangle is half of the box around it."
+      },
+      {
+        "kind": "In words",
+        "expr": "a big k is a stiff spring",
+        "note": "The same pull makes a smaller extra length when k is big."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They measure the whole spring and call that x.",
+        "fix": "x is only how much longer it got."
+      },
+      {
+        "wrong": "They think the slope of the picture is the stored energy.",
+        "fix": "The slope tells how stiff the spring is. The space under the line is the energy."
+      },
+      {
+        "wrong": "They do pull times stretch and forget the half.",
+        "fix": "The space is a triangle. A triangle is half of the box."
+      },
+      {
+        "wrong": "They keep using the straight-line rule after the line has bent.",
+        "fix": "When the line bends, the spring is not being fair. The simple rule has stopped."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this one spring. The Young modulus belongs to the stuff it is made of."
+      },
+      {
+        "wrong": "They say a squash does not count.",
+        "fix": "Pushing the spring shorter follows the same rule, until the push is too hard."
+      },
+      {
+        "wrong": "They leave the stretch in centimetres.",
+        "fix": "Change centimetres into metres first. 4 cm is 0.04 m."
+      },
+      {
+        "wrong": "They pick two dots on the bent part and call that slope k.",
+        "fix": "Pick dots on the straight part only."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 1,
+      "stem": "A spring has stiffness 40 N m⁻¹. It is extended by 0.050 m, still on the straight region. Calculate the force.",
+      "answer": "F = kx = 40 × 0.050 = 2.0 N.",
+      "source": "Frame sample. Not a past-paper question."
+    },
+    {
+      "marks": 2,
+      "stem": "The original length of a spring is 0.20 m and the extension is 0.040 m. The force is 4.0 N. A student writes k = 4.0 / 0.20 = 20 N m⁻¹. State the correct stiffness and the mistake.",
+      "answer": "k = F / x = 4.0 / 0.040 = 100 N m⁻¹. In F = kx the length x is the extension, not the original length.",
+      "source": "Frame sample. Not a past-paper question."
+    },
+    {
+      "marks": 2,
+      "stem": "A force–extension graph is straight from the origin to x = 0.080 m, F = 3.2 N. Calculate the elastic strain energy stored at that point.",
+      "answer": "E_el = ½Fx = ½ × 3.2 × 0.080 = 0.128 J. The gradient is k = 3.2 / 0.080 = 40 N m⁻¹, and ½kx² gives the same 0.128 J.",
+      "source": "Frame sample. Not a past-paper question."
+    },
+    {
+      "marks": 2,
+      "stem": "At the same point (x = 0.080 m, F = 3.2 N) a student writes E = Fx = 0.256 J. Explain the mistake.",
+      "answer": "Fx is the area of a rectangle of height F and width x. The straight graph encloses a triangle, so the energy is half of that: 0.128 J.",
+      "source": "Frame sample. Not a past-paper question."
+    },
+    {
+      "marks": 3,
+      "stem": "A spring has k = 25 N m⁻¹. The limit of proportionality is at an extension of 0.080 m. A student calculates E_el = ½kx² with x = 0.120 m. Explain whether the calculation is valid.",
+      "answer": "x = 0.120 m is past the limit of proportionality, so the graph is no longer straight and k is not constant. ½kx² is not valid there. The energy is the area under the actual curve, which this calculation does not give.",
+      "source": "Frame sample. Not a past-paper question."
+    },
+    {
+      "marks": 2,
+      "stem": "A spring of stiffness 200 N m⁻¹ is compressed by 0.015 m, still on the straight region. Calculate the size of the force.",
+      "answer": "F = kx = 200 × 0.015 = 3.0 N. The force is towards the natural length: the spring pushes back.",
+      "source": "Frame sample. Not a past-paper question."
+    },
+    {
+      "marks": 3,
+      "stem": "Two springs, of stiffness 30 N m⁻¹ and 60 N m⁻¹, each carry a force of 3.0 N on the straight region. Calculate the extension and the elastic energy of each spring, and state which stores more energy.",
+      "answer": "x = F / k, so the extensions are 3.0 / 30 = 0.10 m and 3.0 / 60 = 0.050 m. E_el = ½Fx, so the energies are ½ × 3.0 × 0.10 = 0.15 J and ½ × 3.0 × 0.050 = 0.075 J. The softer spring stores more energy, because the same force produces a larger extension.",
+      "source": "Frame sample. Not a past-paper question."
+    },
+    {
+      "marks": 2,
+      "stem": "A student points at the gradient of a force–extension graph and labels it “Young modulus”. Write a correction.",
+      "answer": "The gradient is the stiffness k of this sample, in N m⁻¹. The Young modulus is a property of the material and is the gradient of a stress–strain graph.",
+      "source": "Frame sample. Not a past-paper question."
+    }
+  ]
+}
