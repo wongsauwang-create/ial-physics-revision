@@ -1,0 +1,459 @@
+{
+  "blurb": "Elastic energy is the area under the force-extension graph.",
+  "sim": "hooke",
+  "diagram": "hooke",
+  "exam": {
+    "summary": [
+      "The booklet line is E_el = ½Fx. That is the area of the triangle under a straight graph through the origin.",
+      "½kx² is the same energy after substituting F = kx. It is derived, and it fails when the graph is no longer straight.",
+      "If the graph is a curve, find the area under the curve. Do not force the triangle formula onto it."
+    ],
+    "visualNote": "The gold triangle in the spring simulation is this energy, until the limit.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+        "note": "Triangle area."
+      },
+      {
+        "kind": "Derived",
+        "expr": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^2",
+        "note": "Only while Hooke's law holds."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "The energy stored is the space under the force-extension picture.",
+      "If the picture is a straight line through the start, that space is a triangle.",
+      "If the line has bent, count the real space, not the triangle."
+    ],
+    "visualNote": "The gold space is the energy, while the line is straight.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+        "note": "Triangle area."
+      },
+      {
+        "kind": "In words",
+        "expr": "E_{\\mathrm{el}} = \\tfrac{1}{2}kx^2",
+        "note": "Only while Hooke's law holds."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 25 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 4.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 200 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 4.0\\,\\mathrm{cm} = 0.040\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 25 \\times 0.040 = 1.00\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 1.00 \\times 0.040 = 0.0200\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.200 \\times 9.81 = 1.96\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 40 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 5.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 250 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 5.0\\,\\mathrm{cm} = 0.050\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 40 \\times 0.050 = 2.00\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 2.00 \\times 0.050 = 0.0500\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.250 \\times 9.81 = 2.45\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 60 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 2.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 150 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 2.0\\,\\mathrm{cm} = 0.020\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 60 \\times 0.020 = 1.20\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 1.20 \\times 0.020 = 0.0120\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.150 \\times 9.81 = 1.47\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 15 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 8.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 100 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 8.0\\,\\mathrm{cm} = 0.080\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 15 \\times 0.080 = 1.20\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 1.20 \\times 0.080 = 0.0480\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.100 \\times 9.81 = 0.98\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 30 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 6.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 300 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 6.0\\,\\mathrm{cm} = 0.060\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 30 \\times 0.060 = 1.80\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 1.80 \\times 0.060 = 0.0540\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.300 \\times 9.81 = 2.94\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 50 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 3.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 180 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 3.0\\,\\mathrm{cm} = 0.030\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 50 \\times 0.030 = 1.50\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 1.50 \\times 0.030 = 0.0225\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.180 \\times 9.81 = 1.77\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 20 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 10.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 220 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 10.0\\,\\mathrm{cm} = 0.100\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 20 \\times 0.100 = 2.00\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 2.00 \\times 0.100 = 0.1000\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.220 \\times 9.81 = 2.16\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A spring of stiffness 45 N m⁻¹ hangs from a clamp. With no load its length is 0.180 m. A student carefully adds a load and the spring gets 4.0 cm longer. The extension is still on the straight part of the force-extension graph. The load, including the hanger, is 160 g. Take g = 9.81 N kg⁻¹."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Calculate the extension in metres and the force from Hooke's law.",
+          "steps": [
+            {
+              "tex": "x = 4.0\\,\\mathrm{cm} = 0.040\\,\\mathrm{m}",
+              "note": "Hooke's law needs the extension in metres, not the original length and not centimetres."
+            },
+            {
+              "tex": "F = kx = 45 \\times 0.040 = 1.80\\,\\mathrm{N}",
+              "note": "This is the pull of the spring while it is still obeying Hooke's law."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the elastic energy stored, and the weight of the load.",
+          "steps": [
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2}Fx",
+              "note": "The area under the straight force-extension graph is a triangle."
+            },
+            {
+              "tex": "E_{\\mathrm{el}} = \\tfrac{1}{2} \\times 1.80 \\times 0.040 = 0.0360\\,\\mathrm{J}",
+              "note": "Do not use Fx without the half. That would be the area of a rectangle."
+            },
+            {
+              "tex": "W = mg = 0.160 \\times 9.81 = 1.57\\,\\mathrm{N}",
+              "note": "Compare this weight with F. If they differ, the system is not hanging at rest, or the stiffness was measured a different way."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

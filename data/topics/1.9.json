@@ -1,0 +1,459 @@
+{
+  "blurb": "Resultant force and mass fix the acceleration.",
+  "sim": "newton",
+  "diagram": "newton",
+  "exam": {
+    "summary": [
+      "Newton's second law says the resultant force on an object equals its mass times its acceleration. The force in F = ma is the resultant, not one of the forces that have already been cancelled.",
+      "Mass is in kilograms and acceleration is in m s⁻², so the force is in newtons. A newton is the force that gives 1 kg an acceleration of 1 m s⁻².",
+      "If several forces act, find the resultant first, including its direction. Then use F = ma."
+    ],
+    "visualNote": "Drag sideways. The acceleration arrow matches the resultant force you set.",
+    "formulas": [
+      {
+        "kind": "Booklet",
+        "expr": "F = ma",
+        "note": "F is the resultant force."
+      },
+      {
+        "kind": "Definition",
+        "expr": "1\\,\\mathrm{N} = 1\\,\\mathrm{kg\\,m\\,s^{-2}}",
+        "note": "This is what the newton means."
+      },
+      {
+        "kind": "Derived",
+        "expr": "a = F/m",
+        "note": "Rearrange before you substitute."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Uses the original length where the extension is required.",
+        "fix": "Read the symbol in the equation. In F = kx, x is the extension."
+      },
+      {
+        "wrong": "Drops the unit, or mixes cm with m.",
+        "fix": "Convert to SI before you substitute, and put the unit on the answer."
+      },
+      {
+        "wrong": "Uses a vector equation but never states a direction.",
+        "fix": "Say which way is positive, then interpret the sign."
+      },
+      {
+        "wrong": "Applies one equation across a journey where the acceleration changes.",
+        "fix": "Split the journey. Each piece needs its own acceleration."
+      },
+      {
+        "wrong": "Quotes a formula that is not on the data booklet as if it were.",
+        "fix": "Start from a booklet line and show the rearrangement. Mark derived lines as derived."
+      },
+      {
+        "wrong": "Adds quantities that point in different directions as ordinary numbers.",
+        "fix": "Only scalars, or vectors that point the same way, add like that."
+      },
+      {
+        "wrong": "Forgets that efficiency is useful divided by total, and can exceed 1 in a wrong calculation.",
+        "fix": "If the answer is bigger than 1, the fraction is upside down."
+      },
+      {
+        "wrong": "Uses g = 10 without being told to.",
+        "fix": "Use 9.81 unless the question says otherwise."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "The leftover push, after the ones that cancel, decides how quickly the speed changes.",
+      "A heavier object needs a bigger leftover push to speed up at the same rate.",
+      "Work out the leftover push first. Then divide by the mass."
+    ],
+    "visualNote": "Drag sideways. A bigger leftover push makes the speed change faster.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\text{leftover force} = \\text{mass} \\times \\text{acceleration}",
+        "note": "The leftover force is the resultant."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They use the whole length instead of the extra length.",
+        "fix": "Use only the extra bit when the equation says extension."
+      },
+      {
+        "wrong": "They mix centimetres and metres.",
+        "fix": "Change to metres first."
+      },
+      {
+        "wrong": "They forget to say which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use one sum for a ride that changes.",
+        "fix": "Cut the ride into pieces."
+      },
+      {
+        "wrong": "They invent a formula.",
+        "fix": "Start from the formula you were given and show the steps."
+      },
+      {
+        "wrong": "They add arrows that point different ways as plain numbers.",
+        "fix": "Same way: add. Opposite ways: subtract. Right angles: use Pythagoras."
+      },
+      {
+        "wrong": "They get an efficiency bigger than 1.",
+        "fix": "The useful amount cannot be more than the total."
+      },
+      {
+        "wrong": "They use 10 for g when they were not told to.",
+        "fix": "Use 9.81."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A trolley of mass 1.50 kg is on a straight level track. The resultant horizontal force is 4.5 N. Friction has already been included in that resultant, so no second friction force should be added. The trolley starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{4.5}{1.50}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 3.00\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (3.00)(3.0) = 9.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A crate of mass 2.00 kg is on a straight level track. The resultant horizontal force is 8.0 N. Friction has already been included in that resultant, so no second friction force should be added. The crate starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{8.0}{2.00}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 4.00\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (4.00)(3.0) = 12.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 0.80 kg is on a straight level track. The resultant horizontal force is 2.4 N. Friction has already been included in that resultant, so no second friction force should be added. The block starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{2.4}{0.80}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 3.00\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (3.00)(3.0) = 9.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A sled of mass 3.00 kg is on a straight level track. The resultant horizontal force is 12.0 N. Friction has already been included in that resultant, so no second friction force should be added. The sled starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{12.0}{3.00}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 4.00\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (4.00)(3.0) = 12.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A cart of mass 0.50 kg is on a straight level track. The resultant horizontal force is 1.5 N. Friction has already been included in that resultant, so no second friction force should be added. The cart starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{1.5}{0.50}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 3.00\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (3.00)(3.0) = 9.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A box of mass 4.00 kg is on a straight level track. The resultant horizontal force is 10.0 N. Friction has already been included in that resultant, so no second friction force should be added. The box starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{10.0}{4.00}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 2.50\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (2.50)(3.0) = 7.50\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A glider of mass 1.20 kg is on a straight level track. The resultant horizontal force is 3.6 N. Friction has already been included in that resultant, so no second friction force should be added. The glider starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{3.6}{1.20}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 3.00\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (3.00)(3.0) = 9.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "A wagon of mass 2.50 kg is on a straight level track. The resultant horizontal force is 7.5 N. Friction has already been included in that resultant, so no second friction force should be added. The wagon starts from rest."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the acceleration.",
+          "steps": [
+            {
+              "tex": "F = ma",
+              "note": "F is the resultant force. It is already the unbalanced force."
+            },
+            {
+              "tex": "a = \\dfrac{7.5}{2.50}",
+              "note": "Divide the resultant by the mass. Mass must be in kilograms."
+            },
+            {
+              "tex": "a = 3.00\\,\\mathrm{m\\,s^{-2}}",
+              "note": "In the direction of the resultant force."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the velocity after 3.0 s.",
+          "steps": [
+            {
+              "tex": "v = u + at",
+              "note": "The acceleration is constant and the start velocity is zero."
+            },
+            {
+              "tex": "v = 0 + (3.00)(3.0) = 9.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "Same direction as the force."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

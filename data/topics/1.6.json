@@ -1,0 +1,427 @@
+{
+  "blurb": "Add vectors by diagram or by components.",
+  "sim": "vectors",
+  "diagram": "vectors",
+  "exam": {
+    "summary": [
+      "Vectors in the same direction add. Opposite vectors subtract. Perpendicular vectors are combined with Pythagoras, and the direction comes from tan inverse.",
+      "Draw a scale diagram only if the scale is stated. Otherwise use components. The resultant replaces the separate vectors.",
+      "Always give a direction with the size."
+    ],
+    "visualNote": "Drag the tip to see two perpendicular pieces. Adding is the reverse of that split.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "R = \\sqrt{F_x^2 + F_y^2}",
+        "note": "Perpendicular vectors."
+      },
+      {
+        "kind": "Definition",
+        "expr": "\\theta = \\tan^{-1}(F_y/F_x)",
+        "note": "Direction of the resultant."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Arrows that point the same way: add the lengths. Arrows that point opposite ways: subtract.",
+      "Arrows at a right angle: the resultant is the diagonal.",
+      "Say which way the diagonal points."
+    ],
+    "visualNote": "The diagonal stands for both arrows together.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "R = \\sqrt{F_x^2 + F_y^2}",
+        "note": "Perpendicular vectors."
+      },
+      {
+        "kind": "In words",
+        "expr": "\\theta = \\tan^{-1}(F_y/F_x)",
+        "note": "Direction of the resultant."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of two ropes on a barge, one vector is 3 N along the positive x direction and the other is 4 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{3^2 + 4^2} = 5.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{4}{3}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 53.1^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of two pulls on a crate, one vector is 6 N along the positive x direction and the other is 8 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{6^2 + 8^2} = 10.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{8}{6}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 53.1^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of a sign's supports, one vector is 5 N along the positive x direction and the other is 12 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{5^2 + 12^2} = 13.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{12}{5}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 67.4^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of a child's toy vectors, one vector is 9 N along the positive x direction and the other is 12 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{9^2 + 12^2} = 15.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{12}{9}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 53.1^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of a boat's course, one vector is 8 N along the positive x direction and the other is 15 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{8^2 + 15^2} = 17.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{15}{8}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 61.9^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of a plane's velocity, one vector is 7 N along the positive x direction and the other is 24 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{7^2 + 24^2} = 25.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{24}{7}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 73.7^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of two forces on a pin, one vector is 20 N along the positive x direction and the other is 21 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{20^2 + 21^2} = 29.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{21}{20}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 46.4^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 5,
+      "source": "Practice",
+      "stemBlocks": [
+        "In a classroom model of a lamp held by two cords, one vector is 12 N along the positive x direction and the other is 16 N along the positive y direction. The vectors are perpendicular. No other force is being considered in this part of the problem."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the size of the resultant.",
+          "steps": [
+            {
+              "tex": "R = \\sqrt{F_x^{2} + F_y^{2}}",
+              "note": "Perpendicular vectors do not add as ordinary numbers."
+            },
+            {
+              "tex": "R = \\sqrt{12^2 + 16^2} = 20.00\\,\\mathrm{N}",
+              "note": "This is the length of the diagonal of the rectangle."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the direction of the resultant from the x axis.",
+          "steps": [
+            {
+              "tex": "\\theta = \\tan^{-1}\\dfrac{16}{12}",
+              "note": "Opposite over adjacent, from the x axis towards the y axis."
+            },
+            {
+              "tex": "\\theta = 53.1^\\circ",
+              "note": "Quote the direction, not only the angle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

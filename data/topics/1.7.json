@@ -1,0 +1,427 @@
+{
+  "blurb": "Horizontal velocity stays constant if air resistance is ignored. Vertical velocity changes.",
+  "sim": "vectors",
+  "diagram": "vectors",
+  "exam": {
+    "summary": [
+      "Split the initial velocity into horizontal and vertical components. With no air resistance the horizontal component does not change.",
+      "The vertical motion is constant acceleration under weight. If up is positive, a = −g.",
+      "Time links the two motions. Do not mix a horizontal displacement into a vertical equation."
+    ],
+    "visualNote": "Drag the arrow. The horizontal piece is the part that does not change in projectile motion.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "u_x = u\\cos\\theta",
+        "note": "Stays constant if air resistance is ignored."
+      },
+      {
+        "kind": "Definition",
+        "expr": "u_y = u\\sin\\theta",
+        "note": "Changes under gravity."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "The sideways speed stays the same if nothing pushes sideways.",
+      "The up-and-down speed changes because of the Earth's pull.",
+      "Use the time from one direction in the other direction."
+    ],
+    "visualNote": "The flat piece stays the same. The upright piece changes.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "u_x = u\\cos\\theta",
+        "note": "Stays constant if air resistance is ignored."
+      },
+      {
+        "kind": "In words",
+        "expr": "u_y = u\\sin\\theta",
+        "note": "Changes under gravity."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 20 m s⁻¹ at 30 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 20\\cos 30^\\circ = 17.32\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 20\\sin 30^\\circ = 10.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 10.00 + (-9.81)(0.40) = 6.08\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 15 m s⁻¹ at 40 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 15\\cos 40^\\circ = 11.49\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 15\\sin 40^\\circ = 9.64\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 9.64 + (-9.81)(0.40) = 5.72\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 25 m s⁻¹ at 20 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 25\\cos 20^\\circ = 23.49\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 25\\sin 20^\\circ = 8.55\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 8.55 + (-9.81)(0.40) = 4.63\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 18 m s⁻¹ at 45 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 18\\cos 45^\\circ = 12.73\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 18\\sin 45^\\circ = 12.73\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 12.73 + (-9.81)(0.40) = 8.80\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 30 m s⁻¹ at 35 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 30\\cos 35^\\circ = 24.57\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 30\\sin 35^\\circ = 17.21\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 17.21 + (-9.81)(0.40) = 13.28\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 12 m s⁻¹ at 50 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 12\\cos 50^\\circ = 7.71\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 12\\sin 50^\\circ = 9.19\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 9.19 + (-9.81)(0.40) = 5.27\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 22 m s⁻¹ at 25 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 22\\cos 25^\\circ = 19.94\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 22\\sin 25^\\circ = 9.30\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 9.30 + (-9.81)(0.40) = 5.37\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "A ball is kicked off level ground at 16 m s⁻¹ at 60 degrees above the horizontal. Air resistance is ignored. Take upwards as positive and g = 9.81 m s⁻². The horizontal and vertical motions are treated separately."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal and vertical components of the initial velocity.",
+          "steps": [
+            {
+              "tex": "u_x = 16\\cos 60^\\circ = 8.00\\,\\mathrm{m\\,s^{-1}}",
+              "note": "No horizontal force, so this component stays constant."
+            },
+            {
+              "tex": "u_y = 16\\sin 60^\\circ = 13.86\\,\\mathrm{m\\,s^{-1}}",
+              "note": "This component changes because of weight."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical velocity after 0.40 s.",
+          "steps": [
+            {
+              "tex": "v_y = u_y + at",
+              "note": "The acceleration is −9.81 if up is positive."
+            },
+            {
+              "tex": "v_y = 13.86 + (-9.81)(0.40) = 9.93\\,\\mathrm{m\\,s^{-1}}",
+              "note": "A positive answer is still upwards. A negative answer means the ball has started coming down."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

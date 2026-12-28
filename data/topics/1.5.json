@@ -1,0 +1,464 @@
+{
+  "blurb": "Resolve a force into two perpendicular pieces.",
+  "sim": "vectors",
+  "diagram": "vectors",
+  "exam": {
+    "summary": [
+      "A single force can be replaced by two perpendicular components that have the same effect. If the angle is with the horizontal, the horizontal component is F cos θ and the vertical component is F sin θ.",
+      "Draw the triangle. The original force is the hypotenuse. Do not swap sine and cosine: cosine is the side adjacent to the angle you were given.",
+      "Components are still forces, in newtons. They are not a new kind of quantity."
+    ],
+    "visualNote": "Drag the tip. Watch which component grows when the angle gets steeper.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "F_x = F\\cos\\theta",
+        "note": "Adjacent to the angle."
+      },
+      {
+        "kind": "Definition",
+        "expr": "F_y = F\\sin\\theta",
+        "note": "Opposite the angle."
+      },
+      {
+        "kind": "Check",
+        "expr": "F = \\sqrt{F_x^2 + F_y^2}",
+        "note": "The components rebuild the original force."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Swaps sine and cosine.",
+        "fix": "Cosine goes with the side next to the angle you were given."
+      },
+      {
+        "wrong": "Uses radians by mistake.",
+        "fix": "The angle in the question is in degrees. Check the calculator mode."
+      },
+      {
+        "wrong": "Resolves a force that is already horizontal.",
+        "fix": "A horizontal force is already its own horizontal component. The vertical component is zero."
+      },
+      {
+        "wrong": "Adds the components to the original force as if there were three forces.",
+        "fix": "The components replace the original force. Do not draw both."
+      },
+      {
+        "wrong": "Gives a component larger than the original force.",
+        "fix": "Each component is at most F. If the answer is bigger, sine and cosine have been swapped or the angle is wrong."
+      },
+      {
+        "wrong": "Forgets the unit.",
+        "fix": "A component of a force is still in newtons."
+      },
+      {
+        "wrong": "Uses the angle with the vertical but still writes F cos θ as horizontal.",
+        "fix": "Redraw the triangle for the angle you actually have."
+      },
+      {
+        "wrong": "Treats the components as scalars with no direction.",
+        "fix": "Say right, left, up or down."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "One pull can be thought of as a sideways pull plus an up-or-down pull.",
+      "Draw a triangle. The original pull is the long side.",
+      "The side next to the angle uses cosine. The side opposite the angle uses sine."
+    ],
+    "visualNote": "Drag the tip. A steeper arrow has a bigger upright piece.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "\\text{beside} = F\\cos\\theta",
+        "note": "Next to the angle."
+      },
+      {
+        "kind": "In words",
+        "expr": "\\text{opposite} = F\\sin\\theta",
+        "note": "Across from the angle."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up sine and cosine.",
+        "fix": "Cosine is the side next to the angle."
+      },
+      {
+        "wrong": "The calculator is in the wrong angle mode.",
+        "fix": "Use degrees."
+      },
+      {
+        "wrong": "They resolve a pull that is already flat.",
+        "fix": "A flat pull has no upright piece."
+      },
+      {
+        "wrong": "They keep the original arrow and the two pieces.",
+        "fix": "The two pieces replace the original arrow."
+      },
+      {
+        "wrong": "They get a piece bigger than the whole pull.",
+        "fix": "A piece cannot be bigger than the pull itself."
+      },
+      {
+        "wrong": "They forget newtons.",
+        "fix": "It is still a force."
+      },
+      {
+        "wrong": "They use the wrong angle.",
+        "fix": "Draw the angle you were given."
+      },
+      {
+        "wrong": "They do not say which way.",
+        "fix": "Say up, down, left or right."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "Amina studies a rope pulling a sled. The rope makes an angle of 30 degrees with the horizontal and the tension is 50 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 50\\cos 30^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 43.3\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 50\\sin 30^\\circ = 25.0\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "Ben studies a cable holding a sign. The rope makes an angle of 40 degrees with the horizontal and the tension is 80 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 80\\cos 40^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 61.3\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 80\\sin 40^\\circ = 51.4\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "Chi studies a tow rope on a car. The rope makes an angle of 25 degrees with the horizontal and the tension is 120 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 120\\cos 25^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 108.8\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 120\\sin 25^\\circ = 50.7\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "David studies a string on a picture. The rope makes an angle of 60 degrees with the horizontal and the tension is 40 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 40\\cos 60^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 20.0\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 40\\sin 60^\\circ = 34.6\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "Elena studies a stay on a mast. The rope makes an angle of 35 degrees with the horizontal and the tension is 200 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 200\\cos 35^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 163.8\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 200\\sin 35^\\circ = 114.7\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "Farid studies a force on a laboratory block. The rope makes an angle of 20 degrees with the horizontal and the tension is 15 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 15\\cos 20^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 14.1\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 15\\sin 20^\\circ = 5.1\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "Grace studies a handle pulled at an angle. The rope makes an angle of 45 degrees with the horizontal and the tension is 90 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 90\\cos 45^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 63.6\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 90\\sin 45^\\circ = 63.6\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 6,
+      "source": "Practice",
+      "stemBlocks": [
+        "Hassan studies a kite string. The rope makes an angle of 50 degrees with the horizontal and the tension is 64 N. The object is in equilibrium, so this one force is being resolved, not yet added to any other force. Take the horizontal to the right as positive."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 3,
+          "ask": "Calculate the horizontal component.",
+          "steps": [
+            {
+              "tex": "F_x = F\\cos\\theta",
+              "note": "The angle is next to the horizontal side, so that component uses cosine."
+            },
+            {
+              "tex": "F_x = 64\\cos 50^\\circ",
+              "note": "Use the degree mode on the calculator."
+            },
+            {
+              "tex": "F_x = 41.1\\,\\mathrm{N}",
+              "note": "This is the part of the pull along the horizontal."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 3,
+          "ask": "Calculate the vertical component.",
+          "steps": [
+            {
+              "tex": "F_y = F\\sin\\theta",
+              "note": "The vertical side is opposite the angle."
+            },
+            {
+              "tex": "F_y = 64\\sin 50^\\circ = 49.0\\,\\mathrm{N}",
+              "note": "Check: the two components should combine, by Pythagoras, back to the original force."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

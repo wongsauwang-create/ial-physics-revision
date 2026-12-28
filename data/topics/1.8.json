@@ -1,0 +1,427 @@
+{
+  "blurb": "A free-body diagram shows the forces on one object only.",
+  "sim": "body",
+  "diagram": "body",
+  "exam": {
+    "summary": [
+      "Draw the object alone. Add each force that acts on it, as an arrow starting from where it acts, or from the centre if the question allows.",
+      "Weight acts downwards from the centre of gravity. The normal force is perpendicular to the surface. Friction is along the surface, opposing sliding.",
+      "Do not draw forces that the object exerts on something else. Those belong on the other object's diagram."
+    ],
+    "visualNote": "Drag to tilt the slope. Weight stays vertical. The normal stays square to the slope.",
+    "formulas": [
+      {
+        "kind": "Definition",
+        "expr": "W = mg",
+        "note": "Downwards."
+      },
+      {
+        "kind": "Definition",
+        "expr": "mg\\sin\\theta",
+        "note": "Component of the weight down the slope."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "Mixes up the quantity on the axis with the slope.",
+        "fix": "Read the axis first. The slope is the rate of change of that quantity."
+      },
+      {
+        "wrong": "Substitutes a length in centimetres into an SI equation.",
+        "fix": "Change centimetres to metres before you calculate."
+      },
+      {
+        "wrong": "Forgets a direction on a vector answer.",
+        "fix": "State the direction, or define positive and keep the sign."
+      },
+      {
+        "wrong": "Uses a derived formula outside the situation it was derived for.",
+        "fix": "Go back to the booklet line and check the conditions."
+      },
+      {
+        "wrong": "Adds perpendicular vectors as if they were in a straight line.",
+        "fix": "Use Pythagoras and a direction for a right angle."
+      },
+      {
+        "wrong": "Takes g as 10 without instruction.",
+        "fix": "Use 9.81 N kg⁻¹ unless the question gives another value."
+      },
+      {
+        "wrong": "Writes an efficiency greater than 1.",
+        "fix": "Useful divided by total cannot exceed 1. The fraction is upside down."
+      },
+      {
+        "wrong": "Calls stiffness the Young modulus.",
+        "fix": "Stiffness belongs to the sample. The Young modulus belongs to the material."
+      }
+    ]
+  },
+  "simple": {
+    "summary": [
+      "Draw only the object you were asked about.",
+      "Weight goes straight down. The surface pushes square to itself.",
+      "Do not draw the push the object gives back. That push is on the other thing."
+    ],
+    "visualNote": "Tilt the slope. The yellow arrow stays square to the surface.",
+    "formulas": [
+      {
+        "kind": "In words",
+        "expr": "W = mg",
+        "note": "Downwards."
+      },
+      {
+        "kind": "In words",
+        "expr": "mg\\sin\\theta",
+        "note": "Component of the weight down the slope."
+      }
+    ],
+    "examples": [
+      {
+        "wrong": "They mix up the height of a graph with its slope.",
+        "fix": "Read the label on the axis first."
+      },
+      {
+        "wrong": "They leave centimetres in the sum.",
+        "fix": "Use metres."
+      },
+      {
+        "wrong": "They forget which way.",
+        "fix": "Say the direction."
+      },
+      {
+        "wrong": "They use a shortcut in the wrong situation.",
+        "fix": "Go back to the first formula and check."
+      },
+      {
+        "wrong": "They add arrows at right angles like ordinary numbers.",
+        "fix": "Use Pythagoras."
+      },
+      {
+        "wrong": "They use 10 for g.",
+        "fix": "Use 9.81 unless you are told otherwise."
+      },
+      {
+        "wrong": "They get an efficiency bigger than one.",
+        "fix": "The useful bit cannot beat the total."
+      },
+      {
+        "wrong": "They say k is the Young modulus.",
+        "fix": "k belongs to this spring. The Young modulus belongs to the stuff."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 2 kg rests on a rough slope at 20 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 19.62\\sin 20^\\circ = 6.71\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 1.5 kg rests on a rough slope at 30 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 14.71\\sin 30^\\circ = 7.36\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 3 kg rests on a rough slope at 15 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 29.43\\sin 15^\\circ = 7.62\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 1 kg rests on a rough slope at 40 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 9.81\\sin 40^\\circ = 6.31\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 2.5 kg rests on a rough slope at 25 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 24.53\\sin 25^\\circ = 10.36\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 4 kg rests on a rough slope at 10 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 39.24\\sin 10^\\circ = 6.81\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 0.8 kg rests on a rough slope at 35 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 7.85\\sin 35^\\circ = 4.50\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marks": 4,
+      "source": "Practice",
+      "stemBlocks": [
+        "A block of mass 1.2 kg rests on a rough slope at 45 degrees to the horizontal. It does not slide. Take g = 9.81 N kg⁻¹. The free-body diagram must show only the forces on the block."
+      ],
+      "parts": [
+        {
+          "n": "a",
+          "marks": 2,
+          "ask": "Name the three forces and their directions.",
+          "steps": [
+            {
+              "tex": "W\\ \\text{vertically down}",
+              "note": "From the centre of gravity."
+            },
+            {
+              "tex": "N\\ \\text{perpendicular to the slope, outwards}",
+              "note": "The surface pushing on the block."
+            },
+            {
+              "tex": "\\text{friction up the slope}",
+              "note": "It opposes the slide that would otherwise start. It is along the surface."
+            }
+          ]
+        },
+        {
+          "n": "b",
+          "marks": 2,
+          "ask": "Calculate the component of the weight down the slope.",
+          "steps": [
+            {
+              "tex": "mg\\sin\\theta = 11.77\\sin 45^\\circ = 8.32\\,\\mathrm{N}",
+              "note": "This component is not an extra force. It is part of the weight."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
