@@ -12,6 +12,7 @@ const Graph = (() => {
   let svg;
   let world;
   let tip;
+  let labelLayer;
   let nodes = [];
   let edges = [];
   let byId = new Map();
@@ -23,86 +24,135 @@ const Graph = (() => {
   let onOpen = () => {};
   let host;
 
-  function topicOrbit(n) {
-    if (n <= 1) return 0;
-    return Math.max(48, (n * 30) / (2 * Math.PI));
+  function rng(seed) {
+    let state = seed >>> 0;
+    return () => {
+      state = (Math.imul(1664525, state) + 1013904223) >>> 0;
+      return state / 4294967296;
+    };
   }
 
   function layout(tree) {
     nodes = [];
     edges = [];
-    byId = new Map();
-    const gapX = 1040;
-    const gapY = 1040;
+    const anchors = [
+      [240, 260],
+      [1680, 90],
+      [2920, 340],
+      [80, 1560],
+      [1620, 1380],
+      [3080, 1680],
+    ];
     tree.units.forEach((unit, index) => {
-      const cx = (index % 3) * gapX;
-      const cy = Math.floor(index / 3) * gapY;
+      const rand = rng(1009 + index * 7919);
+      const ax = anchors[index][0] + (rand() - 0.5) * 140;
+      const ay = anchors[index][1] + (rand() - 0.5) * 120;
       const unitNode = {
         id: unit.id,
         kind: "unit",
         unitId: unit.id,
         chapterId: null,
-        x: cx,
-        y: cy,
-        r: 18,
+        parent: null,
+        x: ax,
+        y: ay,
+        vx: 0,
+        vy: 0,
+        r: 16,
         label: `Unit ${unit.code}`,
         sub: SHORT[unit.id] || unit.name,
         ink: INK[index % INK.length],
         blurb: `${unit.paper}. ${unit.chapters.length} chapters.`,
         topicIds: [],
       };
-      const spans = unit.chapters.map((chapter) => {
-        const cloud = topicOrbit(chapter.topics.length);
-        return { chapter, cloud, span: 2 * (cloud + 8) + 48 };
-      });
-      const totalSpan = spans.reduce((sum, item) => sum + item.span, 0);
-      const maxCloud = Math.max(...spans.map((item) => item.cloud));
-      const radius = Math.max(totalSpan / (2 * Math.PI), 18 + maxCloud + 92);
-      let angle = -Math.PI / 2;
-      for (const item of spans) {
-        const sweep = (item.span / totalSpan) * Math.PI * 2;
-        const mid = angle + sweep / 2;
-        const chapter = item.chapter;
+      const locals = [unitNode];
+      unit.chapters.forEach((chapter) => {
+        const angle = rand() * Math.PI * 2;
+        const radius = 168 + rand() * 120 + chapter.topics.length * 6;
         const chapterNode = {
           id: chapter.id,
           kind: "chapter",
           unitId: unit.id,
           chapterId: chapter.id,
-          x: cx + radius * Math.cos(mid),
-          y: cy + radius * Math.sin(mid),
-          r: 8,
+          parent: unitNode,
+          x: ax + Math.cos(angle) * radius,
+          y: ay + Math.sin(angle) * radius * (0.72 + rand() * 0.45),
+          vx: 0,
+          vy: 0,
+          r: 7,
           label: chapter.name,
           ink: unitNode.ink,
           blurb: `${chapter.topics.length} topics`,
           topicIds: chapter.topics.map((topic) => topic.id),
         };
         unitNode.topicIds.push(...chapterNode.topicIds);
-        nodes.push(chapterNode);
+        locals.push(chapterNode);
         edges.push({ from: unitNode, to: chapterNode });
-        const outward = Math.atan2(chapterNode.y - cy, chapterNode.x - cx);
-        chapter.topics.forEach((topic, topicIndex) => {
-          const a = outward + (topicIndex / chapter.topics.length) * Math.PI * 2;
-          const orbit = item.cloud;
+        chapter.topics.forEach((topic) => {
+          const spread = rand() * Math.PI * 2;
+          const orbit = 42 + rand() * 58;
           const topicNode = {
             id: topic.id,
             kind: "topic",
             unitId: unit.id,
             chapterId: chapter.id,
-            x: chapterNode.x + orbit * Math.cos(a),
-            y: chapterNode.y + orbit * Math.sin(a),
-            r: 4.2,
+            parent: chapterNode,
+            x: chapterNode.x + Math.cos(spread) * orbit,
+            y: chapterNode.y + Math.sin(spread) * orbit * (0.75 + rand() * 0.5),
+            vx: 0,
+            vy: 0,
+            r: 4.4,
             label: topic.name,
             spec: topic.id,
             ink: unitNode.ink,
             blurb: topic.blurb || `Specification ${topic.id}.`,
             topicIds: [topic.id],
           };
-          nodes.push(topicNode);
+          locals.push(topicNode);
           edges.push({ from: chapterNode, to: topicNode });
         });
-        angle += sweep;
+      });
+      for (let step = 0; step < 180; step += 1) {
+        for (const node of locals) {
+          node.vx = 0;
+          node.vy = 0;
+        }
+        for (let i = 0; i < locals.length; i += 1) {
+          for (let j = i + 1; j < locals.length; j += 1) {
+            const a = locals[i];
+            const b = locals[j];
+            let dx = b.x - a.x;
+            let dy = b.y - a.y;
+            const dist = Math.hypot(dx, dy) || 0.01;
+            dx /= dist;
+            dy /= dist;
+            const gap = a.kind === "topic" && b.kind === "topic" ? 34 : 58;
+            const push = (gap * gap) / (dist * dist);
+            a.vx -= dx * push;
+            a.vy -= dy * push;
+            b.vx += dx * push;
+            b.vy += dy * push;
+          }
+        }
+        for (const node of locals) {
+          if (!node.parent) continue;
+          const dx = node.parent.x - node.x;
+          const dy = node.parent.y - node.y;
+          const dist = Math.hypot(dx, dy) || 1;
+          const rest = node.kind === "topic" ? 62 : 188;
+          const pull = (dist - rest) * 0.045;
+          node.vx += (dx / dist) * pull;
+          node.vy += (dy / dist) * pull;
+          node.parent.vx -= (dx / dist) * pull * 0.25;
+          node.parent.vy -= (dy / dist) * pull * 0.25;
+        }
+        unitNode.vx += (ax - unitNode.x) * 0.12;
+        unitNode.vy += (ay - unitNode.y) * 0.12;
+        for (const node of locals) {
+          node.x += Math.max(-14, Math.min(14, node.vx * 0.42));
+          node.y += Math.max(-14, Math.min(14, node.vy * 0.42));
+        }
       }
-      nodes.push(unitNode);
+      nodes.push(...locals);
     });
     byId = new Map(nodes.map((node) => [node.id, node]));
   }
@@ -166,19 +216,21 @@ const Graph = (() => {
         line2.setAttribute("class", "sub");
         label.append(line2);
       }
+      label.setAttribute("visibility", "hidden");
       group.append(ring, hit, dot, label);
       node.group = group;
       node.ring = ring;
       node.hit = hit;
       node.dot = dot;
-      node.labelEl = label;
       nodeLayer.append(group);
     }
 
+    labelLayer = document.createElement("div");
+    labelLayer.className = "label-layer";
     tip = document.createElement("div");
     tip.className = "tip";
     tip.hidden = true;
-    host.append(svg, tip);
+    host.append(svg, labelLayer, tip);
 
     svg.addEventListener("pointerdown", onDown);
     svg.addEventListener("pointermove", onMove);
@@ -223,10 +275,6 @@ const Graph = (() => {
     world.setAttribute("transform", `translate(${tx} ${ty}) scale(${k})`);
     const inv = 1 / k;
     for (const node of nodes) {
-      const show = labelVisible(node);
-      node.labelEl.setAttribute("visibility", show ? "visible" : "hidden");
-      const y = node.y + node.r + 10 * inv;
-      node.labelEl.setAttribute("transform", `translate(${node.x} ${y}) scale(${inv})`);
       node.hit.setAttribute("r", node.kind === "topic" ? 16 * inv : node.r + 8 * inv);
       const ringR = node.r + 7 * inv;
       node.ring.setAttribute("cx", node.x);
@@ -239,17 +287,60 @@ const Graph = (() => {
       node.ring.setAttribute("transform", `rotate(-90 ${node.x} ${node.y})`);
       node.ring.setAttribute("visibility", node.kind === "topic" || frac === 0 ? "hidden" : "visible");
     }
+    placeLabels();
+  }
+
+  function placeLabels() {
+    if (!labelLayer) return;
+    labelLayer.replaceChildren();
+    const placed = [];
+    const order = [...nodes].sort((a, b) => rank(a) - rank(b));
+    for (const node of order) {
+      if (!labelVisible(node)) continue;
+      const name = node.kind === "unit" ? node.sub : node.label;
+      const sx = node.x * k + tx;
+      const sy = node.y * k + ty;
+      const width = Math.min(168, 8 + name.length * 6.4);
+      const height = node.kind === "unit" ? 34 : 18;
+      const gap = node.r * k + 8;
+      const spots = [
+        { x: sx - width / 2, y: sy + gap },
+        { x: sx - width / 2, y: sy - gap - height },
+        { x: sx + gap, y: sy - height / 2 },
+        { x: sx - gap - width, y: sy - height / 2 },
+      ];
+      const spot = spots.find((box) => !placed.some((old) => overlap(box, old, width, height)));
+      if (!spot) continue;
+      placed.push({ x: spot.x, y: spot.y, w: width, h: height });
+      const label = document.createElement("div");
+      label.className = `graph-label ${node.kind}`;
+      label.style.left = `${spot.x}px`;
+      label.style.top = `${spot.y}px`;
+      label.style.maxWidth = `${width}px`;
+      label.textContent = name;
+      labelLayer.append(label);
+    }
+  }
+
+  function rank(node) {
+    if (node.kind === "unit") return 0;
+    if (node.kind === "chapter") return 1;
+    return 2;
+  }
+
+  function overlap(box, old, width, height) {
+    return box.x < old.x + old.w + 6 && box.x + width + 6 > old.x && box.y < old.y + old.h + 4 && box.y + height + 4 > old.y;
   }
 
   function labelVisible(node) {
     if (node.kind === "unit") return true;
-    if (!focus) return node.kind === "chapter" && k > 0.42;
+    if (!focus) return false;
     if (focus.kind === "unit") {
       if (node.unitId !== focus.id) return false;
-      return node.kind === "chapter" || k > 0.85;
+      return node.kind === "chapter";
     }
     if (node.chapterId !== focus.id && node.id !== focus.id) return false;
-    return true;
+    return node.kind !== "topic" || k > 1.05;
   }
 
   function dimmed(node) {

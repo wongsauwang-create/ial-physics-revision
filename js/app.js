@@ -14,16 +14,11 @@ async function boot() {
     document.body.innerHTML = '<p class="boot-error">Open start.ps1 so the syllabus can load.</p>';
     return;
   }
-  const [tree, hookes] = await Promise.all([
-    fetch("data/tree.json").then((res) => res.json()),
-    fetch("data/hookes.json").then((res) => res.json()),
-  ]);
+  const tree = await fetch("data/tree.json").then((res) => res.json());
   state.tree = tree;
-  state.hookes = hookes;
   for (const unit of tree.units) {
     for (const chapter of unit.chapters) {
       for (const topic of chapter.topics) {
-        if (topic.id === "1.27") topic.blurb = hookes.blurb;
         state.topics.set(topic.id, { ...topic, unit, chapter });
       }
     }
@@ -40,10 +35,9 @@ async function boot() {
     closeSearch();
     openTopic(button.dataset.open);
   });
-  document.getElementById("show-all").addEventListener("click", () => {
-    if (location.hash.startsWith("#/t/")) location.hash = "#/";
-    else Graph.showAll();
-    paintChrome();
+  document.getElementById("show-all").addEventListener("click", (event) => {
+    event.preventDefault();
+    openGraph();
   });
   document.getElementById("simple").addEventListener("click", () => {
     const topic = currentTopic();
@@ -55,7 +49,15 @@ async function boot() {
   });
   document.addEventListener("progress-changed", paintChrome);
   document.addEventListener("keydown", onKey);
-  window.addEventListener("hashchange", route);
+  window.addEventListener("hashchange", () => {
+    const hash = location.hash;
+    if (hash && hash !== "#/" && !hash.startsWith("#/t/")) {
+      history.replaceState(null, "", state.lastHash || "#/");
+      return;
+    }
+    state.lastHash = hash || "#/";
+    route();
+  });
   window.addEventListener("resize", () => {
     if (!location.hash.startsWith("#/t/") && state.graphReady) Graph.resize();
   });
@@ -104,8 +106,18 @@ function renderTree() {
   }
 }
 
+function openGraph() {
+  if (location.hash.startsWith("#/t/")) {
+    location.hash = "#/";
+    return;
+  }
+  Graph.showAll();
+  paintChrome();
+}
+
 function openTopic(id) {
-  location.hash = `#/t/${id}`;
+  state.lastHash = `#/t/${id}`;
+  location.hash = state.lastHash;
 }
 
 function currentTopic() {
@@ -146,8 +158,10 @@ function showGraph() {
   if (!state.graphReady) {
     Graph.mount(state.graphHost, state.tree, openTopic);
     state.graphReady = true;
-    requestAnimationFrame(() => Graph.resize());
-  } else {
+    requestAnimationFrame(() => {
+      if (state.graphStage.isConnected) Graph.resize();
+    });
+  } else if (state.graphStage.isConnected) {
     Graph.paint();
   }
 }
@@ -164,16 +178,32 @@ function tool(label, action, text) {
   return button;
 }
 
-function showTopic(topic) {
+async function showTopic(topic) {
   state.sim?.destroy();
   state.sim = null;
-  const content = topic.id === "1.27" ? state.hookes : null;
-  const article = TopicPage.render(topic, content);
+  let content = null;
+  if (topic.unit.code === "1") {
+    try {
+      const response = await fetch(`data/topics/${topic.id}.json`);
+      if (response.ok) content = await response.json();
+    } catch {
+      content = null;
+    }
+  }
+  if (location.hash !== `#/t/${topic.id}`) return;
+  let article;
+  try {
+    article = TopicPage.render(topic, content);
+  } catch (error) {
+    article = document.createElement("p");
+    article.textContent = `This topic could not be drawn. ${error && error.stack ? error.stack : error}`;
+  }
   const scroller = document.createElement("div");
   scroller.className = "topic-scroll";
   scroller.append(article);
   view().replaceChildren(scroller);
-  if (topic.id === "1.27") state.sim = HookesSim.mount(document.getElementById("sim-host"));
+  const simHost = document.getElementById("sim-host");
+  if (simHost && content?.sim) state.sim = Sims.mount(simHost, content.sim);
   const simple = document.getElementById("simple");
   simple.hidden = false;
   paintSimpleButton(topic.id);
@@ -208,14 +238,10 @@ function paintChrome() {
   document.getElementById("studied-count").textContent = `${studied} / ${state.topics.size} studied`;
   const crumbs = document.getElementById("crumbs");
   crumbs.replaceChildren();
-  crumb(crumbs, "Syllabus", () => {
-    location.hash = "#/";
-  });
+  crumb(crumbs, "Syllabus", openGraph);
   const showAll = document.getElementById("show-all");
   if (topic) {
-    crumb(crumbs, `Unit ${topic.unit.code}`, () => {
-      location.hash = "#/";
-    });
+    crumb(crumbs, `Unit ${topic.unit.code}`, openGraph);
     crumb(crumbs, topic.chapter.name, null);
     crumb(crumbs, topic.name, null);
     showAll.hidden = false;
@@ -226,7 +252,7 @@ function paintChrome() {
     showAll.hidden = !focused;
     showAll.textContent = "Whole syllabus";
   }
-  if (!topic && state.graphReady) Graph.paint();
+  if (!topic && state.graphReady && state.graphStage?.isConnected) Graph.paint();
 }
 
 function idsFor(id) {

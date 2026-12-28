@@ -25,26 +25,31 @@ const TopicPage = {
     chips.className = "section-chips";
     chips.setAttribute("aria-label", "On this page");
     for (const item of [
-      ["#summary", "Summary"],
-      ["#visual", "Visual"],
-      ["#formulas", "Formulas"],
-      ["#mistakes", "Mistakes"],
-      ["#practice", "Practice"],
+      ["summary", "Summary"],
+      ["visual", "Visual"],
+      ["formulas", "Formulas"],
+      ["mistakes", "Mistakes"],
+      ["practice", "Practice"],
     ]) {
-      const link = document.createElement("a");
-      link.href = item[0];
-      link.textContent = item[1];
-      chips.append(link);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = item[1];
+      button.addEventListener("click", () => {
+        document.getElementById(item[0])?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      chips.append(button);
     }
 
     const exam = content?.exam;
     const simple = content?.simple;
+    if (exam && content.sim) exam.sim = content.sim;
+    if (exam && content.diagram) exam.diagram = content.diagram;
 
     article.append(
       head,
       banner,
       chips,
-      section("summary", "1. Concise summary", paragraph(exam?.summary, "This note has not been written yet.", "exam-copy"), paragraph(simple?.summary, "The simple telling of this note has not been written yet.", "simple-copy")),
+      section("summary", "1. Concise summary", prose(exam?.summary, "This note has not been written yet.", "exam-copy"), prose(simple?.summary, "The simple telling of this note has not been written yet.", "simple-copy")),
       visualSection(meta, exam, simple),
       formulaSection(exam, simple),
       exampleSection(exam, simple),
@@ -64,11 +69,35 @@ function section(id, heading, ...nodes) {
   return el;
 }
 
-function paragraph(text, fallback, className) {
-  const p = document.createElement("p");
-  p.className = className;
-  p.textContent = text || fallback;
-  return p;
+function prose(text, fallback, className) {
+  const wrap = document.createElement("div");
+  wrap.className = `prose ${className}`;
+  const parts = Array.isArray(text) ? text : [text || fallback];
+  for (const part of parts) {
+    if (part && typeof part === "object" && part.tex) {
+      wrap.append(texLine(part.tex));
+    } else {
+      const p = document.createElement("p");
+      p.textContent = part || fallback;
+      wrap.append(p);
+    }
+  }
+  return wrap;
+}
+
+function texLine(source, display = true) {
+  const holder = document.createElement("div");
+  holder.className = "tex-line";
+  try {
+    if (window.katex && source) {
+      katex.render(String(source), holder, { throwOnError: false, displayMode: display });
+    } else {
+      holder.textContent = source || "";
+    }
+  } catch {
+    holder.textContent = source || "";
+  }
+  return holder;
 }
 
 function visualSection(meta, exam, simple) {
@@ -77,7 +106,7 @@ function visualSection(meta, exam, simple) {
   const h2 = document.createElement("h2");
   h2.textContent = "2. Visual";
   el.append(h2);
-  if (meta.id === "1.27") {
+  if (exam?.sim) {
     const grid = document.createElement("div");
     grid.className = "visual-grid";
     const simCard = document.createElement("div");
@@ -91,7 +120,7 @@ function visualSection(meta, exam, simple) {
     diagramCard.className = "visual-card";
     const diagramTitle = document.createElement("h3");
     diagramTitle.textContent = "Diagram";
-    diagramCard.append(diagramTitle, hookesDiagram());
+    diagramCard.append(diagramTitle, Diagrams.mount(exam?.diagram || exam?.sim || "hooke"));
     grid.append(simCard, diagramCard);
     el.append(grid);
   } else {
@@ -106,10 +135,7 @@ function visualSection(meta, exam, simple) {
   const simpleNote = document.createElement("p");
   simpleNote.className = "visual-note simple-copy";
   simpleNote.textContent = simple?.visualNote || "The simple picture for this topic has not been added yet.";
-  const film = document.createElement("p");
-  film.className = "film-pending";
-  film.textContent = "The classroom film will be added in the next pass.";
-  el.append(examNote, simpleNote, film);
+  el.append(examNote, simpleNote);
   return el;
 }
 
@@ -140,9 +166,8 @@ function formulaList(items, empty) {
     const kind = document.createElement("span");
     kind.className = "kind";
     kind.textContent = item.kind;
-    const expr = document.createElement("span");
+    const expr = texLine(item.expr, false);
     expr.className = "expr";
-    expr.textContent = item.expr;
     const note = document.createElement("span");
     note.className = "fnote";
     note.textContent = item.note;
@@ -183,8 +208,68 @@ function exampleList(items, empty, className) {
     fixTag.textContent = "Fix.";
     fix.append(fixTag, document.createTextNode(` ${item.fix}`));
     li.append(wrong, fix);
+    if (item.steps) li.append(stepList(item.steps));
     list.append(li);
   });
+  return list;
+}
+
+function fillStem(host, question) {
+  const blocks = question.stemBlocks || (question.stem ? [question.stem] : []);
+  for (const block of blocks) {
+    if (block && typeof block === "object" && block.tex) host.append(texLine(block.tex));
+    else {
+      const p = document.createElement("p");
+      p.textContent = block;
+      host.append(p);
+    }
+  }
+  if (question.parts) {
+    for (const part of question.parts) {
+      const row = document.createElement("div");
+      row.className = "part";
+      const ask = document.createElement("p");
+      ask.className = "part-ask";
+      ask.textContent = `(${part.n}) ${part.ask}  [${part.marks}]`;
+      row.append(ask);
+      if (part.lead) row.append(texLine(part.lead));
+      host.append(row);
+    }
+  }
+}
+
+function fillAnswer(host, question) {
+  if (question.parts?.some((part) => part.steps)) {
+    for (const part of question.parts) {
+      const title = document.createElement("p");
+      title.className = "part-ask";
+      title.textContent = `(${part.n})`;
+      host.append(title, stepList(part.steps || []));
+    }
+    return;
+  }
+  if (question.steps) {
+    host.append(stepList(question.steps));
+    return;
+  }
+  const p = document.createElement("p");
+  p.textContent = question.answer || "";
+  host.append(p);
+}
+
+function stepList(steps) {
+  const list = document.createElement("div");
+  list.className = "step-list";
+  for (const step of steps) {
+    const row = document.createElement("div");
+    row.className = "step";
+    row.append(texLine(step.tex));
+    const note = document.createElement("p");
+    note.className = "step-note";
+    note.textContent = step.note;
+    row.append(note);
+    list.append(row);
+  }
   return list;
 }
 
@@ -206,7 +291,7 @@ function practiceSection(content) {
         },
       ];
   intro.textContent = content?.practice?.length
-    ? "These are frame samples so the answer controls can be tried. Past-paper questions are not connected yet."
+    ? "Work the question on paper first. The answer opens line by line, with a comment beside each line."
     : "The question bank is not connected yet. One hidden answer is here so the control can be tried.";
   const list = document.createElement("ol");
   list.className = "practice";
@@ -219,17 +304,18 @@ function practiceSection(content) {
     if (question.marks) bits.push(question.marks === 1 ? "1 mark" : `${question.marks} marks`);
     if (question.source) bits.push(question.source);
     meta.textContent = bits.join(" · ");
-    const stem = document.createElement("p");
-    stem.textContent = question.stem;
+    const stem = document.createElement("div");
+    stem.className = "stem";
+    fillStem(stem, question);
     const button = document.createElement("button");
     button.type = "button";
     button.className = "reveal";
     button.textContent = "Show answer";
     button.setAttribute("aria-expanded", "false");
-    const answer = document.createElement("p");
+    const answer = document.createElement("div");
     answer.className = "answer";
     answer.hidden = true;
-    answer.textContent = question.answer;
+    fillAnswer(answer, question);
     button.addEventListener("click", () => {
       const open = answer.hidden;
       answer.hidden = !open;

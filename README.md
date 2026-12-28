@@ -2,7 +2,7 @@
 
 A local revision site for Pearson Edexcel International A Level Physics (2019). The home view is a graph of the 6 units, 37 chapters, and 222 specification topics. Opening a topic shows the study page. Finishing a topic lights its node in this browser.
 
-This repository is the frame. Hooke's law (specification 1.27) is the worked sample: summary, spring simulation, diagram, formulas, eight corrected mistakes, and eight practice questions with hidden answers. The other topics are named and open onto placeholders. Past papers, films, and the remaining notes are not in this copy.
+Unit 1 is written. Each of the 32 topics has a short note in paragraphs, a diagram, a simulation you can drag or click, the formulas, eight corrected mistakes, and eight practice questions. Answers stay hidden until you open them. Each line of working has a comment beside it for a student who needs the reason. The other units are still names on the graph.
 
 ## Open it
 
