@@ -8,7 +8,7 @@
       "They act on different objects, so they never appear as a cancelling pair on one free-body diagram.",
       "The two forces act for the same time."
     ],
-    "visualNote": "Click to set the size of the push. Both forces change together.",
+    "visualNote": "Set the masses and the push. The forces match. The lighter person gains more speed.",
     "formulas": [
       {
         "kind": "Definition",

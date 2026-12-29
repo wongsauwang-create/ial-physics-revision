@@ -8,7 +8,7 @@
       "The unit is kg m s⁻¹, which is the same as the newton second.",
       "A stationary object has zero momentum, whatever its mass."
     ],
-    "visualNote": "Click to run the carts. Before the hit, only the moving cart has momentum.",
+    "visualNote": "Change the mass and the velocity. Momentum is mv, in the direction of the velocity.",
     "formulas": [
       {
         "kind": "Booklet",

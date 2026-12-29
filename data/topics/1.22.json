@@ -8,7 +8,7 @@
       "It is a ratio. It has no unit. It cannot be greater than 1, or 100 percent.",
       "A wasted thermal store is part of the input and is not useful."
     ],
-    "visualNote": "The motor in the simulation wastes 60 J each second. Efficiency stays 0.80.",
+    "visualNote": "Set the input and the useful output. Efficiency is useful divided by total, and it cannot exceed 1.",
     "formulas": [
       {
         "kind": "Definition",

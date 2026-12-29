@@ -8,7 +8,7 @@
       "The area between the line and the time axis is displacement. Split the shape into triangles and rectangles. Area under the axis is negative. A curved graph needs counting squares or a set of strips, not one triangle forced onto the curve.",
       "On a displacement-time graph the slope is velocity. Do not quote an area from that graph as a distance."
     ],
-    "visualNote": "Drag the corner. The gold triangle is the area you would calculate. The slope of the rising line is the acceleration.",
+    "visualNote": "Move the cursor. Gold area is positive displacement. Amber area, below the axis, is negative.",
     "formulas": [
       {
         "kind": "Definition",

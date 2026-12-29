@@ -8,7 +8,7 @@
       "P = Fv is derived for a constant force moving at constant velocity in its own direction.",
       "A bigger power means the same energy is transferred in less time, or more energy in the same time."
     ],
-    "visualNote": "Click to add one second. The useful power stays the same. The energy grows.",
+    "visualNote": "Set the force and the speed. Power is Fv, the energy transferred each second.",
     "formulas": [
       {
         "kind": "Booklet",

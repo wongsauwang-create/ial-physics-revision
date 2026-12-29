@@ -8,7 +8,7 @@
       "Mass is in kilograms and acceleration is in m s⁻², so the force is in newtons. A newton is the force that gives 1 kg an acceleration of 1 m s⁻².",
       "If several forces act, find the resultant first, including its direction. Then use F = ma."
     ],
-    "visualNote": "Drag sideways. The acceleration arrow matches the resultant force you set.",
+    "visualNote": "Change the two forces and the mass. The acceleration matches the resultant, F = ma.",
     "formulas": [
       {
         "kind": "Booklet",

@@ -8,7 +8,7 @@
       "If the force is at an angle θ to the displacement, use the component of the force along the displacement, F cos θ.",
       "Work is a scalar, measured in joules."
     ],
-    "visualNote": "Drag the height in the energy picture, and use W = Fs when the force and the distance are parallel.",
+    "visualNote": "Change the angle between the force and the displacement. Work uses F cos θ.",
     "formulas": [
       {
         "kind": "Booklet",

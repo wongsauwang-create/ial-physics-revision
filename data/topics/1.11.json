@@ -8,7 +8,7 @@
       "Choose up or down as positive and keep g consistent with that choice.",
       "The speed increases uniformly. The distance does not: it follows ½gt² from rest."
     ],
-    "visualNote": "Click to drop the ball. The lines use u = 0 and g = 9.81.",
+    "visualNote": "Drop the ball from rest. Distance grows with time squared, and g = 2h/t².",
     "formulas": [
       {
         "kind": "Booklet",

@@ -8,7 +8,7 @@
       "For a fully immersed object, U = ρVg, where V is the volume of the object.",
       "Floating means upthrust equals weight. Sinking means weight is greater than the maximum upthrust."
     ],
-    "visualNote": "Drag the liquid density. The upthrust line uses ρVg.",
+    "visualNote": "Change the liquid density. Upthrust equals the weight of the liquid displaced.",
     "formulas": [
       {
         "kind": "Definition",

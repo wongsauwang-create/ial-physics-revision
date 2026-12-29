@@ -8,7 +8,7 @@
       "A velocity-time graph plots velocity against time. Its slope is acceleration. A horizontal line means constant velocity, so the acceleration is zero. The area between the line and the time axis is the displacement. Area under the axis is negative displacement.",
       "Do not mix the two graphs up. A horizontal line on a displacement-time graph means the object is still. A horizontal line on a velocity-time graph means it is moving at a steady speed."
     ],
-    "visualNote": "Drag the corner of the graph. The gold region is distance. The slope of the first part is acceleration.",
+    "visualNote": "Scrub the time on the linked graphs. The slope of an s–t graph is velocity. The slope of a v–t graph is acceleration.",
     "formulas": [
       {
         "kind": "Definition",

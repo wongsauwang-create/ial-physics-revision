@@ -8,7 +8,7 @@
       "On Earth, g is 9.81 N kg⁻¹ unless a question tells you to use another value. Weight is a vector, downwards. Mass is a scalar.",
       "A balance that is calibrated in kilograms is using the local weight to infer the mass. The reading in kilograms is still a mass."
     ],
-    "visualNote": "Drag to change the force. For weight questions, remember the force is mg.",
+    "visualNote": "Change the mass or the location. The mass stays a mass. The weight is mg.",
     "formulas": [
       {
         "kind": "Booklet",

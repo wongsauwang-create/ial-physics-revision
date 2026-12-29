@@ -8,7 +8,7 @@
       "If a process wastes energy, usually to the thermal store, the useful gain is less than the loss from the starting store.",
       "Do not say energy is lost from the universe. Say where it was transferred."
     ],
-    "visualNote": "Drag the height. With no waste, the total of the two stores stays the same.",
+    "visualNote": "Move down the ramp. With no waste, the total of the stores stays the same.",
     "formulas": [
       {
         "kind": "Definition",

@@ -8,7 +8,7 @@
       "A vector arrow’s length stands for the size. Adding vectors is not the same as adding their sizes unless they point the same way. Opposite vectors subtract.",
       "In a calculation, say which way is positive before you give a vector a sign. A negative answer then has a clear meaning."
     ],
-    "visualNote": "Drag the tip of the arrow. The horizontal and vertical pieces are the two parts of one vector.",
+    "visualNote": "Turn the arrow. The length is the size. The direction is part of the vector.",
     "formulas": [
       {
         "kind": "Definition",

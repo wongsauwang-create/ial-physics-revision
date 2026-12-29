@@ -8,7 +8,7 @@
       "Choose a positive direction and keep it. A start from rest means u = 0. Write the symbol you are finding, then the equation, then substitute with units, then the answer with a unit.",
       "There are five quantities: s, u, v, a and t. Each equation leaves one of them out. Pick the equation that leaves out the quantity you were not given and do not need."
     ],
-    "visualNote": "Click the road to play. The same three lines of working describe that one journey.",
+    "visualNote": "Set the start speed and the acceleration, then play. The three equations describe that one journey, and v² matches u² + 2as.",
     "formulas": [
       {
         "kind": "Booklet",

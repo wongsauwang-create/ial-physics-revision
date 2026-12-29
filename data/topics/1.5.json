@@ -8,7 +8,7 @@
       "Draw the triangle. The original force is the hypotenuse. Do not swap sine and cosine: cosine is the side adjacent to the angle you were given.",
       "Components are still forces, in newtons. They are not a new kind of quantity."
     ],
-    "visualNote": "Drag the tip. Watch which component grows when the angle gets steeper.",
+    "visualNote": "Change the angle. Cosine gives the adjacent component. Sine gives the opposite one.",
     "formulas": [
       {
         "kind": "Definition",

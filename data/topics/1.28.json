@@ -8,7 +8,7 @@
       "The Young modulus E is stress divided by strain, on the straight region. It is a property of the material.",
       "In the strain formula, x is the original length. In F = kx, x is the extension. Do not mix them."
     ],
-    "visualNote": "Drag to stretch the wire. The working uses the original length in the strain.",
+    "visualNote": "Change the force, the length and the diameter. Strain uses the original length.",
     "formulas": [
       {
         "kind": "Definition",

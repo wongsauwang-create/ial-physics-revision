@@ -8,7 +8,7 @@
       "Kinetic energy is a scalar. The direction of the velocity does not appear.",
       "Use the speed in m s⁻¹ and the mass in kg to get joules."
     ],
-    "visualNote": "Drag the height. The kinetic store grows as the gravitational store shrinks.",
+    "visualNote": "Change the speed. Doubling the speed multiplies the kinetic energy by four.",
     "formulas": [
       {
         "kind": "Booklet",

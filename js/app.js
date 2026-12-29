@@ -203,7 +203,7 @@ async function showTopic(topic) {
   scroller.append(article);
   view().replaceChildren(scroller);
   const simHost = document.getElementById("sim-host");
-  if (simHost && content?.sim) state.sim = Sims.mount(simHost, content.sim);
+  if (simHost && content?.sim) state.sim = Sims.mount(simHost, content.sim, topic.id);
   const simple = document.getElementById("simple");
   simple.hidden = false;
   paintSimpleButton(topic.id);

@@ -8,7 +8,7 @@
       "The centre of gravity is the point where the whole weight may be taken to act.",
       "An object topples if the line of action of the weight falls outside the base."
     ],
-    "visualNote": "Drag a weight until the two moments match.",
+    "visualNote": "Move the weights and the pivot until clockwise and anticlockwise moments match.",
     "formulas": [
       {
         "kind": "Definition",

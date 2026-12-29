@@ -8,7 +8,7 @@
       "Take a positive direction. A velocity the other way is negative.",
       "If the objects stick, they share one velocity afterwards. The total mass then multiplies that velocity."
     ],
-    "visualNote": "Click to run the collision. The total stays 6 kg m s⁻¹.",
+    "visualNote": "Run the collision. Total momentum stays the same. Kinetic energy stays the same only in the elastic case.",
     "formulas": [
       {
         "kind": "Definition",

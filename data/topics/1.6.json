@@ -8,7 +8,7 @@
       "Draw a scale diagram only if the scale is stated. Otherwise use components. The resultant replaces the separate vectors.",
       "Always give a direction with the size."
     ],
-    "visualNote": "Drag the tip to see two perpendicular pieces. Adding is the reverse of that split.",
+    "visualNote": "Set both forces. Add the components, then use Pythagoras for the resultant and its direction.",
     "formulas": [
       {
         "kind": "Definition",

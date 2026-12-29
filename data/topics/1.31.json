@@ -8,7 +8,7 @@
       "Extensions are found from a marker, often with a vernier, as loads are added and then removed to check for permanent stretch.",
       "A graph of force against extension, or stress against strain, gives E from the gradient of the straight region."
     ],
-    "visualNote": "Drag to set an extension on the straight region and read the stress and the strain.",
+    "visualNote": "Average the two diameters, then read the stress, the strain and E.",
     "formulas": [
       {
         "kind": "Definition",

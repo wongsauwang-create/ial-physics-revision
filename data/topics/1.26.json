@@ -8,7 +8,7 @@
       "The diameter is measured with a micrometer. The temperature matters because viscosity changes with temperature.",
       "A graph of terminal velocity against a function of radius can be used with Stokes' law, if the flow is slow and smooth."
     ],
-    "visualNote": "Use the fluids picture to see upthrust and drag changing together.",
+    "visualNote": "Time the sphere between the marks after the speed has levelled off.",
     "formulas": [
       {
         "kind": "Booklet",

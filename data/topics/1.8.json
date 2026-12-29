@@ -8,7 +8,7 @@
       "Weight acts downwards from the centre of gravity. The normal force is perpendicular to the surface. Friction is along the surface, opposing sliding.",
       "Do not draw forces that the object exerts on something else. Those belong on the other object's diagram."
     ],
-    "visualNote": "Drag to tilt the slope. Weight stays vertical. The normal stays square to the slope.",
+    "visualNote": "Change the slope and the friction. Weight stays vertical. The normal stays square to the surface.",
     "formulas": [
       {
         "kind": "Definition",

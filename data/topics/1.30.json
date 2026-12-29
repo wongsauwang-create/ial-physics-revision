@@ -8,7 +8,7 @@
       "The limit of proportionality is the end of that straight part. The elastic limit is the point beyond which the sample does not return to its original length.",
       "The breaking point is where the sample snaps. Plastic deformation is the permanent stretch."
     ],
-    "visualNote": "Drag the wire. On the straight region, stress divided by strain stays equal to E.",
+    "visualNote": "Move along the graph. The gradient of the straight part is the Young modulus.",
     "formulas": [
       {
         "kind": "Definition",

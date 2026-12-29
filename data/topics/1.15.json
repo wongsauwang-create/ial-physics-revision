@@ -8,7 +8,7 @@
       "The unit is N m. State clockwise or anticlockwise.",
       "A force through the pivot has zero moment."
     ],
-    "visualNote": "Drag the weight. The moment is the force times how far it is from the pivot.",
+    "visualNote": "Change the angle. The moment uses the perpendicular distance from the pivot to the line of the force.",
     "formulas": [
       {
         "kind": "Definition",

@@ -8,7 +8,7 @@
       "The booklet lines are F = kx and E_el = ½Fx. The form ½kx² is what you get when you replace F with kx, so it is derived. It is only valid while the graph is straight.",
       "In F = kx, x is the extension or compression, not the original length. Stiffness belongs to this sample. The Young modulus belongs to the material."
     ],
-    "visualNote": "Drag the load. The gold triangle is the energy. Past the limit the line stops being straight.",
+    "visualNote": "Change k and the extension. The line stays straight only up to the limit.",
     "formulas": [
       {
         "kind": "Booklet",

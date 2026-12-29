@@ -8,7 +8,7 @@
       "The area under the line is the elastic energy. For a straight line through the origin that area is ½Fx.",
       "Beyond the limit of proportionality the line curves and k is not constant. Energy is then the area under the actual curve."
     ],
-    "visualNote": "Drag the load and watch the point move along the straight line, then onto the limit.",
+    "visualNote": "Move along the graph. The gradient of the straight part is k. The area is the energy.",
     "formulas": [
       {
         "kind": "Booklet",

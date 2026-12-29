@@ -8,7 +8,7 @@
       "It does not apply to a large object, a fast object, or turbulent flow.",
       "At terminal velocity the drag and the upthrust together balance the weight, so the acceleration is zero."
     ],
-    "visualNote": "The fluids simulation names Stokes' law next to the upthrust.",
+    "visualNote": "Change the radius and the viscosity. Stokes' drag is 6πηrv for a slow sphere.",
     "formulas": [
       {
         "kind": "Booklet",

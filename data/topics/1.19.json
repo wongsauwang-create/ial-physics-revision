@@ -8,7 +8,7 @@
       "Going up increases the gravitational store. Going down decreases it.",
       "g is 9.81 N kg⁻¹ unless you are told otherwise."
     ],
-    "visualNote": "Drag the mass up and down. The gravitational store follows the height.",
+    "visualNote": "Change the height. The gravitational store changes by mgΔh.",
     "formulas": [
       {
         "kind": "Booklet",

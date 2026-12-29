@@ -8,7 +8,7 @@
       "The vertical motion is constant acceleration under weight. If up is positive, a = −g.",
       "Time links the two motions. Do not mix a horizontal displacement into a vertical equation."
     ],
-    "visualNote": "Drag the arrow. The horizontal piece is the part that does not change in projectile motion.",
+    "visualNote": "Launch the ball. Horizontal velocity stays constant. Vertical velocity changes at g.",
     "formulas": [
       {
         "kind": "Definition",

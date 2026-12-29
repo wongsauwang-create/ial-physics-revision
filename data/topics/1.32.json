@@ -8,7 +8,7 @@
       "½kx² is the same energy after substituting F = kx. It is derived, and it fails when the graph is no longer straight.",
       "If the graph is a curve, find the area under the curve. Do not force the triangle formula onto it."
     ],
-    "visualNote": "The gold triangle in the spring simulation is this energy, until the limit.",
+    "visualNote": "The gold area is the energy. The triangle ½Fx matches it only while the line is straight.",
     "formulas": [
       {
         "kind": "Booklet",

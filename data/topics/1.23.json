@@ -8,7 +8,7 @@
       "An object floats in a liquid if its average density is less than the density of the liquid.",
       "A hollow object can float even if the material itself is denser than the liquid, because the average includes the air."
     ],
-    "visualNote": "Drag to change the liquid density and compare it with the object.",
+    "visualNote": "Change the mass and the volume. Density is m/V. Compare it with the liquid.",
     "formulas": [
       {
         "kind": "Booklet",
