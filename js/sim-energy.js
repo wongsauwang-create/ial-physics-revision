@@ -20,29 +20,60 @@ function workScene(host) {
     const theta = ui.state.angle * Math.PI / 180;
     const along = ui.state.force * Math.cos(theta);
     const work = along * ui.state.distance;
-    const ground = h * 0.7;
-    const x0 = 70;
-    const x1 = x0 + Math.min(w * 0.42, ui.state.distance * 28);
+    const ground = h * 0.92;
+    const blockW = Math.min(360, w * 0.5);
+    const blockH = Math.min(214, h * 0.5);
+    const travel = (ui.state.distance / Math.max(ui.state.distance, 3)) * (w * 0.42);
+    const x0 = 36;
+    const x1 = Math.min(Math.max(72, x0 + travel * 0.35), w * 0.28);
+    ctx.fillStyle = "#121922";
+    ctx.fillRect(0, ground, w, h - ground);
     ctx.strokeStyle = SimKit.COL.line;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(30, ground);
-    ctx.lineTo(w - 24, ground);
+    ctx.moveTo(20, ground);
+    ctx.lineTo(w - 20, ground);
     ctx.stroke();
-    SimKit.arrow(ctx, x0, ground - 56, x1, ground - 56, SimKit.COL.cyan, 2.4);
-    SimKit.label(ctx, "s", (x0 + x1) / 2, ground - 72, SimKit.COL.cyan, "center");
-    SimKit.roundRect(ctx, x1, ground - 48, 64, 44, 6);
+    SimKit.roundRect(ctx, x1, ground - blockH, blockW, blockH, 10);
     ctx.fillStyle = SimKit.COL.mass;
     ctx.fill();
     ctx.strokeStyle = SimKit.COL.gold;
+    ctx.lineWidth = 2.6;
     ctx.stroke();
-    const cx = x1 + 18;
-    const cy = ground - 70;
-    const len = 36 + ui.state.force * 1.1;
-    SimKit.arrow(ctx, cx, cy, cx + Math.cos(theta) * len, cy - Math.sin(theta) * len, SimKit.COL.amber, 2.6);
-    SimKit.arrow(ctx, cx, cy, cx + along * 1.1, cy, SimKit.COL.gold, 2.2);
-    SimKit.label(ctx, "F", cx + Math.cos(theta) * len + 8, cy - Math.sin(theta) * len, SimKit.COL.amber);
-    SimKit.label(ctx, "F cos θ", cx + along * 1.1, cy + 16, SimKit.COL.gold, "left");
+    const cx = x1 + blockW * 0.42;
+    const cy = ground - blockH;
+    const sY = Math.max(96, cy - 86);
+    const sEnd = Math.max(x0 + 120, Math.min(w * 0.7, x1 + blockW * 0.72));
+    SimKit.arrow(ctx, x0, sY, sEnd, sY, SimKit.COL.cyan, 3.2);
+    SimKit.label(ctx, "s", (x0 + sEnd) / 2, sY - 16, SimKit.COL.cyan, "center");
+    let len = Math.max(h * 0.36, (ui.state.force / 80) * h * 0.62);
+    const plateLeft = w - 176;
+    const plateBottom = 96;
+    for (let guard = 0; guard < 10; guard += 1) {
+      const tx = cx + Math.cos(theta) * len;
+      const ty = cy - Math.sin(theta) * len;
+      const hitsPlate = tx > plateLeft && ty < plateBottom;
+      const off = tx < 20 || tx > w - 28 || ty < 18 || ty > ground - 12;
+      if (!hitsPlate && !off) break;
+      len *= 0.84;
+    }
+    const tipX = cx + Math.cos(theta) * len;
+    const tipY = cy - Math.sin(theta) * len;
+    SimKit.arrow(ctx, cx, cy, tipX, tipY, SimKit.COL.amber, 3.4);
+    const alongLen = Math.max(-blockW * 0.7, Math.min(blockW * 0.7, (along / 80) * blockW));
+    const compY = cy - 40;
+    SimKit.arrow(ctx, cx, compY, cx + alongLen, compY, SimKit.COL.gold, 3);
+    const offX = -Math.sin(theta) * 18;
+    const offY = -Math.cos(theta) * 18;
+    SimKit.label(ctx, "F", Math.max(16, Math.min(w - 24, tipX + offX)), Math.max(20, Math.min(h - 20, tipY + offY)), SimKit.COL.amber, "left");
+    const compLabel = `F cos θ  ${SimKit.num(along, 1)} N`;
+    const compX = cx + alongLen + (alongLen >= 0 ? 10 : -10);
+    SimKit.label(ctx, compLabel, Math.max(12, Math.min(w - 12, compX)), compY + 18, SimKit.COL.gold, alongLen >= 0 ? "left" : "right");
+    SimKit.plate(ctx, [
+      `W = Fs cos θ`,
+      `${SimKit.num(work, 1)} J`,
+      `θ  ${SimKit.num(ui.state.angle, 0)}°`,
+    ], w - 16, 16, "right");
     ui.setMetrics([
       { label: "F cos θ", value: `${SimKit.num(along, 1)} N` },
       { label: "W = Fs cos θ", value: `${SimKit.num(work, 1)} J` },
@@ -66,26 +97,40 @@ function kineticScene(host) {
     const { w, h, ctx } = ui.fit2d();
     const ke = 0.5 * ui.state.mass * ui.state.speed * ui.state.speed;
     const doubled = 0.5 * ui.state.mass * (2 * ui.state.speed) ** 2;
-    const ground = h * 0.72;
-    const x = 80 + ui.state.speed * 8;
-    ctx.strokeStyle = SimKit.COL.line;
-    ctx.beginPath();
-    ctx.moveTo(24, ground);
-    ctx.lineTo(w * 0.5, ground);
-    ctx.stroke();
-    SimKit.roundRect(ctx, x, ground - 36, 62, 32, 6);
-    ctx.fillStyle = SimKit.COL.mass;
-    ctx.fill();
-    ctx.strokeStyle = SimKit.COL.cyan;
-    ctx.lineWidth = 2;
-    ctx.stroke();
-    if (ui.state.speed > 0) {
-      SimKit.arrow(ctx, x + 62, ground - 48, x + 62 + ui.state.speed * 6, ground - 48, SimKit.COL.cyan, 2.4);
-    }
-    drawBars(ctx, w * 0.62, 40, h - 70, [
+    const bars = drawBars(ctx, w, 28, h - 44, [
       { label: "this speed", value: ke, color: SimKit.COL.cyan },
       { label: "double speed", value: doubled, color: SimKit.COL.gold },
     ]);
+    const ground = h * 0.72;
+    const blockW = Math.min(132, Math.max(88, (bars.left - 48) * 0.55));
+    const blockH = Math.min(76, h * 0.2);
+    const run = Math.max(24, bars.left - blockW - 70);
+    const x = 36 + (ui.state.speed / 16) * run;
+    ctx.fillStyle = "#121922";
+    ctx.fillRect(0, ground, bars.left - 8, h - ground);
+    ctx.strokeStyle = SimKit.COL.line;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(20, ground);
+    ctx.lineTo(bars.left - 12, ground);
+    ctx.stroke();
+    SimKit.roundRect(ctx, x, ground - blockH, blockW, blockH, 8);
+    ctx.fillStyle = SimKit.COL.mass;
+    ctx.fill();
+    ctx.strokeStyle = SimKit.COL.cyan;
+    ctx.lineWidth = 2.4;
+    ctx.stroke();
+    if (ui.state.speed > 0) {
+      const reach = Math.min(bars.left - 24, x + blockW + 16 + ui.state.speed * 10);
+      SimKit.arrow(ctx, x + blockW, ground - blockH - 16, reach, ground - blockH - 16, SimKit.COL.cyan, 3);
+      SimKit.label(ctx, `${SimKit.num(ui.state.speed, 1)} m s⁻¹`, Math.min(bars.left - 16, reach + 8), ground - blockH - 34, SimKit.COL.cyan, reach > bars.left - 90 ? "right" : "left");
+    }
+    SimKit.label(ctx, `${SimKit.num(ui.state.mass, 1)} kg`, x + blockW / 2, ground - blockH / 2, SimKit.COL.ink, "center");
+    SimKit.plate(ctx, [
+      `Eₖ = ½mv²`,
+      `${SimKit.num(ke, 1)} J`,
+      `at 2v  ${SimKit.num(doubled, 1)} J`,
+    ], 16, 16);
     ui.setMetrics([
       { label: "Eₖ = ½mv²", value: `${SimKit.num(ke, 1)} J` },
       { label: "At 2v", value: `${SimKit.num(doubled, 1)} J` },
@@ -106,30 +151,49 @@ function gravScene(host) {
   ui.setDraw(() => {
     const { w, h, ctx } = ui.fit2d();
     const energy = ui.state.mass * SimKit.G * ui.state.height;
-    const base = h * 0.78;
-    const scale = Math.min(28, (base - 50) / 4);
-    const y0 = base - 1.2 * scale;
-    const y1 = y0 - ui.state.height * scale;
+    const blockW = Math.min(400, w * 0.5);
+    const blockH = Math.min(176, h * 0.42);
+    const blockX = w * 0.05;
+    const topPad = 76;
+    const botPad = 26;
+    const extent = Math.max(0.6, Math.abs(ui.state.height) * 1.05);
+    const usable = Math.max(120, h - topPad - botPad - blockH);
+    const pxPerM = usable / extent;
+    const y0 = ui.state.height >= 0 ? h - botPad : topPad + blockH;
+    const y1 = y0 - ui.state.height * pxPerM;
+    const scaleX = Math.min(w * 0.72, w - 168);
+    const arrowX = Math.min(scaleX - 56, blockX + blockW + 48);
     ctx.strokeStyle = SimKit.COL.line;
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(40, base);
-    ctx.lineTo(w * 0.55, base);
+    ctx.moveTo(28, h - botPad);
+    ctx.lineTo(scaleX + 28, h - botPad);
     ctx.stroke();
-    ctx.setLineDash([4, 4]);
+    ctx.save();
+    ctx.setLineDash([5, 5]);
     ctx.beginPath();
-    ctx.moveTo(70, y0);
-    ctx.lineTo(w * 0.5, y0);
+    ctx.moveTo(36, y0);
+    ctx.lineTo(arrowX - 14, y0);
     ctx.stroke();
-    ctx.setLineDash([]);
-    SimKit.label(ctx, "start", 76, y0 - 10, SimKit.COL.muted);
-    SimKit.roundRect(ctx, 120, y1 - 28, 56, 28, 5);
+    ctx.restore();
+    SimKit.label(ctx, "start", 44, y0 - 14, SimKit.COL.muted);
+    const blockTop = Math.max(topPad, Math.min(h - botPad - blockH, y1 - blockH));
+    SimKit.roundRect(ctx, blockX, blockTop, blockW, blockH, 10);
     ctx.fillStyle = SimKit.COL.mass;
     ctx.fill();
     ctx.strokeStyle = SimKit.COL.gold;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 2.6;
     ctx.stroke();
-    SimKit.arrow(ctx, 210, y0, 210, y1, SimKit.COL.cyan, 2.4);
-    SimKit.label(ctx, "Δh", 222, (y0 + y1) / 2, SimKit.COL.cyan);
+    SimKit.arrow(ctx, arrowX, y0, arrowX, y1, SimKit.COL.cyan, 3.4);
+    const labelY = (y0 + y1) / 2;
+    const labelX = arrowX + 12 < scaleX - 8 ? arrowX + 12 : arrowX - 8;
+    SimKit.label(ctx, `Δh  ${SimKit.num(ui.state.height, 2)} m`, labelX, labelY, SimKit.COL.cyan, labelX < arrowX ? "right" : "left");
+    drawHeightScale(ctx, scaleX, y0, pxPerM, ui.state.height, topPad, h - botPad);
+    SimKit.plate(ctx, [
+      `mgΔh`,
+      `${SimKit.num(energy, 1)} J`,
+      `g  9.81 N kg⁻¹`,
+    ], w - 16, 16, "right");
     ui.setMetrics([
       { label: "Δh", value: `${SimKit.num(ui.state.height, 2)} m` },
       { label: "mgΔh", value: `${SimKit.num(energy, 1)} J` },
@@ -168,29 +232,32 @@ function conserveScene(host) {
     const grav = ui.state.mass * SimKit.G * height;
     const total = grav + kinetic + thermal;
     const speed = ui.state.mass > 0 ? Math.sqrt(Math.max(0, 2 * kinetic / ui.state.mass)) : 0;
-    const x0 = 46;
-    const x1 = w * 0.58;
-    const yTop = 42;
-    const yBot = h * 0.7;
-    ctx.strokeStyle = SimKit.COL.muted;
-    ctx.lineWidth = 3;
-    ctx.beginPath();
-    ctx.moveTo(x0, yTop);
-    ctx.lineTo(x1, yBot);
-    ctx.lineTo(w * 0.72, yBot);
-    ctx.stroke();
-    const x = x0 + (x1 - x0) * ui.state.progress;
-    const y = yTop + (yBot - yTop) * ui.state.progress;
-    SimKit.roundRect(ctx, x - 16, y - 28, 32, 22, 4);
-    ctx.fillStyle = SimKit.COL.mass;
-    ctx.fill();
-    ctx.strokeStyle = SimKit.COL.cyan;
-    ctx.stroke();
-    drawBars(ctx, w * 0.76, 36, h * 0.62, [
+    const bars = drawBars(ctx, w, 24, h - 36, [
       { label: "grav", value: grav, color: SimKit.COL.gold },
       { label: "kinetic", value: kinetic, color: SimKit.COL.cyan },
       { label: "thermal", value: thermal, color: SimKit.COL.amber },
     ]);
+    const x0 = 36;
+    const x1 = Math.max(x0 + 90, bars.left - 28);
+    const yTop = 48;
+    const yBot = h - 52;
+    ctx.strokeStyle = SimKit.COL.muted;
+    ctx.lineWidth = 5;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    ctx.moveTo(x0, yTop);
+    ctx.lineTo(x1, yBot);
+    ctx.lineTo(Math.min(x1 + 48, bars.left - 8), yBot);
+    ctx.stroke();
+    const x = x0 + (x1 - x0) * ui.state.progress;
+    const y = yTop + (yBot - yTop) * ui.state.progress;
+    SimKit.roundRect(ctx, x - 26, y - 40, 52, 32, 6);
+    ctx.fillStyle = SimKit.COL.mass;
+    ctx.fill();
+    ctx.strokeStyle = SimKit.COL.cyan;
+    ctx.lineWidth = 2.2;
+    ctx.stroke();
     ui.setMetrics([
       { label: "Height", value: `${SimKit.num(height, 2)} m` },
       { label: "Gravitational", value: `${SimKit.num(grav, 1)} J` },
@@ -206,19 +273,66 @@ function conserveScene(host) {
   return ui;
 }
 
-function drawBars(ctx, x, y, height, items) {
+function drawHeightScale(ctx, x, y0, pxPerM, height, topLimit, bottomLimit) {
+  const sign = height >= 0 ? 1 : -1;
+  const reach = Math.max(Math.abs(height) * pxPerM, 40);
+  const yEnd = y0 - sign * reach;
+  ctx.save();
+  ctx.strokeStyle = "rgba(147,164,184,0.55)";
+  ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  ctx.moveTo(x, Math.max(topLimit, Math.min(y0, yEnd)));
+  ctx.lineTo(x, Math.min(bottomLimit, Math.max(y0, yEnd)));
+  ctx.stroke();
+  const step = Math.abs(height) > 3 ? 1 : Math.abs(height) > 1.2 ? 0.5 : 0.25;
+  const last = sign * Math.ceil((Math.abs(height) - 1e-6) / step) * step;
+  for (let mark = 0; sign > 0 ? mark <= last + 1e-6 : mark >= last - 1e-6; mark += sign * step) {
+    const y = y0 - mark * pxPerM;
+    if (y < topLimit - 4 || y > bottomLimit + 4) continue;
+    ctx.beginPath();
+    ctx.moveTo(x - 7, y);
+    ctx.lineTo(x + 7, y);
+    ctx.stroke();
+    SimKit.label(ctx, `${SimKit.num(mark, step < 1 ? 2 : 1)} m`, x + 12, y, mark === 0 ? SimKit.COL.gold : SimKit.COL.ink, "left");
+  }
+  ctx.restore();
+}
+
+function drawBars(ctx, right, top, height, items) {
+  const pad = 12;
+  ctx.save();
+  ctx.font = "600 13px Literata, Georgia, serif";
+  const slots = items.map((item) => {
+    const labelW = ctx.measureText(item.label).width;
+    const valueW = ctx.measureText(SimKit.num(Math.max(0, item.value), 1)).width;
+    return Math.max(40, labelW + 8, valueW + 8);
+  });
+  ctx.restore();
+  let gap = 14;
+  let used = slots.reduce((sum, slot) => sum + slot, 0) + gap * Math.max(0, items.length - 1);
+  while (used > right - pad * 2 && gap > 6) {
+    gap -= 2;
+    used = slots.reduce((sum, slot) => sum + slot, 0) + gap * Math.max(0, items.length - 1);
+  }
+  let x = Math.max(pad, right - pad - used);
+  const left = x;
   const max = Math.max(1, ...items.map((item) => item.value));
-  const gap = 16;
-  const width = 36;
+  const barBottom = top + height - 22;
+  const barSpan = Math.max(24, barBottom - (top + 18));
   items.forEach((item, index) => {
-    const bx = x + index * (width + gap);
-    const bh = (Math.max(0, item.value) / max) * (height - 28);
+    const slot = slots[index];
+    const barW = Math.min(52, Math.max(22, slot - 10));
+    const bx = x + (slot - barW) / 2;
+    const bh = (Math.max(0, item.value) / max) * barSpan;
     ctx.fillStyle = item.color;
     ctx.globalAlpha = 0.9;
-    ctx.fillRect(bx, y + height - bh, width, bh);
+    ctx.fillRect(bx, barBottom - bh, barW, Math.max(0, bh));
     ctx.globalAlpha = 1;
-    SimKit.label(ctx, item.label, bx + width / 2, y + height + 8, SimKit.COL.muted, "center", "top");
+    SimKit.label(ctx, SimKit.num(item.value, 1), x + slot / 2, barBottom - bh - 6, item.color, "center", "bottom");
+    SimKit.label(ctx, item.label, x + slot / 2, barBottom + 6, SimKit.COL.muted, "center", "top");
+    x += slot + gap;
   });
+  return { left };
 }
 
 SimScenes.power = function power(host, topicId) {
@@ -257,23 +371,36 @@ function powerScene(host) {
     const power = ui.state.force * ui.state.speed;
     const energy = power * time;
     const lifted = ui.state.speed * time;
-    const ground = h * 0.78;
-    const x = w * 0.28;
-    const y = ground - 30 - (lifted % 2.2) * 40;
-    ctx.strokeStyle = SimKit.COL.muted;
+    const blockW = Math.min(560, Math.max(240, w - 210));
+    const blockH = Math.min(200, h * 0.42);
+    const railX = 36 + blockW / 2;
+    const top = 58;
+    const bottom = h - 22;
+    const travelRoom = Math.max(36, (bottom - top - blockH) * 0.45);
+    const y = bottom - blockH - 16 - ((lifted % 2.2) / 2.2) * travelRoom;
+    ctx.strokeStyle = "rgba(147,164,184,0.35)";
+    ctx.lineWidth = 4;
+    ctx.lineCap = "round";
     ctx.beginPath();
-    ctx.moveTo(x + 28, 30);
-    ctx.lineTo(x + 28, y);
+    ctx.moveTo(railX, top);
+    ctx.lineTo(railX, bottom);
     ctx.stroke();
-    SimKit.roundRect(ctx, x, y, 56, 36, 5);
+    SimKit.roundRect(ctx, railX - blockW / 2, y, blockW, blockH, 10);
     ctx.fillStyle = SimKit.COL.mass;
     ctx.fill();
     ctx.strokeStyle = SimKit.COL.gold;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 2.4;
     ctx.stroke();
-    SimKit.arrow(ctx, x + 28, y + 8, x + 28, y - 36, SimKit.COL.cyan, 2.6);
-    SimKit.label(ctx, "F", x + 40, y - 20, SimKit.COL.cyan);
-    SimKit.label(ctx, "load rising at v", x - 10, 28, SimKit.COL.muted);
+    const room = Math.max(80, y - top - 16);
+    const fLen = Math.min(room, Math.max(room * 0.78, (ui.state.force / 400) * room));
+    SimKit.arrow(ctx, railX, y + 6, railX, y + 6 - fLen, SimKit.COL.cyan, 3.4);
+    SimKit.label(ctx, `F  ${SimKit.num(ui.state.force, 0)} N`, railX + 18, y + 6 - fLen * 0.55, SimKit.COL.cyan);
+    SimKit.label(ctx, `v  ${SimKit.num(ui.state.speed, 1)} m s⁻¹`, railX + 18, top + 2, SimKit.COL.muted, "left", "top");
+    SimKit.plate(ctx, [
+      `P = Fv  ${SimKit.num(power, 1)} W`,
+      `t  ${SimKit.num(time, 1)} s`,
+      `E = Pt  ${SimKit.num(energy, 0)} J`,
+    ], w - 16, 16, "right");
     ui.setMetrics([
       { label: "P = Fv", value: `${SimKit.num(power, 1)} W` },
       { label: "Time", value: `${SimKit.num(time, 1)} s` },
@@ -310,17 +437,21 @@ function efficiencyScene(host) {
     const efficiency = input > 0 ? useful / input : 0;
     const { w, h, ctx } = ui.fit2d();
     const x = 70;
-    const y = 70;
-    const width = Math.min(280, w - 160);
-    const scale = (h * 0.45) / Math.max(input, 1);
+    const y = 72;
+    const width = Math.min(260, w - 180);
+    const scale = (h - y - 20) / Math.max(input, 1);
     ctx.fillStyle = SimKit.COL.cyan;
     ctx.fillRect(x, y, width, useful * scale);
     ctx.fillStyle = SimKit.COL.amber;
     ctx.fillRect(x, y + useful * scale, width * 0.62, wasted * scale);
     ctx.strokeStyle = SimKit.COL.line;
     ctx.strokeRect(x, y, width, input * scale);
-    SimKit.label(ctx, "useful", x + width + 10, y + Math.max(10, useful * scale * 0.5), SimKit.COL.cyan);
-    SimKit.label(ctx, "wasted", x + width * 0.62 + 10, y + useful * scale + Math.max(8, wasted * scale * 0.5), SimKit.COL.amber);
+    SimKit.label(ctx, `useful  ${SimKit.num(useful, 0)} W`, x + width + 10, y + Math.max(10, useful * scale * 0.5), SimKit.COL.cyan);
+    SimKit.label(ctx, `wasted  ${SimKit.num(wasted, 0)} W`, x + width * 0.62 + 10, y + useful * scale + Math.max(8, wasted * scale * 0.5), SimKit.COL.amber);
+    SimKit.plate(ctx, [
+      `efficiency  ${SimKit.num(efficiency, 3)}`,
+      `input  ${SimKit.num(input, 0)} W`,
+    ], w - 16, 16, "right");
     ui.setMetrics([
       { label: "Input", value: `${SimKit.num(input, 0)} W` },
       { label: "Useful", value: `${SimKit.num(useful, 0)} W` },

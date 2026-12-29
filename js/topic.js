@@ -111,6 +111,7 @@ function visualSection(meta, exam, simple) {
   if (exam?.sim) {
     const grid = document.createElement("div");
     grid.className = "visual-grid";
+    if (exam.sim === "suvat" || exam.sim === "graphs") grid.classList.add("is-fit-diagram");
     const simCard = document.createElement("div");
     simCard.className = "visual-card";
     const simTitle = document.createElement("h3");

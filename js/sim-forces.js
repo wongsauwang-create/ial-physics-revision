@@ -24,7 +24,7 @@ SimScenes.body = function body(host) {
     { color: "#e7eef6", label: "mg sin θ" },
   ]);
   const view = window.Sim3D && Sim3D.ok()
-    ? Sim3D.attach(ui, { target: [0, 0.15, 0], radius: 4.3, yaw: 0.62, pitch: 0.28 })
+    ? Sim3D.attach(ui, { target: [0, 0.35, 0], radius: 2.7, yaw: 0.85, pitch: 0.42 })
     : null;
 
   ui.setDraw(() => {
@@ -50,10 +50,7 @@ SimScenes.body = function body(host) {
     if (view) {
       const labels = Sim3D.syncBody(view, { theta, weight, normal, friction, parallel });
       const overlay = ui.fitOverlay();
-      for (const item of labels) {
-        const point = view.project(item.x, item.y, item.z);
-        if (point.ok) SimKit.label(overlay.ctx, item.text, point.x + 6, point.y, item.color);
-      }
+      Sim3D.placeLabels(overlay.ctx, view, labels, overlay.w, overlay.h, view.labelReserves, view.labelSegments);
       SimKit.label(overlay.ctx, "Drag to turn the view", 16, 22, SimKit.COL.muted);
       return;
     }
@@ -83,16 +80,18 @@ function drawBody2d(fit, theta, data) {
   ctx.translate(bx, by);
   ctx.rotate(-theta);
   SimKit.roundRect(ctx, -24, -40, 48, 34, 5);
-  ctx.fillStyle = SimKit.COL.mass;
+  ctx.fillStyle = "#e4eef8";
   ctx.fill();
-  ctx.strokeStyle = SimKit.COL.cyan;
+  ctx.strokeStyle = SimKit.COL.gold;
   ctx.lineWidth = 2;
   ctx.stroke();
   ctx.restore();
   const cx = bx + 18 * Math.sin(theta);
   const cy = by - 18 * Math.cos(theta);
-  const scale = 78 / Math.max(data.weight, 1);
-  SimKit.arrow(ctx, cx, cy, cx, cy + data.weight * scale, SimKit.COL.gold, 2.5);
+  const scale = 92 / Math.max(data.weight, 1);
+  const wStartY = cy + 22;
+  const wLen = Math.max(86, data.weight * scale);
+  SimKit.arrow(ctx, cx + 16, wStartY, cx + 16, Math.min(h - 28, wStartY + wLen), SimKit.COL.gold, 3);
   const nx = -Math.sin(theta);
   const ny = -Math.cos(theta);
   SimKit.arrow(ctx, cx, cy, cx + nx * data.normal * scale, cy + ny * data.normal * scale, SimKit.COL.cyan, 2.5);
@@ -100,8 +99,10 @@ function drawBody2d(fit, theta, data) {
   const fy = -Math.sin(theta);
   SimKit.arrow(ctx, cx, cy, cx + fx * data.friction * scale, cy + fy * data.friction * scale, SimKit.COL.amber, 2.5);
   SimKit.arrow(ctx, cx, cy, cx - fx * data.parallel * scale, cy + Math.sin(theta) * data.parallel * scale, "#e7eef6", 2);
-  SimKit.label(ctx, "W", cx + 8, cy + data.weight * scale, SimKit.COL.gold);
+  const wTip = Math.min(h - 28, wStartY + wLen);
+  SimKit.label(ctx, `W  ${SimKit.num(data.weight, 1)} N`, cx + 28, wTip, SimKit.COL.gold);
   SimKit.label(ctx, "N", cx + nx * data.normal * scale - 14, cy + ny * data.normal * scale, SimKit.COL.cyan);
+  SimKit.label(ctx, "f", cx + fx * data.friction * scale + 8, cy + fy * data.friction * scale, SimKit.COL.amber);
   SimKit.label(ctx, "mg sin θ", cx - fx * data.parallel * scale - 54, cy + Math.sin(theta) * data.parallel * scale, SimKit.COL.ink);
 }
 
@@ -156,27 +157,42 @@ function resultantScene(host) {
     const { w, h, ctx } = ui.fit2d();
     const resultant = ui.state.forward - ui.state.resist;
     const accel = resultant / ui.state.mass;
-    const ground = h * 0.68;
+    const ground = h * 0.8;
+    const blockW = Math.min(168, w * 0.3);
+    const blockH = Math.min(108, h * 0.3);
+    ctx.fillStyle = "#121922";
+    ctx.fillRect(0, ground, w, h - ground);
     ctx.strokeStyle = SimKit.COL.line;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(24, ground);
-    ctx.lineTo(w - 24, ground);
+    ctx.moveTo(20, ground);
+    ctx.lineTo(w - 20, ground);
     ctx.stroke();
-    const x = 40 + place * (w - 120);
-    SimKit.roundRect(ctx, x, ground - 48, 72, 44, 6);
+    const x = 36 + place * Math.max(40, w - blockW - 100);
+    SimKit.roundRect(ctx, x, ground - blockH, blockW, blockH, 8);
     ctx.fillStyle = SimKit.COL.mass;
     ctx.fill();
     ctx.strokeStyle = SimKit.COL.cyan;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 2.4;
     ctx.stroke();
-    const mid = ground - 26;
-    const scale = 3.2;
-    SimKit.arrow(ctx, x + 72, mid - 10, x + 72 + ui.state.forward * scale, mid - 10, SimKit.COL.cyan, 2.6);
-    SimKit.arrow(ctx, x, mid + 10, x - ui.state.resist * scale, mid + 10, SimKit.COL.amber, 2.6);
-    SimKit.arrow(ctx, x + 36, ground - 70, x + 36 + accel * 18, ground - 70, SimKit.COL.gold, 2.4);
-    SimKit.label(ctx, "F", x + 78 + ui.state.forward * scale, mid - 10, SimKit.COL.cyan);
-    SimKit.label(ctx, "a", x + 36 + accel * 18 + 8, ground - 70, SimKit.COL.gold);
+    const mid = ground - blockH * 0.5;
+    const scale = (w * 0.3) / 40;
+    const fwd = ui.state.forward * scale;
+    const back = ui.state.resist * scale;
+    const aLen = Math.max(-w * 0.22, Math.min(w * 0.22, accel * (w * 0.018)));
+    SimKit.arrow(ctx, x + blockW, mid - 16, x + blockW + fwd, mid - 16, SimKit.COL.cyan, 3);
+    SimKit.arrow(ctx, x, mid + 16, x - back, mid + 16, SimKit.COL.amber, 3);
+    SimKit.arrow(ctx, x + blockW / 2, ground - blockH - 28, x + blockW / 2 + aLen, ground - blockH - 28, SimKit.COL.gold, 3);
+    const fwdLabel = x + blockW + fwd + 8;
+    SimKit.label(ctx, `${SimKit.num(ui.state.forward, 1)} N`, Math.min(w - 16, fwdLabel), mid - 32, SimKit.COL.cyan, fwdLabel > w - 70 ? "right" : "left");
+    SimKit.label(ctx, `${SimKit.num(ui.state.resist, 1)} N`, Math.max(16, x - back - 8), mid + 34, SimKit.COL.amber, "right");
+    const aTextX = x + blockW / 2 + aLen + (aLen < 0 ? -8 : 8);
+    SimKit.label(ctx, `a  ${SimKit.num(accel, 2)} m s⁻²`, aTextX, ground - blockH - 46, SimKit.COL.gold, aLen < 0 ? "right" : "left");
+    SimKit.plate(ctx, [
+      `resultant  ${SimKit.num(resultant, 1)} N`,
+      `mass  ${SimKit.num(ui.state.mass, 1)} kg`,
+      `v  ${SimKit.num(velocity, 2)} m s⁻¹`,
+    ], w - 16, 16, "right");
     ui.setMetrics([
       { label: "Resultant", value: `${SimKit.num(resultant, 1)} N` },
       { label: "a = F / m", value: `${SimKit.num(accel, 2)} m s⁻²` },
@@ -215,30 +231,39 @@ function weightScene(host) {
     const { w, h, ctx } = ui.fit2d();
     const g = gOf[ui.state.planet] || 9.81;
     const weight = ui.state.mass * g;
-    const ground = h * 0.78;
-    const x = w * 0.34;
+    const ground = h * 0.82;
+    const blockW = Math.min(180, w * 0.32);
+    const blockH = Math.min(128, h * 0.34);
+    const panelW = Math.min(210, w * 0.34);
+    const panelX = w - panelW - 18;
+    const x = Math.min(w * 0.34, panelX - blockW * 0.5 - 36);
+    ctx.fillStyle = "#121922";
+    ctx.fillRect(0, ground, w, h - ground);
     ctx.strokeStyle = SimKit.COL.line;
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(40, ground);
-    ctx.lineTo(w * 0.62, ground);
+    ctx.moveTo(24, ground);
+    ctx.lineTo(panelX - 16, ground);
     ctx.stroke();
-    SimKit.roundRect(ctx, x - 36, ground - 64, 72, 60, 8);
+    SimKit.roundRect(ctx, x - blockW / 2, ground - blockH, blockW, blockH, 10);
     ctx.fillStyle = SimKit.COL.mass;
     ctx.fill();
     ctx.strokeStyle = SimKit.COL.cyan;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 2.4;
     ctx.stroke();
-    SimKit.label(ctx, `${SimKit.num(ui.state.mass, 1)} kg`, x, ground - 32, SimKit.COL.ink, "center");
-    const arrow = Math.min(150, 28 + weight * 1.1);
-    SimKit.arrow(ctx, x + 58, ground - 70, x + 58, ground - 70 + arrow, SimKit.COL.gold, 3);
-    SimKit.label(ctx, "W", x + 70, ground - 70 + arrow * 0.5, SimKit.COL.gold);
-    const panelX = w * 0.68;
-    SimKit.roundRect(ctx, panelX, 48, Math.min(180, w - panelX - 20), 150, 10);
+    SimKit.label(ctx, `${SimKit.num(ui.state.mass, 1)} kg`, x, ground - blockH / 2, SimKit.COL.ink, "center");
+    const arrow = Math.min(h * 0.36, 36 + weight * (h * 0.22 / 50));
+    const ax = x + blockW / 2 + 28;
+    SimKit.arrow(ctx, ax, ground - blockH - 8, ax, ground - blockH - 8 + arrow, SimKit.COL.gold, 3.2);
+    SimKit.label(ctx, "W", ax + 14, ground - blockH - 8 + arrow * 0.55, SimKit.COL.gold);
+    const panelH = Math.min(190, h * 0.46);
+    SimKit.roundRect(ctx, panelX, 28, panelW, panelH, 12);
     ctx.strokeStyle = SimKit.COL.line;
+    ctx.lineWidth = 1.5;
     ctx.stroke();
-    SimKit.label(ctx, "spring scale", panelX + 16, 72, SimKit.COL.muted, "left");
-    SimKit.label(ctx, `${SimKit.num(weight, 1)} N`, panelX + 16, 104, SimKit.COL.gold, "left");
-    SimKit.label(ctx, "mass label", panelX + 16, 140, SimKit.COL.muted, "left");
+    SimKit.label(ctx, "spring scale", panelX + 16, 56, SimKit.COL.muted, "left");
+    SimKit.label(ctx, `${SimKit.num(weight, 1)} N`, panelX + 16, 96, SimKit.COL.gold, "left");
+    SimKit.label(ctx, "mass label", panelX + 16, 136, SimKit.COL.muted, "left");
     SimKit.label(ctx, `${SimKit.num(ui.state.mass, 1)} kg`, panelX + 16, 166, SimKit.COL.cyan, "left");
     ui.setMetrics([
       { label: "Mass", value: `${SimKit.num(ui.state.mass, 1)} kg` },
@@ -310,7 +335,7 @@ SimScenes.freefall = function freefall(host) {
     ctx.stroke();
     ctx.fillStyle = "#2a3544";
     ctx.fillRect(standX - 16, yOf(0) + 8, 32, 14);
-    SimKit.label(ctx, "release", standX + 22, yOf(0) + 16, SimKit.COL.muted);
+    SimKit.label(ctx, "release", standX + 42, yOf(0) + 14, SimKit.COL.muted);
     const trap = yOf(height);
     ctx.strokeStyle = SimKit.COL.gold;
     ctx.lineWidth = 3;
@@ -321,9 +346,15 @@ SimScenes.freefall = function freefall(host) {
     SimKit.label(ctx, "trapdoor", standX + 64, trap, SimKit.COL.gold);
     ctx.fillStyle = SimKit.COL.cyan;
     ctx.beginPath();
-    ctx.arc(standX + 36, yOf(fallen), 8, 0, Math.PI * 2);
+    ctx.arc(standX + 36, yOf(fallen), 9, 0, Math.PI * 2);
     ctx.fill();
-    const box = { l: Math.max(standX + 120, w * 0.48), t: 36, r: w - 22, b: h * 0.62 };
+    SimKit.plate(ctx, [
+      `h  ${SimKit.num(height, 2)} m`,
+      `s  ${SimKit.num(fallen, 3)} m`,
+      `v  ${SimKit.num(speed, 2)} m s⁻¹`,
+      `t  ${SimKit.num(t, 3)} s`,
+    ], 10, h - 102);
+    const box = { l: Math.max(standX + 120, w * 0.42), t: 36, r: w - 22, b: h - 36 };
     if (box.r - box.l > 80) {
       frameBoxSafe(ctx, box, "t² / s²", "s / m");
       const t2Max = flight * flight;
@@ -410,22 +441,44 @@ SimScenes.pair = function pair(host) {
     const vA = -impulse / ui.state.mA;
     const vB = impulse / ui.state.mB;
     const coast = Math.max(0, t - contact);
-    let xA = w * 0.4 + (pushing ? 0 : vA * coast * 46);
-    let xB = w * 0.58 + (pushing ? 0 : vB * coast * 46);
-    const y = h * 0.58;
+    const topReserve = 96;
+    const bottomReserve = 52;
+    const scale = Math.min(3.7, Math.max(1.8, (h - topReserve - bottomReserve - 16) / 72));
+    const foot = h - bottomReserve;
+    const y = foot - 30 * scale;
+    const reach = 18 * scale + ui.state.force * 0.38;
+    let xA = 36 + reach + (pushing ? 0 : vA * coast * 80);
+    let xB = w - 36 - reach + (pushing ? 0 : vB * coast * 80);
+    xA = Math.max(28 * scale, Math.min(w * 0.42, xA));
+    xB = Math.max(w * 0.58, Math.min(w - 28 * scale, xB));
+    ctx.fillStyle = "#121922";
+    ctx.fillRect(0, foot, w, h - foot);
     ctx.strokeStyle = SimKit.COL.line;
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(20, y + 28);
-    ctx.lineTo(w - 20, y + 28);
+    ctx.moveTo(16, foot);
+    ctx.lineTo(w - 16, foot);
     ctx.stroke();
-    drawPerson(ctx, xA, y, SimKit.COL.cyan, "A");
-    drawPerson(ctx, xB, y, SimKit.COL.gold, "B");
+    drawPerson(ctx, xA, y, SimKit.COL.cyan, "A", scale);
+    drawPerson(ctx, xB, y, SimKit.COL.gold, "B", scale);
+    SimKit.label(ctx, `${SimKit.num(ui.state.mA, 0)} kg`, xA, y - 46 * scale, SimKit.COL.cyan, "center");
+    SimKit.label(ctx, `${SimKit.num(ui.state.mB, 0)} kg`, xB, y - 46 * scale, SimKit.COL.gold, "center");
+    SimKit.label(ctx, `${SimKit.num(vA, 2)} m s⁻¹`, xA, foot + 28, SimKit.COL.cyan, "center");
+    SimKit.label(ctx, `${SimKit.num(vB, 2)} m s⁻¹`, xB, foot + 28, SimKit.COL.gold, "center");
+    SimKit.plate(ctx, [
+      `F on A  ${SimKit.num(pushing || t === 0 ? -ui.state.force : 0, 0)} N`,
+      `F on B  ${SimKit.num(pushing || t === 0 ? ui.state.force : 0, 0)} N`,
+      `total p  ${SimKit.num(ui.state.mA * vA + ui.state.mB * vB, 2)} kg m s⁻¹`,
+    ], 16, 16);
     if (pushing) {
-      const len = 18 + ui.state.force * 0.45;
-      SimKit.arrow(ctx, xA + 16, y - 10, xA + 16 - len, y - 10, SimKit.COL.amber, 2.6);
-      SimKit.arrow(ctx, xB - 16, y - 10, xB - 16 + len, y - 10, SimKit.COL.amber, 2.6);
-      SimKit.label(ctx, "on A", xA - len, y - 28, SimKit.COL.amber, "center");
-      SimKit.label(ctx, "on B", xB + len, y - 28, SimKit.COL.amber, "center");
+      const len = reach;
+      const chest = y - 8 * scale;
+      const aTip = Math.max(18, xA + 18 * scale - len);
+      const bTip = Math.min(w - 18, xB - 18 * scale + len);
+      SimKit.arrow(ctx, xA + 18 * scale, chest, aTip, chest, SimKit.COL.amber, 3.4);
+      SimKit.arrow(ctx, xB - 18 * scale, chest, bTip, chest, SimKit.COL.amber, 3.4);
+      SimKit.label(ctx, "on A", aTip, chest - 16, SimKit.COL.amber, "center");
+      SimKit.label(ctx, "on B", bTip, chest - 16, SimKit.COL.amber, "center");
     }
     ui.setMetrics([
       { label: "Force on A", value: `${SimKit.num(pushing || t === 0 ? -ui.state.force : 0, 0)} N` },
@@ -439,26 +492,28 @@ SimScenes.pair = function pair(host) {
   return ui;
 };
 
-function drawPerson(ctx, x, y, color, name) {
+function drawPerson(ctx, x, y, color, name, scale) {
+  const s = scale || 1;
   ctx.strokeStyle = color;
   ctx.fillStyle = color;
-  ctx.lineWidth = 2;
+  ctx.lineWidth = Math.max(2.6, 1.7 * Math.min(s, 3.6));
+  ctx.lineCap = "round";
   ctx.beginPath();
-  ctx.arc(x, y - 28, 10, 0, Math.PI * 2);
+  ctx.arc(x, y - 28 * s, 11 * s, 0, Math.PI * 2);
   ctx.stroke();
   ctx.beginPath();
-  ctx.moveTo(x, y - 18);
-  ctx.lineTo(x, y + 8);
-  ctx.moveTo(x, y - 8);
-  ctx.lineTo(x - 12, y + 2);
-  ctx.moveTo(x, y - 8);
-  ctx.lineTo(x + 12, y + 2);
-  ctx.moveTo(x, y + 8);
-  ctx.lineTo(x - 10, y + 26);
-  ctx.moveTo(x, y + 8);
-  ctx.lineTo(x + 10, y + 26);
+  ctx.moveTo(x, y - 17 * s);
+  ctx.lineTo(x, y + 10 * s);
+  ctx.moveTo(x, y - 6 * s);
+  ctx.lineTo(x - 16 * s, y + 4 * s);
+  ctx.moveTo(x, y - 6 * s);
+  ctx.lineTo(x + 16 * s, y + 4 * s);
+  ctx.moveTo(x, y + 10 * s);
+  ctx.lineTo(x - 12 * s, y + 30 * s);
+  ctx.moveTo(x, y + 10 * s);
+  ctx.lineTo(x + 12 * s, y + 30 * s);
   ctx.stroke();
-  SimKit.label(ctx, name, x, y + 40, color, "center");
+  SimKit.label(ctx, name, x, y + 33 * s, color, "center");
 }
 
 function elasticVelocities(m1, u1, m2, u2) {
@@ -484,38 +539,52 @@ function momentumScene(host) {
   ui.setDraw(() => {
     const { w, h, ctx } = ui.fit2d();
     const momentum = ui.state.mass * ui.state.velocity;
-    const ground = h * 0.62;
+    const ground = h * 0.78;
+    const cartW = Math.min(260, w * 0.42);
+    const cartH = Math.min(148, h * 0.36);
+    const center = w * 0.46;
+    const x = center - cartW / 2;
+    ctx.fillStyle = "#121922";
+    ctx.fillRect(0, ground, w, h - ground);
     ctx.strokeStyle = SimKit.COL.line;
+    ctx.lineWidth = 3;
     ctx.beginPath();
-    ctx.moveTo(24, ground);
-    ctx.lineTo(w - 24, ground);
+    ctx.moveTo(20, ground);
+    ctx.lineTo(w - 20, ground);
     ctx.stroke();
-    const x = w * 0.32;
-    SimKit.roundRect(ctx, x, ground - 46, 78, 40, 6);
+    const metres = 8;
+    ctx.font = "600 12px Literata, Georgia, serif";
+    for (let mark = 0; mark <= metres; mark += 1) {
+      const tx = 24 + (mark / metres) * (w - 48);
+      ctx.strokeStyle = "rgba(147,164,184,0.45)";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(tx, ground);
+      ctx.lineTo(tx, ground + 12);
+      ctx.stroke();
+      SimKit.label(ctx, `${mark} m`, tx, ground + 18, SimKit.COL.muted, "center", "top");
+    }
+    drawWheels(ctx, x, ground, cartW, 13);
+    SimKit.roundRect(ctx, x, ground - cartH - 10, cartW, cartH, 10);
     ctx.fillStyle = SimKit.COL.mass;
     ctx.fill();
     ctx.strokeStyle = SimKit.COL.cyan;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 2.4;
     ctx.stroke();
-    SimKit.label(ctx, `${SimKit.num(ui.state.mass, 1)} kg`, x + 39, ground - 24, SimKit.COL.ink, "center");
-    const vLen = ui.state.velocity * 16;
-    SimKit.arrow(ctx, x + 39, ground - 68, x + 39 + vLen, ground - 68, SimKit.COL.cyan, 2.6);
-    SimKit.label(ctx, "v", x + 39 + vLen + Math.sign(vLen || 1) * 12, ground - 68, SimKit.COL.cyan, "center");
-    const barX = w * 0.62;
-    const barW = Math.min(220, w - barX - 30);
-    const mid = ground - 20;
-    ctx.strokeStyle = SimKit.COL.line;
-    ctx.beginPath();
-    ctx.moveTo(barX, mid - 70);
-    ctx.lineTo(barX, mid + 70);
-    ctx.moveTo(barX, mid);
-    ctx.lineTo(barX + barW, mid);
-    ctx.stroke();
-    const pScale = (barW * 0.45) / 40;
-    ctx.fillStyle = momentum >= 0 ? "rgba(62,224,200,0.85)" : "rgba(255,122,69,0.85)";
-    const px = momentum >= 0 ? barX : barX + momentum * pScale;
-    ctx.fillRect(px, mid - 16, Math.abs(momentum) * pScale, 32);
-    SimKit.label(ctx, "momentum", barX, mid - 86, SimKit.COL.muted);
+    SimKit.label(ctx, "cart", center, ground - cartH / 2 - 18, SimKit.COL.ink, "center");
+    SimKit.label(ctx, `${SimKit.num(ui.state.mass, 1)} kg`, center, ground - cartH / 2 + 8, SimKit.COL.cyan, "center");
+    const vLen = Math.max(-w * 0.22, Math.min(w * 0.24, ui.state.velocity * (w * 0.045)));
+    const arrowY = ground - cartH - 36;
+    SimKit.arrow(ctx, center, arrowY, center + vLen, arrowY, SimKit.COL.cyan, 3.2);
+    const vText = `${SimKit.num(ui.state.velocity, 1)} m s⁻¹`;
+    const vAt = center + vLen + Math.sign(vLen || 1) * 10;
+    SimKit.label(ctx, vText, Math.max(16, Math.min(w - 16, vAt)), arrowY - 16, SimKit.COL.cyan, vLen < 0 ? "right" : "left");
+    SimKit.plate(ctx, [
+      `p = mv`,
+      `${SimKit.num(momentum, 2)} kg m s⁻¹`,
+      momentum === 0 ? "at rest" : momentum > 0 ? "to the right" : "to the left",
+      `if v doubles  ${SimKit.num(2 * momentum, 2)} kg m s⁻¹`,
+    ], w - 16, 16, "right");
     ui.setMetrics([
       { label: "p = mv", value: `${SimKit.num(momentum, 2)} kg m s⁻¹` },
       { label: "Direction", value: momentum === 0 ? "none" : momentum > 0 ? "to the right" : "to the left" },
@@ -557,6 +626,13 @@ function collisionScene(host) {
     button.classList.toggle("is-on", playing);
     if (playing) ui.loop(step);
     else ui.stopLoop();
+  });
+  ui.button("Step 0.1 s", () => {
+    playing = false;
+    play.textContent = "Run";
+    play.classList.remove("is-on");
+    ui.stopLoop();
+    step(0.1);
   });
   ui.button("Reset", () => reset(true));
 
@@ -607,21 +683,35 @@ function collisionScene(host) {
     const afterP = ui.state.m1 * after[0] + ui.state.m2 * after[1];
     const keBefore = 0.5 * ui.state.m1 * ui.state.u1 ** 2 + 0.5 * ui.state.m2 * ui.state.u2 ** 2;
     const keNow = 0.5 * ui.state.m1 * v1 ** 2 + 0.5 * ui.state.m2 * v2 ** 2;
-    const ground = h * 0.58;
-    const X = (metres) => 30 + (metres / 3.6) * (w - 70);
+    const keAfter = 0.5 * ui.state.m1 * after[0] ** 2 + 0.5 * ui.state.m2 * after[1] ** 2;
+    const elastic = ui.state.mode === "elastic";
+    const ground = Math.round(h * 0.42);
+    const cartH = Math.min(72, h * 0.16);
+    const cartW = Math.min(118, Math.max(78, w * 0.18));
+    const X = (metres) => 28 + ((metres + 0.3) / 4.9) * (w - 56);
     ctx.strokeStyle = SimKit.COL.line;
+    ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(20, ground);
     ctx.lineTo(w - 20, ground);
     ctx.stroke();
-    drawCart(ctx, X(x1), ground, SimKit.COL.cyan, "1");
-    drawCart(ctx, X(x2), ground, SimKit.COL.gold, "2");
-    const barTop = ground + 28;
-    drawMomentumBars(ctx, 36, barTop, w - 72, [
-      { label: "p₁", value: ui.state.m1 * v1 },
-      { label: "p₂", value: ui.state.m2 * v2 },
-      { label: "total", value: beforeP },
-    ]);
+    drawBigCart(ctx, X(x1), ground, cartW, cartH, SimKit.COL.cyan, "1", ui.state.m1, v1);
+    drawBigCart(ctx, X(x2), ground, cartW, cartH, SimKit.COL.gold, "2", ui.state.m2, v2);
+    const panelTop = ground + 28;
+    drawCollisionPanel(ctx, 16, panelTop, w - 32, h - panelTop - 12, {
+      elastic,
+      collided,
+      p1b: ui.state.m1 * ui.state.u1,
+      p2b: ui.state.m2 * ui.state.u2,
+      pb: beforeP,
+      keb: keBefore,
+      p1: ui.state.m1 * v1,
+      p2: ui.state.m2 * v2,
+      pNow: ui.state.m1 * v1 + ui.state.m2 * v2,
+      keNow,
+      pa: afterP,
+      kea: keAfter,
+    });
     const meet = ui.state.u1 > ui.state.u2;
     ui.setMetrics([
       { label: "p before", value: `${SimKit.num(beforeP, 2)} kg m s⁻¹` },
@@ -631,7 +721,6 @@ function collisionScene(host) {
       { label: "v₁ now", value: `${SimKit.num(v1, 2)} m s⁻¹` },
       { label: "v₂ now", value: `${SimKit.num(v2, 2)} m s⁻¹` },
     ]);
-    const elastic = ui.state.mode === "elastic";
     ui.setNotice(!meet
       ? "They are not approaching, so there is no collision. Each momentum stays as it is, and the total was already constant."
       : elastic
@@ -641,39 +730,106 @@ function collisionScene(host) {
   return ui;
 }
 
-function drawMomentumBars(ctx, x, y, width, items) {
-  const max = Math.max(4, ...items.map((item) => Math.abs(item.value)));
-  items.forEach((item, index) => {
-    const row = y + index * 34;
-    SimKit.label(ctx, item.label, x, row + 10, SimKit.COL.muted, "left", "middle");
-    const origin = x + 70;
-    const span = Math.max(40, width - 90);
-    const len = (item.value / max) * span * 0.48;
-    ctx.fillStyle = item.value >= 0 ? "rgba(62,224,200,0.9)" : "rgba(255,122,69,0.9)";
-    ctx.fillRect(len >= 0 ? origin : origin + len, row, Math.abs(len), 18);
-    ctx.strokeStyle = SimKit.COL.line;
+function drawWheels(ctx, x, ground, width, radius) {
+  const r = radius || 8;
+  ctx.save();
+  ctx.fillStyle = "#1b2430";
+  ctx.strokeStyle = SimKit.COL.muted;
+  ctx.lineWidth = 2;
+  for (const wx of [x + width * 0.22, x + width * 0.78]) {
     ctx.beginPath();
-    ctx.moveTo(origin, row - 3);
-    ctx.lineTo(origin, row + 22);
+    ctx.arc(wx, ground - r * 0.25, r, 0, Math.PI * 2);
+    ctx.fill();
     ctx.stroke();
-    SimKit.label(ctx, SimKit.num(item.value, 2), origin + span * 0.5 + 8, row + 9, SimKit.COL.ink, "left", "middle");
-  });
+  }
+  ctx.restore();
 }
 
-function drawCart(ctx, x, ground, color, name) {
-  SimKit.roundRect(ctx, x - 28, ground - 36, 56, 30, 5);
+function drawBigCart(ctx, center, ground, width, height, color, name, mass, velocity) {
+  const x = center - width / 2;
+  const y = ground - height - 10;
+  drawWheels(ctx, x, ground, width);
+  SimKit.roundRect(ctx, x, y, width, height, 8);
   ctx.fillStyle = SimKit.COL.mass;
   ctx.fill();
   ctx.strokeStyle = color;
   ctx.lineWidth = 2;
   ctx.stroke();
-  SimKit.label(ctx, name, x, ground - 18, SimKit.COL.ink, "center");
+  SimKit.label(ctx, `cart ${name}`, center, y + height * 0.38, SimKit.COL.ink, "center");
+  SimKit.label(ctx, `${SimKit.num(mass, 1)} kg`, center, y + height * 0.68, color, "center");
+  const len = Math.max(-120, Math.min(120, velocity * 26));
+  const arrowY = y - 18;
+  if (Math.abs(velocity) < 0.05) {
+    SimKit.label(ctx, "0.00 m s⁻¹", center, arrowY - 10, SimKit.COL.muted, "center");
+    return;
+  }
+  SimKit.arrow(ctx, center, arrowY, center + len, arrowY, color, 3);
+  SimKit.label(ctx, `${SimKit.num(velocity, 2)} m s⁻¹`, center, arrowY - 16, color, "center");
+}
+
+function drawCollisionPanel(ctx, x, y, width, height, data) {
+  const kind = data.elastic ? "elastic" : "inelastic";
+  const rowH = 20;
+  const textH = 14 + 5 * rowH;
+  const noteH = 40;
+  const boxH = Math.max(textH + noteH + 56, height);
+  ctx.save();
+  ctx.strokeStyle = "rgba(147,164,184,0.35)";
+  ctx.strokeRect(x + 0.5, y + 0.5, width - 1, boxH - 1);
+  const colW = width / 2;
+  const rows = [
+    ["Before", "Now"],
+    [`p₁  ${SimKit.num(data.p1b, 2)} kg m s⁻¹`, `p₁  ${SimKit.num(data.p1, 2)} kg m s⁻¹`],
+    [`p₂  ${SimKit.num(data.p2b, 2)} kg m s⁻¹`, `p₂  ${SimKit.num(data.p2, 2)} kg m s⁻¹`],
+    [`total p  ${SimKit.num(data.pb, 2)} kg m s⁻¹`, `total p  ${SimKit.num(data.pNow, 2)} kg m s⁻¹`],
+    [`KE  ${SimKit.num(data.keb, 2)} J`, `KE  ${SimKit.num(data.keNow, 2)} J`],
+  ];
+  rows.forEach((pair, index) => {
+    const rowY = y + 14 + index * rowH;
+    const heading = index === 0;
+    SimKit.label(ctx, pair[0], x + 12, rowY, heading ? SimKit.COL.gold : SimKit.COL.ink, "left");
+    SimKit.label(ctx, pair[1], x + colW + 8, rowY, heading ? SimKit.COL.gold : SimKit.COL.ink, "left");
+  });
+  const barTop = y + textH + 4;
+  const barBottom = y + boxH - noteH;
+  drawCompareBars(ctx, x + 12, barTop, colW - 24, barBottom - barTop, "total p", data.pb, data.pNow, "kg m s⁻¹");
+  drawCompareBars(ctx, x + colW + 8, barTop, colW - 24, barBottom - barTop, "KE", data.keb, data.keNow, "J");
+  const note = data.elastic
+    ? "elastic: momentum and kinetic energy stay the same"
+    : "inelastic: momentum stays the same, kinetic energy falls";
+  SimKit.label(ctx, `${kind}${data.collided ? ", after impact" : ""}`, x + 12, y + boxH - 26, data.elastic ? SimKit.COL.cyan : SimKit.COL.gold, "left");
+  SimKit.label(ctx, note, x + 12, y + boxH - 10, SimKit.COL.muted, "left");
+  ctx.restore();
+}
+
+function drawCompareBars(ctx, x, y, width, height, title, before, now, unit) {
+  const max = Math.max(Math.abs(before), Math.abs(now), 0.001);
+  const base = y + height - 16;
+  const span = Math.max(16, base - y - 32);
+  const barW = Math.min(28, Math.max(12, width * 0.22));
+  SimKit.label(ctx, `${title}  ${unit}`, x, y + 2, SimKit.COL.muted, "left", "top");
+  [
+    { value: before, cx: x + width * 0.32, color: SimKit.COL.gold, name: "before" },
+    { value: now, cx: x + width * 0.74, color: SimKit.COL.cyan, name: "now" },
+  ].forEach((bar) => {
+    const bh = (Math.abs(bar.value) / max) * span;
+    ctx.fillStyle = bar.color;
+    ctx.globalAlpha = 0.9;
+    ctx.fillRect(bar.cx - barW / 2, base - bh, barW, Math.max(2, bh));
+    ctx.globalAlpha = 1;
+    SimKit.label(ctx, SimKit.num(bar.value, 1), bar.cx, base - bh - 3, bar.color, "center", "bottom");
+    SimKit.label(ctx, bar.name, bar.cx, base + 2, SimKit.COL.muted, "center", "top");
+  });
 }
 
 SimScenes.seesaw = function seesaw(host, topicId) {
   if (topicId === "1.16") return balanceScene(host);
   return momentScene(host);
 };
+
+function momentPivotY(h) {
+  return Math.max(112, Math.min(140, h * 0.27));
+}
 
 function momentScene(host) {
   const ui = SimKit.stage(host, {
@@ -689,8 +845,8 @@ function momentScene(host) {
   });
 
   function aim(point) {
-    const pivot = { x: 90, y: point.h * 0.58 };
-    const scale = Math.min(220, (point.w - 180) / 1.5);
+    const scale = (point.w - 96) / 1.55;
+    const pivot = { x: 72, y: momentPivotY(point.h) };
     const ax = pivot.x + ui.state.distance * scale;
     const angle = Math.atan2(point.y - pivot.y, point.x - ax);
     let degrees = angle * 180 / Math.PI;
@@ -704,12 +860,12 @@ function momentScene(host) {
     const theta = ui.state.angle * Math.PI / 180;
     const perp = ui.state.distance * Math.sin(theta);
     const moment = ui.state.force * perp;
-    const pivot = { x: 92, y: h * 0.6 };
-    const scale = Math.min(230, (w - 200) / 1.5);
+    const scale = (w - 96) / 1.55;
+    const pivot = { x: 72, y: momentPivotY(h) };
     const ax = pivot.x + ui.state.distance * scale;
     const ay = pivot.y;
-    ctx.strokeStyle = SimKit.COL.muted;
-    ctx.lineWidth = 6;
+    ctx.strokeStyle = "#c5d4e4";
+    ctx.lineWidth = 10;
     ctx.lineCap = "round";
     ctx.beginPath();
     ctx.moveTo(pivot.x, pivot.y);
@@ -717,33 +873,63 @@ function momentScene(host) {
     ctx.stroke();
     ctx.fillStyle = SimKit.COL.gold;
     ctx.beginPath();
-    ctx.moveTo(pivot.x, pivot.y + 8);
-    ctx.lineTo(pivot.x - 12, pivot.y + 28);
-    ctx.lineTo(pivot.x + 12, pivot.y + 28);
+    ctx.moveTo(pivot.x, pivot.y + 10);
+    ctx.lineTo(pivot.x - 16, pivot.y + 36);
+    ctx.lineTo(pivot.x + 16, pivot.y + 36);
     ctx.fill();
     const ux = Math.cos(theta);
     const uy = Math.sin(theta);
+    const room = Math.max(80, h - pivot.y - 18);
+    const forceT = Math.max(0, Math.min(1, (ui.state.force - 5) / 75));
+    let arrowLen = room * (0.94 + 0.06 * forceT);
+    const limits = [];
+    if (ux > 0.02) limits.push((w - 96 - ax) / ux);
+    if (ux < -0.02) limits.push((56 - ax) / ux);
+    if (uy > 0.02) limits.push((h - 16 - ay) / uy);
+    if (uy < -0.02) limits.push((96 - ay) / uy);
+    if (limits.length) arrowLen = Math.min(arrowLen, ...limits.filter((value) => value > 16));
+    arrowLen = Math.max(48, arrowLen);
     ctx.save();
     ctx.setLineDash([5, 5]);
     ctx.strokeStyle = "rgba(231,238,246,0.55)";
     ctx.lineWidth = 1.5;
     ctx.beginPath();
-    ctx.moveTo(ax - ux * 80, ay - uy * 80);
-    ctx.lineTo(ax + ux * 160, ay + uy * 160);
+    ctx.moveTo(ax - ux * 48, ay - uy * 48);
+    ctx.lineTo(ax + ux * (arrowLen + 28), ay + uy * (arrowLen + 28));
     ctx.stroke();
     ctx.restore();
-    SimKit.arrow(ctx, ax, ay, ax + ux * (36 + ui.state.force), ay + uy * (36 + ui.state.force), SimKit.COL.amber, 2.6);
+    const tipX = ax + ux * arrowLen;
+    const tipY = ay + uy * arrowLen;
+    SimKit.arrow(ctx, ax, ay, tipX, tipY, SimKit.COL.amber, 3.2);
     const hx = pivot.x + ui.state.distance * scale * Math.sin(theta) * Math.sin(theta);
     const hy = pivot.y - ui.state.distance * scale * Math.sin(theta) * Math.cos(theta);
     ctx.strokeStyle = SimKit.COL.cyan;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 3;
     ctx.beginPath();
     ctx.moveTo(pivot.x, pivot.y);
     ctx.lineTo(hx, hy);
     ctx.stroke();
-    SimKit.label(ctx, "x", (pivot.x + hx) / 2, (pivot.y + hy) / 2 - 12, SimKit.COL.cyan, "center");
-    SimKit.label(ctx, "pivot", pivot.x, pivot.y + 42, SimKit.COL.gold, "center");
-    SimKit.label(ctx, "F", ax + ux * (48 + ui.state.force), ay + uy * (48 + ui.state.force), SimKit.COL.amber, "center");
+    let xLabelY = (pivot.y + hy) / 2 - 16;
+    const xLabelX = (pivot.x + hx) / 2;
+    if (xLabelY < 96 && xLabelX < 280) xLabelY = (pivot.y + hy) / 2 + 18;
+    SimKit.label(ctx, `x  ${SimKit.num(perp, 3)} m`, xLabelX, xLabelY, SimKit.COL.cyan, "center");
+    SimKit.label(ctx, "pivot", pivot.x, pivot.y + 50, SimKit.COL.gold, "center");
+    const forceText = `F  ${SimKit.num(ui.state.force, 0)} N`;
+    ctx.font = "600 13px Literata, Georgia, serif";
+    const forceW = ctx.measureText(forceText).width;
+    let forceX = tipX + 12;
+    let forceAlign = "left";
+    if (forceX + forceW > w - 8) {
+      forceX = tipX - 12;
+      forceAlign = "right";
+    }
+    const forceY = Math.max(16, Math.min(h - 16, tipY));
+    SimKit.label(ctx, forceText, forceX, forceY, SimKit.COL.amber, forceAlign);
+    SimKit.plate(ctx, [
+      `perpendicular distance  ${SimKit.num(perp, 3)} m`,
+      `moment  ${SimKit.num(moment, 2)} N m`,
+      moment < 0.05 ? "no turning effect" : "clockwise",
+    ], 16, 16);
     ui.setMetrics([
       { label: "Perpendicular x", value: `${SimKit.num(perp, 3)} m` },
       { label: "Moment Fx", value: `${SimKit.num(moment, 2)} N m` },
@@ -781,7 +967,7 @@ function balanceScene(host) {
   let theta = 0;
   let omega = 0;
   const view = window.Sim3D && Sim3D.ok()
-    ? Sim3D.attach(ui, { target: [0, 0.15, 0], radius: 4.5, yaw: 0.4, pitch: 0.24 })
+    ? Sim3D.attach(ui, { target: [0, -0.05, 0], radius: 2.85, yaw: 0.55, pitch: 0.38 })
     : null;
   ui.loop((dt) => {
     if (ui.state.mode !== "balance") {
@@ -817,7 +1003,8 @@ function balanceScene(host) {
       ]);
       ui.setNotice("The whole weight acts through the centre of gravity. The block topples when the vertical line from that point falls outside the base.");
       if (view) {
-        Sim3D.syncSeesaw(view, {
+        view.frame([0, 0.35, 0], 2.7);
+        const labels = Sim3D.syncSeesaw(view, {
           mode: "topple",
           width: ui.state.width,
           height: ui.state.height,
@@ -825,6 +1012,13 @@ function balanceScene(host) {
           toppling,
         });
         const overlay = ui.fitOverlay();
+        Sim3D.placeLabels(overlay.ctx, view, labels, overlay.w, overlay.h, [
+          { x: 10, y: 32, w: 210, h: 54 },
+        ]);
+        SimKit.plate(overlay.ctx, [
+          `tilt  ${SimKit.num(ui.state.tilt, 0)}°`,
+          `critical  ${SimKit.num(critical * 180 / Math.PI, 1)}°`,
+        ], 16, 36);
         SimKit.label(overlay.ctx, "Drag to turn the view", 16, 22, SimKit.COL.muted);
         return;
       }
@@ -845,7 +1039,8 @@ function balanceScene(host) {
       ? "The beam's weight acts at the centre of gravity. Clockwise and anticlockwise moments about the pivot match, so the beam stays level."
       : "The beam's weight acts at the centre of gravity. For balance, the clockwise total has to equal the anticlockwise total about the same pivot.");
     if (view) {
-      Sim3D.syncSeesaw(view, {
+      view.frame([0, -0.15, 0], 2.85);
+      const labels = Sim3D.syncSeesaw(view, {
         mode: "beam",
         L,
         p: state.pivot,
@@ -856,6 +1051,15 @@ function balanceScene(host) {
         Wb: state.wb,
         theta,
       });
+      const overlay = ui.fitOverlay();
+      Sim3D.placeLabels(overlay.ctx, view, labels, overlay.w, overlay.h, [
+        { x: 10, y: 32, w: 250, h: 54 },
+      ]);
+      SimKit.plate(overlay.ctx, [
+        `anticlockwise  ${SimKit.num(parts.acw, 2)} N m`,
+        `clockwise  ${SimKit.num(parts.cw, 2)} N m`,
+      ], 16, 36);
+      SimKit.label(overlay.ctx, "Drag to turn the view", 16, 22, SimKit.COL.muted);
       return;
     }
     drawBeam2d(ui.fit2d(), state, L, parts, theta);

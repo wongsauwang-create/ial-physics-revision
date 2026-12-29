@@ -37,8 +37,9 @@ const SimKit = (() => {
     const canvas3 = document.createElement("canvas");
     const overlay = document.createElement("canvas");
     const sizeClass = opts.size === "xtall" ? " is-xtall" : opts.size === "tall" ? " is-tall" : "";
-    canvas.className = `sim-canvas${sizeClass}`;
-    canvas3.className = `sim-canvas${sizeClass}`;
+    frame.className = `sim-stage${sizeClass}`;
+    canvas.className = "sim-canvas";
+    canvas3.className = "sim-canvas";
     canvas3.hidden = true;
     overlay.className = "sim-overlay";
     canvas.setAttribute("aria-label", opts.aria || "Physics simulation");
@@ -75,9 +76,8 @@ const SimKit = (() => {
 
     function cssSize() {
       const rect = frame.getBoundingClientRect();
-      const w = Math.max(300, rect.width || 640);
-      const shown = mode3d ? canvas3 : canvas;
-      const h = Math.max(260, shown.getBoundingClientRect().height || rect.height || 340);
+      const w = Math.max(280, rect.width || 640);
+      const h = Math.max(220, rect.height || 340);
       return { w, h };
     }
 
@@ -97,7 +97,9 @@ const SimKit = (() => {
     }
 
     function fitOverlay() {
-      const { w, h } = cssSize();
+      const rect = overlay.getBoundingClientRect();
+      const w = Math.max(1, rect.width || cssSize().w);
+      const h = Math.max(1, rect.height || cssSize().h);
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const bw = Math.round(w * dpr);
       const bh = Math.round(h * dpr);
@@ -149,7 +151,9 @@ const SimKit = (() => {
       binders[spec.key] = (current) => {
         const clamped = Math.min(spec.max, Math.max(spec.min, current));
         input.value = String(clamped);
-        show(Number(input.value));
+        // Keep the requested value. Reading the range back snaps to its step,
+        // so a 16 ms frame never moved a cursor whose step was 0.05 s.
+        show(clamped);
       };
       input.addEventListener("input", () => {
         show(Number(input.value));
@@ -364,6 +368,40 @@ const SimKit = (() => {
     ctx.restore();
   }
 
+  function forceText(value) {
+    const abs = Math.abs(Number(value) || 0);
+    if (abs < 0.05) return `${num(value * 1000, abs < 0.005 ? 2 : 1)} mN`;
+    return `${num(value, abs >= 100 ? 1 : 2)} N`;
+  }
+
+  function plate(ctx, rows, x, y, align) {
+    const lines = rows.filter(Boolean).map((row) => (typeof row === "string" ? row : `${row.label}  ${row.value}`));
+    if (!lines.length) return;
+    ctx.save();
+    ctx.font = "600 13px Literata, Georgia, serif";
+    const widths = lines.map((text) => ctx.measureText(text).width);
+    const tw = Math.max(...widths);
+    const lineH = 18;
+    const pad = 8;
+    const bw = tw + pad * 2;
+    const bh = lines.length * lineH + pad;
+    const left = align === "right" ? x - bw : x;
+    ctx.fillStyle = "rgba(14,20,28,0.88)";
+    ctx.strokeStyle = "rgba(147,164,184,0.35)";
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.rect(left, y, bw, bh);
+    ctx.fill();
+    ctx.stroke();
+    ctx.textAlign = "left";
+    ctx.textBaseline = "top";
+    lines.forEach((text, index) => {
+      ctx.fillStyle = index === 0 ? COL.gold : COL.ink;
+      ctx.fillText(text, left + pad, y + 6 + index * lineH);
+    });
+    ctx.restore();
+  }
+
   function roundRect(ctx, x, y, w, h, r) {
     const radius = Math.min(r || 0, Math.abs(w) / 2, Math.abs(h) / 2);
     ctx.beginPath();
@@ -387,20 +425,21 @@ const SimKit = (() => {
     ctx.restore();
   }
 
-  function spring(ctx, x, y0, y1, color) {
+  function spring(ctx, x, y0, y1, color, amplitude) {
+    const amp = amplitude || 13;
     const coils = 12;
     const steps = coils * 2;
     ctx.save();
     ctx.beginPath();
     ctx.strokeStyle = color;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = Math.max(2.4, amp * 0.12);
     ctx.lineJoin = "round";
     ctx.lineCap = "round";
     for (let i = 0; i <= steps; i += 1) {
       const t = i / steps;
       const y = y0 + (y1 - y0) * t;
       const side = i === 0 || i === steps ? 0 : i % 2 ? 1 : -1;
-      const px = x + side * 13;
+      const px = x + side * amp;
       if (i === 0) ctx.moveTo(px, y);
       else ctx.lineTo(px, y);
     }
@@ -413,5 +452,5 @@ const SimKit = (() => {
     return b0 + ((value - a0) / (a1 - a0)) * (b1 - b0);
   }
 
-  return { G, COL, num, sci, stage, arrow, label, roundRect, axes, spring, mapRange };
+  return { G, COL, num, sci, stage, arrow, label, forceText, plate, roundRect, axes, spring, mapRange };
 })();

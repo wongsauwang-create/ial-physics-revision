@@ -159,50 +159,63 @@ SimScenes.suvat = function suvat(host) {
     const t = ui.state.t;
     const v = u + a * t;
     const s = u * t + 0.5 * a * t * t;
-    const roadY = h * 0.62;
+    const roadTop = h * 0.84;
+    const roadBot = Math.min(h - 12, roadTop + 46);
     const span = 36;
     const left = s - span * 0.38;
     const xOf = (metres) => 36 + ((metres - left) / span) * (w - 72);
     ctx.fillStyle = "#121922";
-    ctx.fillRect(0, roadY + 28, w, h - roadY - 28);
+    ctx.fillRect(0, roadTop, w, roadBot - roadTop);
     ctx.strokeStyle = SimKit.COL.line;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 2.5;
     ctx.beginPath();
-    ctx.moveTo(24, roadY);
-    ctx.lineTo(w - 24, roadY);
+    ctx.moveTo(16, roadTop);
+    ctx.lineTo(w - 16, roadTop);
+    ctx.moveTo(16, roadBot);
+    ctx.lineTo(w - 16, roadBot);
     ctx.stroke();
+    ctx.save();
+    ctx.setLineDash([14, 12]);
+    ctx.strokeStyle = "rgba(147,164,184,0.45)";
+    ctx.beginPath();
+    ctx.moveTo(16, (roadTop + roadBot) / 2);
+    ctx.lineTo(w - 16, (roadTop + roadBot) / 2);
+    ctx.stroke();
+    ctx.restore();
     ctx.font = "600 12px Literata, Georgia, serif";
     const firstTick = Math.ceil(left / 5) * 5;
     for (let mark = firstTick; mark < left + span; mark += 5) {
       const x = xOf(mark);
-      ctx.strokeStyle = "rgba(147,164,184,0.35)";
+      ctx.strokeStyle = "rgba(231,238,246,0.45)";
+      ctx.lineWidth = 1.6;
       ctx.beginPath();
-      ctx.moveTo(x, roadY);
-      ctx.lineTo(x, roadY + 10);
+      ctx.moveTo(x, roadTop);
+      ctx.lineTo(x, roadTop + 16);
       ctx.stroke();
-      SimKit.label(ctx, `${mark}`, x, roadY + 18, SimKit.COL.muted, "center", "top");
+      SimKit.label(ctx, `${mark} m`, x, roadTop + 22, SimKit.COL.ink, "center", "top");
     }
     const originX = xOf(0);
     if (originX > 20 && originX < w - 20) {
       ctx.fillStyle = SimKit.COL.gold;
-      ctx.fillRect(originX - 1.5, roadY - 34, 3, 34);
-      SimKit.label(ctx, "s = 0", originX, roadY - 44, SimKit.COL.gold, "center");
+      ctx.fillRect(originX - 2, roadTop, 4, 20);
     }
     const carX = xOf(s);
-    ctx.save();
-    ctx.translate(carX, roadY - 28);
-    if (v < 0) ctx.scale(-1, 1);
-    SimKit.roundRect(ctx, -28, -16, 56, 32, 7);
-    ctx.fillStyle = SimKit.COL.mass;
-    ctx.fill();
-    ctx.strokeStyle = SimKit.COL.cyan;
-    ctx.lineWidth = 2;
-    ctx.stroke();
-    ctx.restore();
-    const arrowLen = Math.max(-90, Math.min(90, v * 5));
-    SimKit.arrow(ctx, carX, roadY - 58, carX + arrowLen, roadY - 58, SimKit.COL.cyan, 2.5);
-    SimKit.label(ctx, `v = ${SimKit.num(v, 1)} m s⁻¹`, carX, roadY - 76, SimKit.COL.cyan, "center");
+    const carH = Math.min(196, h * 0.48);
+    const carW = Math.min(w * 0.4, Math.max(168, carH * 1.62));
+    drawVehicle(ctx, carX, roadTop, carW, carH, v);
+    const roof = roadTop - carH;
+    const arrowLen = Math.max(-w * 0.16, Math.min(w * 0.16, v * 8));
+    const arrowY = roof - 28;
+    if (Math.abs(v) > 0.05) SimKit.arrow(ctx, carX, arrowY, carX + arrowLen, arrowY, SimKit.COL.cyan, 3);
+    const labelX = carX < 210 && arrowY < 96 ? carX + carW * 0.42 : carX;
+    SimKit.label(ctx, `v = ${SimKit.num(v, 2)} m s⁻¹`, labelX, arrowY - 14, SimKit.COL.cyan, "center");
+    SimKit.label(ctx, `s = ${SimKit.num(s, 2)} m`, labelX, arrowY - 32, SimKit.COL.gold, "center");
     SimKit.label(ctx, "positive →", w - 28, 28, SimKit.COL.muted, "right");
+    SimKit.plate(ctx, [
+      `u  ${SimKit.num(u, 1)} m s⁻¹`,
+      `a  ${SimKit.num(a, 2)} m s⁻²`,
+      `t  ${SimKit.num(t, 2)} s`,
+    ], 16, 16);
     ui.setMetrics([
       { label: "v = u + at", value: `${SimKit.num(v, 2)} m s⁻¹` },
       { label: "s = ut + ½at²", value: `${SimKit.num(s, 2)} m` },
@@ -214,6 +227,56 @@ SimScenes.suvat = function suvat(host) {
   time.dataset.ready = "1";
   return ui;
 };
+
+function drawVehicle(ctx, x, roadY, carW, carH, velocity) {
+  const wheelR = Math.max(12, carH * 0.13);
+  const bodyH = carH * 0.4;
+  const bodyBottom = -wheelR * 0.72;
+  const bodyTop = bodyBottom - bodyH;
+  const roof = -carH;
+  ctx.save();
+  ctx.translate(x, roadY);
+  if (velocity < 0) ctx.scale(-1, 1);
+  const tail = -carW / 2;
+  const nose = carW / 2;
+  ctx.fillStyle = SimKit.COL.mass;
+  ctx.strokeStyle = SimKit.COL.cyan;
+  ctx.lineWidth = 2.4;
+  SimKit.roundRect(ctx, tail, bodyTop, carW, bodyBottom - bodyTop, 10);
+  ctx.fill();
+  ctx.stroke();
+  const cabinL = tail + carW * 0.28;
+  const cabinR = nose - carW * 0.16;
+  const cabinTop = roof + wheelR * 0.15;
+  SimKit.roundRect(ctx, cabinL, cabinTop, cabinR - cabinL, bodyTop - cabinTop + 2, 12);
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = "rgba(62,224,200,0.28)";
+  const winPad = Math.max(6, carW * 0.03);
+  SimKit.roundRect(ctx, cabinL + winPad, cabinTop + winPad, cabinR - cabinL - winPad * 2, (bodyTop - cabinTop) * 0.62, 6);
+  ctx.fill();
+  ctx.strokeStyle = SimKit.COL.gold;
+  ctx.lineWidth = 2;
+  ctx.stroke();
+  ctx.fillStyle = SimKit.COL.gold;
+  ctx.beginPath();
+  ctx.arc(nose - carW * 0.06, bodyTop + bodyH * 0.42, Math.max(4, wheelR * 0.28), 0, Math.PI * 2);
+  ctx.fill();
+  for (const wx of [tail + carW * 0.24, nose - carW * 0.22]) {
+    ctx.beginPath();
+    ctx.arc(wx, -wheelR * 0.15, wheelR, 0, Math.PI * 2);
+    ctx.fillStyle = "#1b2430";
+    ctx.fill();
+    ctx.strokeStyle = SimKit.COL.muted;
+    ctx.lineWidth = 2.2;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(wx, -wheelR * 0.15, wheelR * 0.38, 0, Math.PI * 2);
+    ctx.fillStyle = SimKit.COL.gold;
+    ctx.fill();
+  }
+  ctx.restore();
+}
 
 SimScenes.graphs = function graphs(host, topicId) {
   const focusArea = topicId === "1.3";
@@ -228,7 +291,7 @@ SimScenes.graphs = function graphs(host, topicId) {
   ui.slider({ key: "tB", label: "Steady time", min: 0, max: 6, step: 0.1, value: 3, digits: 1, unit: "s" });
   ui.slider({ key: "tC", label: "Final change", min: 1, max: 6, step: 0.1, value: 3, digits: 1, unit: "s" });
   ui.slider({ key: "v2", label: "Final velocity", min: -10, max: 16, step: 0.1, value: 0, digits: 1, unit: "m s⁻¹" });
-  ui.slider({
+  const cursor = ui.slider({
     key: "t",
     label: "Cursor t",
     min: 0,
@@ -246,6 +309,11 @@ SimScenes.graphs = function graphs(host, topicId) {
     button.classList.toggle("is-on", playing);
     if (playing) ui.loop(step);
     else ui.stopLoop();
+  });
+  ui.button("Reset", () => {
+    pause();
+    ui.setKey("t", 0);
+    ui.requestDraw();
   });
 
   function pause() {
@@ -267,6 +335,9 @@ SimScenes.graphs = function graphs(host, topicId) {
 
   ui.setDraw(() => {
     const model = motionJourney(ui.state);
+    const limit = Number(model.T.toFixed(2));
+    if (Math.abs(Number(cursor.max) - limit) > 0.001) cursor.max = String(limit);
+    if (ui.state.t > limit) ui.setKey("t", limit);
     const now = model.at(Math.min(ui.state.t, model.T));
     const area = areaUntil(model, now.t);
     const { w, h, ctx } = ui.fit2d();
@@ -337,6 +408,12 @@ SimScenes.graphs = function graphs(host, topicId) {
       cursor(box, scale.y(now.v));
       SimKit.label(ctx, "gold area is positive", box.l + 8, box.t + 22, SimKit.COL.gold, "left");
       SimKit.label(ctx, "amber area is negative", box.l + 8, box.t + 40, SimKit.COL.amber, "left");
+      SimKit.plate(ctx, [
+        `t  ${SimKit.num(now.t, 2)} s`,
+        `v  ${SimKit.num(now.v, 2)} m s⁻¹`,
+        `a  ${SimKit.num(now.a, 2)} m s⁻²`,
+        `s  ${SimKit.num(area.net, 2)} m`,
+      ], box.r, 12, "right");
     } else {
       const gap = 18;
       const top = 16;
@@ -359,6 +436,12 @@ SimScenes.graphs = function graphs(host, topicId) {
         strokeSeries(ctx, samples.map((sample) => ({ x: scale.x(sample.t), y: scale.y(sample[item.key]) })), item.color);
         cursor(item.box, scale.y(now[item.key]));
       }
+      SimKit.plate(ctx, [
+        `t  ${SimKit.num(now.t, 2)} s`,
+        `s  ${SimKit.num(now.s, 2)} m`,
+        `v  ${SimKit.num(now.v, 2)} m s⁻¹`,
+        `a  ${SimKit.num(now.a, 2)} m s⁻²`,
+      ], w - 12, 8, "right");
     }
 
     ui.setMetrics([
@@ -423,8 +506,8 @@ SimScenes.vectors = function vectors(host, topicId) {
   }
 
   const use3d = window.Sim3D && Sim3D.ok();
-  const view = use3d ? Sim3D.attach(ui, { target: [0.15, 0.45, 0], radius: 4.6, yaw: 0.28, pitch: 0.16 }) : null;
-  const world = 1 / 42;
+  const view = use3d ? Sim3D.attach(ui, { target: [0.4, 0.45, 0], radius: 3.1, yaw: 0.72, pitch: 0.38 }) : null;
+  const world = 0.03;
 
   if (!use3d) {
     ui.pointer({
@@ -452,16 +535,37 @@ SimScenes.vectors = function vectors(host, topicId) {
     ui.setMetrics(spec.metrics);
     ui.setNotice(spec.notice);
     if (view) {
+      let minX = 0;
+      let minY = 0;
+      let maxX = 0;
+      let maxY = 0;
+      for (const arrow of spec.arrows) {
+        const x2 = arrow.from[0] + arrow.vec[0];
+        const y2 = arrow.from[1] + arrow.vec[1];
+        minX = Math.min(minX, arrow.from[0], x2);
+        maxX = Math.max(maxX, arrow.from[0], x2);
+        minY = Math.min(minY, arrow.from[1], y2);
+        maxY = Math.max(maxY, arrow.from[1], y2);
+      }
+      maxX = Math.max(maxX, 1.45);
+      maxY = Math.max(maxY, 1.45);
+      const reach = Math.max(1.2, maxX - minX, maxY - minY);
+      view.frame([(minX + maxX) / 2, (minY + maxY) / 2, 0], Math.max(2.75, reach * 2.08));
       Sim3D.syncVectors(view, spec);
       const overlay = ui.fitOverlay();
-      for (const item of spec.labels) {
-        const point = view.project(item.at[0], item.at[1], item.at[2]);
-        if (point.ok) SimKit.label(overlay.ctx, item.text, point.x + 8, point.y, item.color);
-      }
-      for (const axis of [["x", 1.9, 0, 0, "#ff7a45"], ["y", 0, 1.95, 0, "#f5c15a"], ["z", 0, 0, 1.9, "#3ee0c8"]]) {
-        const point = view.project(axis[1], axis[2], axis[3]);
-        if (point.ok) SimKit.label(overlay.ctx, axis[0], point.x, point.y, axis[4], "center");
-      }
+      const items = spec.labels.map((item) => ({
+        text: item.text,
+        color: item.color,
+        x: item.at[0],
+        y: item.at[1],
+        z: item.at[2],
+      }));
+      items.push(
+        { text: "x", color: "#ff7a45", x: 1.22, y: 0, z: 0 },
+        { text: "y", color: "#f5c15a", x: 0, y: 1.22, z: 0 },
+        { text: "z", color: "#3ee0c8", x: 0, y: 0, z: 1.22 },
+      );
+      Sim3D.placeLabels(overlay.ctx, view, items, overlay.w, overlay.h);
       SimKit.label(overlay.ctx, "Drag to turn the view", 16, 22, SimKit.COL.muted, "left");
       return;
     }
@@ -488,10 +592,11 @@ function buildVectors(state, id, world) {
         { a: [rx * world, 0, 0], b: [rx * world, ry * world, 0], color: 0x93a4b8 },
       ],
       labels: [
-        { text: "F₁", at: [p1.x * world * 0.5, p1.y * world * 0.5, 0.05], color: "#e7eef6" },
-        { text: "F₂", at: [(p1.x + p2.x * 0.5) * world, (p1.y + p2.y * 0.5) * world, 0.05], color: "#f5c15a" },
-        { text: "R", at: [rx * world, ry * world, 0.08], color: "#3ee0c8" },
+        { text: `F₁  ${SimKit.num(state.f1, 0)} N`, at: [p1.x * world, p1.y * world, 0], color: "#e7eef6" },
+        { text: `F₂  ${SimKit.num(state.f2, 0)} N`, at: [(p1.x + p2.x) * world, (p1.y + p2.y) * world, 0], color: "#f5c15a" },
+        { text: `R  ${SimKit.num(magnitude, 1)} N`, at: [rx * world * 0.55, ry * world * 0.55, 0], color: "#3ee0c8" },
       ],
+      world,
       flat: { p1, p2, rx, ry },
       metrics: [
         { label: "Rₓ", value: `${SimKit.num(rx, 1)} N` },
@@ -507,7 +612,11 @@ function buildVectors(state, id, world) {
   const rebuilt = Math.hypot(parts.x, parts.y);
   const arrows = [{ from: [0, 0, 0], vec: [parts.x * world, parts.y * world, 0], color: 0xe7eef6 }];
   const lines = [];
-  const labels = [{ text: id === "1.4" ? "vector" : "F", at: [parts.x * world, parts.y * world, 0.06], color: "#e7eef6" }];
+  const labels = [{
+    text: id === "1.4" ? `vector  ${SimKit.num(force, 0)}` : `F  ${SimKit.num(force, 0)} N`,
+    at: [parts.x * world, parts.y * world, 0],
+    color: "#e7eef6",
+  }];
   if (id !== "1.4") {
     arrows.push(
       { from: [0, 0, 0], vec: [parts.x * world, 0, 0], color: 0xff7a45 },
@@ -515,8 +624,8 @@ function buildVectors(state, id, world) {
     );
     lines.push({ a: [parts.x * world, 0, 0], b: [parts.x * world, parts.y * world, 0], color: 0xf5c15a });
     labels.push(
-      { text: "Fₓ", at: [parts.x * world * 0.5, -0.08, 0], color: "#ff7a45" },
-      { text: "Fᵧ", at: [parts.x * world + 0.05, parts.y * world * 0.5, 0], color: "#f5c15a" },
+      { text: `Fₓ  ${SimKit.num(parts.x, 1)} N`, at: [parts.x * world * 0.5, 0, 0], color: "#ff7a45" },
+      { text: `Fᵧ  ${SimKit.num(parts.y, 1)} N`, at: [parts.x * world, parts.y * world * 0.5, 0], color: "#f5c15a" },
     );
   }
   const metrics = id === "1.4"
@@ -536,6 +645,7 @@ function buildVectors(state, id, world) {
     arrows,
     lines,
     labels,
+    world,
     flat: { force, parts },
     metrics,
     notice: id === "1.4"
@@ -548,13 +658,14 @@ function drawVectors2d(ui, spec) {
   const { w, h, ctx } = ui.fit2d();
   const ox = w * 0.22;
   const oy = h * 0.76;
+  const toNewtons = 1 / (spec.world || 0.03);
   let maxReach = 20;
   for (const arrow of spec.arrows) {
-    const tipX = (arrow.from[0] + arrow.vec[0]) * 42;
-    const tipY = (arrow.from[1] + arrow.vec[1]) * 42;
+    const tipX = (arrow.from[0] + arrow.vec[0]) * toNewtons;
+    const tipY = (arrow.from[1] + arrow.vec[1]) * toNewtons;
     maxReach = Math.max(maxReach, Math.abs(tipX), Math.abs(tipY));
   }
-  const scale = Math.min((w - ox - 36) / maxReach, (oy - 36) / maxReach);
+  const scale = Math.min((w - ox - 48) / maxReach, (oy - 48) / maxReach);
   const X = (newtons) => ox + newtons * scale;
   const Y = (newtons) => oy - newtons * scale;
   ctx.strokeStyle = "rgba(147,164,184,0.35)";
@@ -569,11 +680,14 @@ function drawVectors2d(ui, spec) {
   SimKit.label(ctx, "+y", ox + 12, 22, SimKit.COL.gold);
   for (const arrow of spec.arrows) {
     const color = `#${arrow.color.toString(16).padStart(6, "0")}`;
-    const x1 = arrow.from[0] * 42;
-    const y1 = arrow.from[1] * 42;
-    const x2 = (arrow.from[0] + arrow.vec[0]) * 42;
-    const y2 = (arrow.from[1] + arrow.vec[1]) * 42;
+    const x1 = arrow.from[0] * toNewtons;
+    const y1 = arrow.from[1] * toNewtons;
+    const x2 = (arrow.from[0] + arrow.vec[0]) * toNewtons;
+    const y2 = (arrow.from[1] + arrow.vec[1]) * toNewtons;
     SimKit.arrow(ctx, X(x1), Y(y1), X(x2), Y(y2), color, 2.6);
+  }
+  for (const item of spec.labels || []) {
+    SimKit.label(ctx, item.text, X(item.at[0] * toNewtons) + 8, Y(item.at[1] * toNewtons), item.color);
   }
 }
 
@@ -685,8 +799,13 @@ SimScenes.projectile = function projectile(host) {
     const arrowScale = 3.2;
     SimKit.arrow(ctx, bx, by, bx + ux * arrowScale, by, SimKit.COL.cyan, 2.4);
     SimKit.arrow(ctx, bx, by, bx, by - vy * arrowScale, Math.abs(vy) < 0.05 ? SimKit.COL.muted : SimKit.COL.gold, 2.4);
-    SimKit.label(ctx, "vₓ", bx + ux * arrowScale + 6, by, SimKit.COL.cyan);
-    SimKit.label(ctx, "vᵧ", bx + 8, by - vy * arrowScale, SimKit.COL.gold);
+    SimKit.label(ctx, `vₓ  ${SimKit.num(ux, 2)} m s⁻¹`, bx + ux * arrowScale + 8, by, SimKit.COL.cyan);
+    SimKit.label(ctx, `vᵧ  ${SimKit.num(vy, 2)} m s⁻¹`, bx + 8, by - vy * arrowScale, SimKit.COL.gold);
+    SimKit.plate(ctx, [
+      `x  ${SimKit.num(x, 2)} m`,
+      `y  ${SimKit.num(Math.max(0, y), 2)} m`,
+      `range  ${SimKit.num(range, 2)} m`,
+    ], 16, 16);
     ui.setMetrics([
       { label: "uₓ = u cos θ", value: `${SimKit.num(ux, 2)} m s⁻¹` },
       { label: "uᵧ = u sin θ", value: `${SimKit.num(uy, 2)} m s⁻¹` },

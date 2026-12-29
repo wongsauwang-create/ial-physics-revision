@@ -405,6 +405,12 @@ button { cursor: pointer; }
   gap: 16px;
 }
 
+/* Equations of motion and the motion graphs use a short diagram.
+   Stretching that card to the simulation leaves an empty panel under the figure. */
+.visual-grid.is-fit-diagram {
+  align-items: start;
+}
+
 .visual-card {
   background: var(--bg-raise);
   border: 1px solid var(--line);
@@ -421,21 +427,35 @@ button { cursor: pointer; }
   font-weight: 600;
 }
 
-.sim-stage { position: relative; }
+/* One stage box. Both canvases fill it, and a hidden canvas must leave the layout.
+   If the unused canvas stayed in flow, the stage was twice as tall and the
+   projected labels sat on the empty half, away from the arrows. */
+.sim-stage {
+  position: relative;
+  height: 340px;
+  background: #0e141c;
+  border-radius: 12px;
+  overflow: hidden;
+}
 
-.sim-canvas { width: 100%; height: 340px; display: block; background: #0e141c; border-radius: 12px; }
+.sim-stage.is-tall { height: 420px; }
 
-.sim-canvas.is-tall { height: 420px; }
+.sim-stage.is-xtall { height: 480px; }
 
-.sim-canvas.is-xtall { height: 480px; }
-
+.sim-canvas,
 .sim-overlay {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  pointer-events: none;
+  display: block;
 }
+
+.sim-canvas { background: #0e141c; border-radius: 12px; }
+
+.sim [hidden] { display: none !important; }
+
+.sim-overlay { pointer-events: none; }
 
 .sim-controls { display: grid; gap: 8px; margin-top: 10px; }
 

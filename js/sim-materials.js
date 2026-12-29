@@ -2,11 +2,12 @@
 
 SimScenes.fluids = function fluids(host, topicId) {
   const id = topicId || "1.24";
+  if (id === "1.23") return densityScene(host);
   const viscous = id === "1.25" || id === "1.26";
   const ui = SimKit.stage(host, {
     aria: viscous
       ? "A sphere falling through a viscous liquid, with weight, upthrust and Stokes drag."
-      : "An object in a liquid. Density and upthrust decide whether it floats.",
+      : "Upthrust on an object in water. The upthrust equals the weight of the water displaced.",
     size: "xtall",
   });
   if (!viscous) {
@@ -28,7 +29,7 @@ SimScenes.fluids = function fluids(host, topicId) {
     { color: "#ff7a45", label: "drag" },
   ]);
   const view = window.Sim3D && Sim3D.ok()
-    ? Sim3D.attach(ui, { target: [0, 0.9, 0], radius: 3.5, yaw: 0.75, pitch: 0.38 })
+    ? Sim3D.attach(ui, { target: [0, 0.95, 0], radius: 2.35, yaw: 0.7, pitch: 0.34 })
     : null;
 
   let y = 1.35;
@@ -36,9 +37,46 @@ SimScenes.fluids = function fluids(host, topicId) {
   let timing = false;
   let crossed = 0;
   let measured = null;
+  // The drawn cube is larger than the real object. Acceleration is still
+  // net force over mass, and drag stops the block jumping to the floor.
+  let blockY = null;
+  let blockVy = 0;
+  let blockDrag = 0;
 
   ui.loop((dt) => {
     if (!viscous) {
+      const model = upthrustModel(ui.state);
+      const surface = 1.35;
+      const floorY = model.visual / 2 + 0.06;
+      const ceilY = surface + model.visual * 0.45;
+      if (blockY == null) {
+        const afloat = model.weight <= model.maxUpthrust + 1e-3;
+        blockY = afloat ? floatCenter(model, surface) : surface - 0.15 * model.visual + model.visual / 2;
+        blockVy = 0;
+      }
+      const stepDt = Math.min(0.05, dt);
+      const live = submersion(model, blockY, surface);
+      // Linear plus quadratic drag, opposing the velocity. Positive is upward.
+      const dragUp = -14 * blockVy - 30 * blockVy * Math.abs(blockVy);
+      const netUp = live.upthrust - model.weight + dragUp;
+      blockVy += (netUp / Math.max(model.mass, 0.05)) * stepDt;
+      blockVy = Math.max(-2.2, Math.min(2.2, blockVy));
+      blockY += blockVy * stepDt;
+      if (blockY < floorY) {
+        blockY = floorY;
+        if (blockVy < 0) blockVy = 0;
+      }
+      if (blockY > ceilY) {
+        blockY = ceilY;
+        if (blockVy > 0) blockVy = 0;
+      }
+      const afloat = model.weight <= model.maxUpthrust + 1e-3;
+      const resting = floatCenter(model, surface);
+      if (afloat && Math.abs(blockY - resting) < 0.006 && Math.abs(blockVy) < 0.03) {
+        blockY = resting;
+        blockVy = 0;
+      }
+      blockDrag = dragUp;
       ui.requestDraw();
       return;
     }
@@ -71,16 +109,22 @@ SimScenes.fluids = function fluids(host, topicId) {
   });
 
   ui.setDraw(() => {
-    const data = viscous ? viscousPicture(ui.state, y, vy, id) : blockPicture(ui.state, id);
+    const data = viscous
+      ? viscousPicture(ui.state, y, vy, id)
+      : blockPicture(ui.state, id, { centerY: blockY, vy: blockVy, dragUp: blockDrag });
     const overlayNote = data.notice;
     ui.setMetrics(data.metrics);
     ui.setNotice(id === "1.26" && measured
       ? `${overlayNote} Between the marks the time was ${SimKit.num(measured.time, 2)} s, so the speed was ${SimKit.num(measured.speed, 3)} m s⁻¹.`
       : overlayNote);
     if (view) {
-      Sim3D.syncFluids(view, data.view);
+      view.frame([0, 1.02, 0], 2.55);
+      const labels = Sim3D.syncFluids(view, data.view) || [];
       const layer = ui.fitOverlay();
+      const reserve = data.displacedLitres == null ? null : { x: layer.w - 236, y: 32, w: 224, h: 118 };
+      Sim3D.placeLabels(layer.ctx, view, labels, layer.w, layer.h, reserve ? [reserve] : null, view.labelSegments);
       SimKit.label(layer.ctx, "Drag to turn the view", 16, 22, SimKit.COL.muted);
+      if (data.displacedLitres != null) drawDisplacedKey(layer.ctx, layer.w, data);
       return;
     }
     drawFluid2d(ui.fit2d(), data);
@@ -88,48 +132,263 @@ SimScenes.fluids = function fluids(host, topicId) {
   return ui;
 };
 
-function blockPicture(state, id) {
+function densityScene(host) {
+  const ui = SimKit.stage(host, {
+    aria: "Density is mass divided by volume. Change the mass or the volume and the density changes.",
+    size: "tall",
+  });
+  ui.slider({ key: "mass", label: "Object mass", min: 0.2, max: 5, step: 0.05, value: 0.8, digits: 2, unit: "kg" });
+  ui.slider({ key: "litres", label: "Object volume", min: 0.2, max: 4, step: 0.05, value: 1, digits: 2, unit: "L" });
+  ui.slider({ key: "liquid", label: "Liquid density", min: 400, max: 2000, step: 10, value: 1000, digits: 0, unit: "kg m⁻³" });
+  ui.legend([
+    { color: "#f5c15a", label: "mass" },
+    { color: "#3ee0c8", label: "volume" },
+  ]);
+  ui.setDraw(() => {
+    const mass = ui.state.mass;
+    const litres = ui.state.litres;
+    const volume = litres / 1000;
+    const density = mass / volume;
+    const liquid = ui.state.liquid;
+    const { w, h, ctx } = ui.fit2d();
+    drawDensity(ctx, w, h, mass, litres, volume, density, liquid);
+    const compared = density < liquid - 0.5 ? "less than" : density > liquid + 0.5 ? "greater than" : "the same as";
+    ui.setMetrics([
+      { label: "Mass m", value: `${SimKit.num(mass, 2)} kg` },
+      { label: "Volume V", value: `${SimKit.num(litres, 2)} L` },
+      { label: "Volume in m³", value: cubicText(volume) },
+      { label: "Density m/V", value: `${SimKit.num(density, 0)} kg m⁻³` },
+      { label: "Liquid density", value: `${SimKit.num(liquid, 0)} kg m⁻³` },
+    ]);
+    ui.setNotice(`Density is mass divided by volume. ${SimKit.num(mass, 2)} kg ÷ ${cubicText(volume)} = ${SimKit.num(density, 0)} kg m⁻³. Raise the mass, and the density rises. Raise the volume, and the density falls. This density is ${compared} the liquid density.`);
+  });
+  return ui;
+}
+
+function drawDensity(ctx, w, h, mass, litres, volume, density, liquid) {
+  ctx.fillStyle = "#121922";
+  ctx.fillRect(0, 0, w, h);
+  SimKit.label(ctx, "density = mass / volume", w / 2, 22, SimKit.COL.ink, "center");
+
+  const top = 48;
+  const mid = h * 0.62;
+  const left = 28;
+  const massX = w * 0.22;
+  const volX = w * 0.72;
+  const trackTop = top + 8;
+  const trackBot = mid - 8;
+  const trackH = trackBot - trackTop;
+  const barW = Math.min(54, w * 0.1);
+  const massFrac = Math.max(0.04, Math.min(1, mass / 5));
+  const barH = massFrac * trackH;
+  ctx.strokeStyle = SimKit.COL.line;
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(massX - barW / 2 - 16, trackTop);
+  ctx.lineTo(massX - barW / 2 - 16, trackBot);
+  ctx.stroke();
+  for (let mark = 0; mark <= 5; mark += 1) {
+    const y = trackBot - (mark / 5) * trackH;
+    ctx.beginPath();
+    ctx.moveTo(massX - barW / 2 - 22, y);
+    ctx.lineTo(massX - barW / 2 - 10, y);
+    ctx.stroke();
+    SimKit.label(ctx, String(mark), massX - barW / 2 - 28, y, SimKit.COL.muted, "right");
+  }
+  ctx.fillStyle = "rgba(245,193,90,0.9)";
+  ctx.fillRect(massX - barW / 2, trackBot - barH, barW, barH);
+  ctx.strokeStyle = SimKit.COL.gold;
+  ctx.strokeRect(massX - barW / 2, trackBot - barH, barW, barH);
+  SimKit.label(ctx, "mass", massX, trackTop - 16, SimKit.COL.gold, "center");
+  SimKit.label(ctx, `${SimKit.num(mass, 2)} kg`, massX, trackBot + 18, SimKit.COL.gold, "center");
+
+  ctx.font = "600 28px Fraunces, Georgia, serif";
+  ctx.fillStyle = SimKit.COL.ink;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.fillText("÷", w * 0.48, (trackTop + trackBot) / 2);
+
+  const maxCube = Math.min(w * 0.24, trackH * 0.78);
+  const minCube = maxCube * 0.4;
+  const t = (Math.cbrt(litres) - Math.cbrt(0.2)) / (Math.cbrt(4) - Math.cbrt(0.2));
+  const cube = minCube + Math.max(0, Math.min(1, t)) * (maxCube - minCube);
+  drawVolumeCube(ctx, volX, trackBot, cube);
+  SimKit.label(ctx, "volume", volX, trackTop - 16, SimKit.COL.cyan, "center");
+  SimKit.label(ctx, `${SimKit.num(litres, 2)} L`, volX, trackBot + 16, SimKit.COL.cyan, "center");
+  SimKit.label(ctx, cubicText(volume), volX, trackBot + 34, SimKit.COL.muted, "center");
+
+  const resultY = mid + 56;
+  ctx.font = "600 22px Fraunces, Georgia, serif";
+  ctx.fillStyle = SimKit.COL.ink;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.fillText(`${SimKit.num(density, 0)} kg m⁻³`, w / 2, resultY);
+  ctx.font = "600 13px Literata, Georgia, serif";
+  SimKit.label(ctx, `${SimKit.num(mass, 2)} kg  ÷  ${cubicText(volume)}`, w / 2, resultY + 24, SimKit.COL.muted, "center");
+
+  const barTop = Math.min(h - 58, resultY + 48);
+  const barMax = Math.min(w * 0.46, 280);
+  const peak = Math.max(density, liquid, 1);
+  const rows = [
+    { name: "object", value: density, color: SimKit.COL.gold },
+    { name: "liquid", value: liquid, color: SimKit.COL.cyan },
+  ];
+  rows.forEach((row, index) => {
+    const y = barTop + index * 26;
+    SimKit.label(ctx, row.name, left, y, row.color, "left");
+    const x0 = left + 64;
+    ctx.fillStyle = "rgba(147,164,184,0.16)";
+    ctx.fillRect(x0, y - 7, barMax, 14);
+    ctx.fillStyle = row.color;
+    ctx.fillRect(x0, y - 7, Math.max(4, (row.value / peak) * barMax), 14);
+    SimKit.label(ctx, `${SimKit.num(row.value, 0)} kg m⁻³`, x0 + barMax + 8, y, SimKit.COL.ink, "left");
+  });
+}
+
+function drawVolumeCube(ctx, cx, bottom, size) {
+  const s = size;
+  const top = bottom - s;
+  const dx = s * 0.46;
+  const dy = s * 0.28;
+  ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  ctx.moveTo(cx - s / 2, top + dy);
+  ctx.lineTo(cx + s / 2, top + dy);
+  ctx.lineTo(cx + s / 2, bottom);
+  ctx.lineTo(cx - s / 2, bottom);
+  ctx.closePath();
+  ctx.fillStyle = "#1a4d5c";
+  ctx.strokeStyle = SimKit.COL.cyan;
+  ctx.fill();
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(cx - s / 2, top + dy);
+  ctx.lineTo(cx - s / 2 + dx, top);
+  ctx.lineTo(cx + s / 2 + dx, top);
+  ctx.lineTo(cx + s / 2, top + dy);
+  ctx.closePath();
+  ctx.fillStyle = "#2f8796";
+  ctx.fill();
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(cx + s / 2, top + dy);
+  ctx.lineTo(cx + s / 2 + dx, top);
+  ctx.lineTo(cx + s / 2 + dx, bottom - dy);
+  ctx.lineTo(cx + s / 2, bottom);
+  ctx.closePath();
+  ctx.fillStyle = "#123843";
+  ctx.fill();
+  ctx.stroke();
+}
+
+function drawDisplacedKey(ctx, w, data) {
+  const bw = 214;
+  const bh = 108;
+  const x = w - bw - 12;
+  const y = 36;
+  const draft = Math.max(0, Math.min(1, data.draft || 0));
+  ctx.save();
+  ctx.fillStyle = "rgba(14,20,28,0.9)";
+  ctx.strokeStyle = "rgba(62,224,200,0.65)";
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.rect(x, y, bw, bh);
+  ctx.fill();
+  ctx.stroke();
+  const barX = x + 10;
+  const barW = bw - 20;
+  ctx.strokeRect(barX, y + 10, barW, 14);
+  ctx.fillStyle = "rgba(62,224,200,0.55)";
+  ctx.fillRect(barX + 1, y + 11, Math.max(3, (barW - 2) * draft), 12);
+  ctx.restore();
+  SimKit.label(ctx, `displaced water  ${SimKit.num(data.displacedLitres, 2)} L`, x + 10, y + 40, SimKit.COL.cyan, "left");
+  SimKit.label(ctx, cubicText(data.displacedM3), x + 10, y + 58, SimKit.COL.ink, "left");
+  SimKit.label(ctx, `weighs ${SimKit.num(data.upthrust, 2)} N = upthrust`, x + 10, y + 78, SimKit.COL.ink, "left");
+}
+
+function cubicText(m3) {
+  const value = Number(m3);
+  if (!(value > 0)) return "0 m³";
+  const exp = Math.floor(Math.log10(value));
+  const mant = value / 10 ** exp;
+  const digits = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+  const sup = String(exp).replace("-", "⁻").replace(/[0-9]/g, (digit) => digits[digit]);
+  return `${mant.toFixed(2)}×10${sup} m³`;
+}
+
+function upthrustModel(state) {
   const volume = state.litres / 1000;
-  const density = state.mass / volume;
+  const visual = 0.34 + Math.min(0.28, Math.cbrt(volume) * 2.2);
   const weight = state.mass * SimKit.G;
   const maxUpthrust = state.liquid * volume * SimKit.G;
-  const floats = weight <= maxUpthrust;
-  const displaced = floats ? state.mass / state.liquid : volume;
-  const upthrust = state.liquid * displaced * SimKit.G;
-  const side = Math.cbrt(volume);
-  const draft = floats ? displaced / volume : 1;
-  const surface = 1.35;
-  const centerY = floats
-    ? surface - draft * side + side / 2
-    : side / 2 + 0.04;
   return {
-    notice: id === "1.23"
-      ? (floats
-        ? "Density is mass divided by volume. This object's average density is less than the liquid, so it floats."
-        : "Density is mass divided by volume. This object's average density is greater than the liquid, so it sinks.")
-      : (floats
-        ? "Upthrust equals the weight of liquid displaced. Here the object floats, so the upthrust has matched the weight and only part of the volume is under the surface."
-        : "Upthrust equals the weight of liquid displaced. The object is fully under the surface and the upthrust is still smaller than the weight, so it sinks."),
+    volume,
+    visual,
+    mass: state.mass,
+    liquid: state.liquid,
+    density: state.mass / volume,
+    weight,
+    maxUpthrust,
+  };
+}
+
+function floatCenter(model, surface) {
+  const draft = Math.min(1, model.mass / Math.max(model.liquid * model.volume, 1e-9));
+  return surface - draft * model.visual + model.visual / 2;
+}
+
+function submersion(model, centerY, surface) {
+  const bottom = centerY - model.visual / 2;
+  const draft = Math.max(0, Math.min(1, (surface - bottom) / model.visual));
+  const displaced = draft * model.volume;
+  return { draft, displaced, upthrust: model.liquid * displaced * SimKit.G };
+}
+
+function blockPicture(state, id, motion) {
+  const model = upthrustModel(state);
+  const surface = 1.35;
+  const centerY = motion && Number.isFinite(motion.centerY) ? motion.centerY : floatCenter(model, surface);
+  const live = submersion(model, centerY, surface);
+  const sinking = model.weight > model.maxUpthrust + 0.05;
+  const litres = live.displaced * 1000;
+  const same = `The weight of the displaced water equals the upthrust. ${SimKit.num(litres, 2)} L of water (${cubicText(live.displaced)}) weighs ${SimKit.num(live.upthrust, 2)} N, so the upthrust is ${SimKit.num(live.upthrust, 2)} N.`;
+  let notice;
+  if (sinking) {
+    notice = `${same} The object is denser than the water. That upthrust is less than the weight, so the net force is downward and the object sinks.`;
+  } else if (live.draft > 0.995) {
+    notice = `${same} The object is fully submerged, so the displaced water is its whole volume.`;
+  } else {
+    notice = `${same} The object floats, so the displaced water is only the part under the surface.`;
+  }
+  return {
+    notice,
     metrics: [
-      { label: "Density m/V", value: `${SimKit.num(density, 0)} kg m⁻³` },
-      { label: "Liquid density", value: `${SimKit.num(state.liquid, 0)} kg m⁻³` },
-      { label: "Weight", value: `${SimKit.num(weight, 2)} N` },
-      { label: "Upthrust ρVg", value: `${SimKit.num(upthrust, 2)} N` },
-      { label: "Submerged", value: `${SimKit.num(draft * 100, 0)}%` },
+      { label: "Displaced water", value: `${SimKit.num(litres, 2)} L` },
+      { label: "Weight of displaced water", value: `${SimKit.num(live.upthrust, 2)} N` },
+      { label: "Upthrust", value: `${SimKit.num(live.upthrust, 2)} N` },
+      { label: "Weight", value: `${SimKit.num(model.weight, 2)} N` },
+      { label: "Submerged", value: `${SimKit.num(live.draft * 100, 0)}%` },
+      { label: "Density m/V", value: `${SimKit.num(model.density, 0)} kg m⁻³` },
     ],
+    displacedLitres: litres,
+    displacedM3: live.displaced,
+    upthrust: live.upthrust,
     view: {
       shape: "cube",
       surface,
-      side: side * 2.2,
-      centerY: Math.max(0.12, Math.min(1.7, centerY)),
-      weight,
-      upthrust,
+      side: Math.cbrt(model.volume) * 2.2,
+      centerY,
+      weight: model.weight,
+      upthrust: live.upthrust,
       drag: 0,
-      velocityY: 0,
+      velocityY: motion ? motion.vy : 0,
       radius: 0.01,
+      showDisplaced: false,
+      displacedDraft: live.draft,
+      displacedLitres: litres,
     },
-    floats,
-    draft,
+    draft: live.draft,
+    floats: !sinking,
   };
 }
 
@@ -190,22 +449,39 @@ function drawFluid2d(fit, data) {
   const surfaceY = top + 36;
   ctx.fillStyle = "rgba(23,101,124,0.45)";
   ctx.fillRect(left + 2, surfaceY, tankW - 4, bottom - surfaceY - 2);
-  const objectY = surfaceY + (1 - Math.min(1, (data.view.centerY || 0.4) / 1.6)) * (bottom - surfaceY - 40);
+  const yNorm = Math.max(0, Math.min(1, (data.view.centerY || 0.4) / 1.7));
+  const objectY = bottom - 36 - yNorm * (bottom - top - 80);
   if (data.view.shape === "sphere") {
     ctx.fillStyle = SimKit.COL.ink;
     ctx.beginPath();
     ctx.arc(left + tankW / 2, objectY, 16, 0, Math.PI * 2);
     ctx.fill();
   } else {
-    const side = 48;
-    const sunk = data.draft >= 0.999;
-    const topOfObject = sunk ? bottom - side - 8 : surfaceY - side * (1 - data.draft);
+    const side = 64;
+    const topOfObject = objectY - side / 2;
     SimKit.roundRect(ctx, left + tankW / 2 - side / 2, topOfObject, side, side, 4);
     ctx.fillStyle = SimKit.COL.gold;
     ctx.fill();
+    ctx.strokeStyle = "#e7c56a";
+    ctx.stroke();
   }
-  SimKit.label(ctx, "W", left + tankW + 28, objectY + 20, SimKit.COL.gold);
-  SimKit.label(ctx, "U", left + tankW + 28, objectY - 16, SimKit.COL.cyan);
+  SimKit.label(ctx, "W", left + 12, objectY + 22, SimKit.COL.gold);
+  SimKit.label(ctx, "U", left + 12, objectY - 22, SimKit.COL.cyan);
+  if (data.displacedLitres != null) {
+    const frac = Math.max(0.04, Math.min(1, data.draft || 0));
+    const colW = 26;
+    const colH = Math.min(150, bottom - surfaceY - 8);
+    const colX = left + tankW + 28;
+    ctx.strokeStyle = SimKit.COL.cyan;
+    ctx.strokeRect(colX, surfaceY, colW, colH);
+    ctx.fillStyle = "rgba(62,224,200,0.5)";
+    ctx.fillRect(colX + 2, surfaceY + colH * (1 - frac) + 2, colW - 4, colH * frac - 4);
+    SimKit.plate(ctx, [
+      `displaced water  ${SimKit.num(data.displacedLitres, 2)} L`,
+      `weight of that water  ${SimKit.num(data.upthrust, 2)} N`,
+      "equals the upthrust",
+    ], colX + colW + 12, top);
+  }
 }
 
 SimScenes.hooke = function hooke(host, topicId) {
@@ -226,8 +502,8 @@ SimScenes.hooke = function hooke(host, topicId) {
     if (point.x > point.w * 0.48) {
       const fraction = (point.x - point.w * 0.56) / (point.w * 0.38);
       ui.setKey("x", Math.max(0, Math.min(0.16, fraction * 0.16)));
-    } else {
-      const fraction = (point.y - 70) / (point.h * 0.55);
+    } else if (point.x < point.w * 0.46) {
+      const fraction = (point.y - 28) / Math.max(80, point.h - 56);
       ui.setKey("x", Math.max(0, Math.min(0.16, fraction * 0.16)));
     }
     ui.requestDraw();
@@ -277,33 +553,44 @@ function noticeForHooke(id, straight) {
 }
 
 function drawSpringPanel(ctx, w, h, model) {
+  const split = w * 0.46;
   const top = 28;
-  const x = Math.min(120, w * 0.18);
-  const natural = top + 70;
-  const end = natural + model.x * 780;
+  const bottom = h - 22;
+  const x = Math.min(128, Math.max(78, split * 0.4));
+  const massH = Math.max(52, Math.min(68, h * 0.13));
+  const massW = 92;
+  const usable = Math.max(140, bottom - top - massH);
+  const naturalLen = usable * 0.68;
+  const extLen = Math.min(usable - naturalLen, (model.x / 0.04) * usable * 0.16);
+  const natural = top + naturalLen;
+  const massY = Math.min(bottom - massH, natural + extLen);
+  const amp = 24;
   ctx.strokeStyle = SimKit.COL.muted;
-  ctx.lineWidth = 5;
+  ctx.lineWidth = 7;
+  ctx.lineCap = "round";
   ctx.beginPath();
-  ctx.moveTo(x - 46, top);
-  ctx.lineTo(x + 46, top);
+  ctx.moveTo(x - 58, top);
+  ctx.lineTo(x + 58, top);
   ctx.stroke();
   ctx.save();
-  ctx.setLineDash([4, 4]);
-  ctx.strokeStyle = "rgba(231,238,246,0.35)";
+  ctx.setLineDash([5, 5]);
+  ctx.strokeStyle = "rgba(231,238,246,0.4)";
+  ctx.lineWidth = 1.5;
   ctx.beginPath();
-  ctx.moveTo(x - 30, natural);
-  ctx.lineTo(x + 34, natural);
+  ctx.moveTo(x - amp - 8, natural);
+  ctx.lineTo(x + amp + 36, natural);
   ctx.stroke();
   ctx.restore();
-  SimKit.spring(ctx, x, top, Math.min(end, h - 70), model.straight ? SimKit.COL.cyan : SimKit.COL.amber);
-  const massY = Math.min(end, h - 70);
-  SimKit.roundRect(ctx, x - 28, massY, 56, 32, 5);
-  ctx.fillStyle = SimKit.COL.mass;
+  SimKit.spring(ctx, x, top + 6, massY, model.straight ? SimKit.COL.cyan : SimKit.COL.amber, amp);
+  SimKit.roundRect(ctx, x - massW / 2, massY, massW, massH, 7);
+  ctx.fillStyle = "#d5e2ee";
   ctx.fill();
   ctx.strokeStyle = SimKit.COL.gold;
-  ctx.lineWidth = 2;
+  ctx.lineWidth = 2.5;
   ctx.stroke();
-  SimKit.label(ctx, "x", x + 48, (natural + massY) / 2, SimKit.COL.ink);
+  const labelX = Math.min(x + amp + 14, split - 8);
+  SimKit.label(ctx, `x  ${SimKit.num(model.x, 3)} m`, labelX, (natural + massY) / 2, SimKit.COL.ink, "left");
+  SimKit.label(ctx, `F  ${SimKit.num(model.force, 2)} N`, labelX, massY + massH / 2, model.straight ? SimKit.COL.cyan : SimKit.COL.amber, "left");
 }
 
 function drawHookeGraph(ctx, w, h, model, id) {
@@ -362,6 +649,7 @@ function drawHookeGraph(ctx, w, h, model, id) {
   ctx.stroke();
   ctx.restore();
   SimKit.label(ctx, "limit", limitX, box.t - 4, SimKit.COL.amber, "center", "bottom");
+  SimKit.label(ctx, `${SimKit.num(model.force, 2)} N`, X(model.x) + 8, Y(model.force) - 12, SimKit.COL.gold, "left");
 }
 
 SimScenes.wire = function wire(host, topicId) {
@@ -388,6 +676,12 @@ function stressScene(host) {
     const extension = strain * ui.state.length;
     const { w, h, ctx } = ui.fit2d();
     drawWire(ctx, w, h, extension);
+    SimKit.plate(ctx, [
+      `stress  ${SimKit.sci(stress, 2)} Pa`,
+      `strain  ${SimKit.sci(strain, 2)}`,
+      `extension  ${SimKit.num(extension * 1000, 2)} mm`,
+      `E  ${SimKit.num(ui.state.young, 0)} GPa`,
+    ], 16, 16);
     ui.setMetrics([
       { label: "Area", value: `${SimKit.sci(area, 2)} m²` },
       { label: "Stress F/A", value: `${SimKit.sci(stress, 2)} Pa` },
@@ -401,32 +695,36 @@ function stressScene(host) {
 }
 
 function drawWire(ctx, w, h, extension) {
-  const y = h * 0.42;
-  const x0 = 40;
-  const x1 = w * 0.62;
+  const y = h * 0.56;
+  const jaw = Math.min(78, h * 0.16);
+  const x0 = 72;
+  const x1 = Math.min(w * 0.68, w - 150);
   ctx.strokeStyle = SimKit.COL.muted;
-  ctx.lineWidth = 3;
+  ctx.lineWidth = 6;
+  ctx.lineCap = "round";
   ctx.beginPath();
-  ctx.moveTo(x0, y - 30);
-  ctx.lineTo(x0, y + 30);
-  ctx.moveTo(x1, y - 18);
-  ctx.lineTo(x1, y + 18);
+  ctx.moveTo(x0, y - jaw);
+  ctx.lineTo(x0, y + jaw);
+  ctx.moveTo(x1, y - jaw * 0.62);
+  ctx.lineTo(x1, y + jaw * 0.62);
   ctx.stroke();
   ctx.strokeStyle = SimKit.COL.cyan;
-  ctx.lineWidth = 2;
+  ctx.lineWidth = 4;
   ctx.beginPath();
   ctx.moveTo(x0, y);
   ctx.lineTo(x1, y);
   ctx.stroke();
-  const extra = Math.min(70, extension * 4000);
+  const extra = Math.min(110, 22 + extension * 5000);
   ctx.strokeStyle = SimKit.COL.gold;
-  ctx.setLineDash([4, 4]);
+  ctx.setLineDash([5, 5]);
+  ctx.lineWidth = 3;
   ctx.beginPath();
   ctx.moveTo(x1, y);
   ctx.lineTo(x1 + extra, y);
   ctx.stroke();
   ctx.setLineDash([]);
-  SimKit.label(ctx, "extension shown larger than life", x0, y + 48, SimKit.COL.muted);
+  SimKit.label(ctx, "original length", (x0 + x1) / 2, y - jaw - 10, SimKit.COL.muted, "center");
+  SimKit.label(ctx, "extension shown larger than life", x0, y + jaw + 22, SimKit.COL.muted);
 }
 
 function stressStrainScene(host) {
@@ -473,6 +771,11 @@ function stressStrainScene(host) {
     ctx.stroke();
     ctx.restore();
     SimKit.label(ctx, "limit", limitX, box.t + 14, SimKit.COL.amber, "left");
+    SimKit.plate(ctx, [
+      `strain  ${SimKit.sci(strain, 2)}`,
+      `stress  ${SimKit.num(stress / 1e6, 0)} MPa`,
+      straight ? `E  ${SimKit.sci(young, 2)} Pa` : `local gradient  ${SimKit.sci(gradient, 2)} Pa`,
+    ], w - 16, 16, "right");
     ui.setMetrics([
       { label: "Strain", value: SimKit.sci(strain, 2) },
       { label: "Stress", value: `${SimKit.num(stress / 1e6, 0)} MPa` },
@@ -514,6 +817,12 @@ function practicalScene(host) {
     const young = strain > 0 ? stress / strain : NaN;
     const { w, h, ctx } = ui.fit2d();
     drawWire(ctx, w, h, extension);
+    SimKit.plate(ctx, [
+      `mean diameter  ${SimKit.num((ui.state.d1 + ui.state.d2) / 2, 3)} mm`,
+      `stress  ${SimKit.sci(stress, 2)} Pa`,
+      `strain  ${SimKit.sci(strain, 2)}`,
+      `E  ${Number.isFinite(young) ? `${SimKit.sci(young, 3)} Pa` : "—"}`,
+    ], 16, 16);
     ui.setMetrics([
       { label: "Mean diameter", value: `${SimKit.num((ui.state.d1 + ui.state.d2) / 2, 3)} mm` },
       { label: "Area", value: `${SimKit.sci(area, 2)} m²` },
